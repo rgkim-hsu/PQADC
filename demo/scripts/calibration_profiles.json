@@ -1,0 +1,303 @@
+{
+ "_설명": "보정 프로파일: 임계값 τ와 W_ref가 어떤 실행 환경의 산출물에서 산출되었는지 기록한다. engine/calib.py 가 LIVE 판정에 쓸 프로파일을 현재 실행 환경(서버 버전, 모델 식별자, think)과 대조해 고르고, scripts/preflight_env.py 가 시연 전에 같은 대조를 보고한다. 풀 재생은 항상 논문 기준이다.",
+ "profiles": {
+  "rq2_202607": {
+   "label": "논문 기준(RQ2 풀, 2026-07-06 생성)",
+   "source": "rq2_signals.csv 975건",
+   "w_ref": 803.0,
+   "mult_S": 0.8,
+   "mult_V": 1.2,
+   "runtime": {
+    "ollama_server": null,
+    "note": "실험 시점 서버 버전 미기록. gemma4:12b 는 Ollama 0.30.5 이상을 요구(ollama show)",
+    "think": {
+     "gemma": null,
+     "qwen": null,
+     "ministral": null
+    }
+   },
+   "model_ids": {
+    "gemma4:12b": "4eb23ef187e2",
+    "qwen3.5:9b": null,
+    "ministral-3:14b": null
+   },
+   "models": {
+    "gemma": {
+     "tau_Q": 0.9446,
+     "tau_S": 0.8,
+     "tau_C": 0.7778,
+     "tau_V": 0.0204,
+     "Q_median": 0.9738,
+     "S_median": 1.0,
+     "words_median": 761.0
+    },
+    "qwen": {
+     "tau_Q": 0.8638,
+     "tau_S": 0.78,
+     "tau_C": 0.7048,
+     "tau_V": 0.07,
+     "Q_median": 0.9091,
+     "S_median": 1.0,
+     "words_median": 776.0
+    },
+    "ministral": {
+     "tau_Q": 1.0,
+     "tau_S": 0.76,
+     "tau_C": 0.7143,
+     "tau_V": 0.0372,
+     "Q_median": 1.0,
+     "S_median": 1.0,
+     "words_median": 959.0
+    }
+   }
+  },
+  "current_20261109": {
+   "label": "현행 런타임 앵커 재보정(TempSens tD, 2026-11-08~09)",
+   "source": "TempSens_20261108 out/result/signals.csv tD 팔, 문서 10건 x 5회 x 3모델(표본 내 보정, 논문 미수록)",
+   "w_ref": 727.0,
+   "mult_S": 0.8,
+   "mult_V": 1.2,
+   "runtime": {
+    "ollama_server": "0.40.13",
+    "think": {
+     "gemma": null,
+     "qwen": false,
+     "ministral": null
+    },
+    "note": "gemma 는 런타임 기본값(thinking 켜짐)으로 생성된 산출물 기준"
+   },
+   "model_ids": {
+    "gemma4:12b": "4eb23ef187e2",
+    "qwen3.5:9b": "c97eb11d70b1",
+    "ministral-3:14b": "129e04c05b56"
+   },
+   "models": {
+    "gemma": {
+     "tau_Q": 0.8576,
+     "tau_S": 0.7934,
+     "tau_C": 0.58,
+     "tau_V": 0.0275,
+     "Q_median": 0.8769,
+     "S_median": 0.9917,
+     "words_median": 548.0
+    },
+    "qwen": {
+     "tau_Q": 0.9,
+     "tau_S": 0.8,
+     "tau_C": 0.75,
+     "tau_V": 0.0388,
+     "Q_median": 0.9694,
+     "S_median": 1.0,
+     "words_median": 707.0
+    },
+    "ministral": {
+     "tau_Q": 1.0,
+     "tau_S": 0.5334,
+     "tau_C": 0.7,
+     "tau_V": 0.0372,
+     "Q_median": 1.0,
+     "S_median": 0.6667,
+     "words_median": 925.0
+    }
+   },
+   "notes": [
+    "Ministral 은 이 생성물에서 Q, S 가 상수라 τ_V 가 0 으로 산출되어 논문 기준값(0.0372)을 하한으로 둠",
+    "Gemma 값은 thinking 이 켜진(런타임 기본값) 생성물 기준. 설정(think=false)과 다르므로 Gemma 를 기본 모델로 한 LIVE 는 앵커 재보정(TempSens s06_anchor_profile.py) 전까지 미보정으로 표시됨"
+   ]
+  },
+  "current_20261110": {
+   "label": "현행 런타임 앵커 재보정(2026-11-10)",
+   "source": "TempSens_20261108 앵커 10건 x 5회 x 3모델 (Gemma: out/pool_anchor think=false, Qwen·Ministral: out/pool tD). 표본 내 보정",
+   "w_ref": 702.0,
+   "mult_S": 0.8,
+   "mult_V": 1.2,
+   "runtime": {
+    "ollama_server": "0.40.13",
+    "think": {
+     "gemma": false,
+     "qwen": false,
+     "ministral": null
+    }
+   },
+   "model_ids": {
+    "gemma4:12b": "4eb23ef187e2",
+    "qwen3.5:9b": "c97eb11d70b1",
+    "ministral-3:14b": "129e04c05b56"
+   },
+   "models": {
+    "gemma": {
+     "tau_Q": 0.8544,
+     "tau_S": 0.7934,
+     "tau_C": 0.7143,
+     "tau_V": 0.0187,
+     "Q_median": 0.8715,
+     "S_median": 0.9917,
+     "words_median": 521.5,
+     "accept_rate_in_sample": 0.64,
+     "paths_in_sample": {
+      "accept": 0.64,
+      "ensemble": 0.02,
+      "retry1": 0.3,
+      "retry2": 0.04
+     },
+     "escalate_rate_in_sample": 0.0,
+     "calls_mean_in_sample": 1.46
+    },
+    "qwen": {
+     "tau_Q": 0.9,
+     "tau_S": 0.8,
+     "tau_C": 0.75,
+     "tau_V": 0.0406,
+     "Q_median": 0.9861,
+     "S_median": 1.0,
+     "words_median": 707.0,
+     "accept_rate_in_sample": 0.76,
+     "paths_in_sample": {
+      "accept": 0.76,
+      "ensemble": 0.06,
+      "retry1": 0.16,
+      "retry2": 0.02
+     },
+     "escalate_rate_in_sample": 0.0,
+     "calls_mean_in_sample": 1.44
+    },
+    "ministral": {
+     "tau_Q": 1.0,
+     "tau_S": 0.5334,
+     "tau_C": 0.7,
+     "tau_V": 0.0372,
+     "Q_median": 1.0,
+     "S_median": 0.6667,
+     "words_median": 925.0,
+     "accept_rate_in_sample": 0.82,
+     "paths_in_sample": {
+      "accept": 0.82,
+      "retry1": 0.18
+     },
+     "escalate_rate_in_sample": 0.0,
+     "calls_mean_in_sample": 1.18
+    }
+   },
+   "anchor_dir": "runs/calibration/current_20261110",
+   "fingerprint": {
+    "rules_sha16": "76860f6e556ef809",
+    "prompt_sha16": null,
+    "anchor_sha16": "b8d9e869170b68b5"
+   }
+  }
+ },
+ "profiles_tab2": {
+  "tab2_20261122": {
+   "label": "탭 2 앵커 재보정(2026-11-22)",
+   "source": "README 앵커 10개 프로젝트 x 5회, qwen (scripts/calibrate_tab2.py). 표본 내 보정, 논문 미수록",
+   "created": "2026-11-22T12:46:21",
+   "anchor_dir": "runs/calibration/tab2_20261122",
+   "anchors": [
+    "Farmbot-Web-App",
+    "HomeBlaze",
+    "IOT-Smart_Farming",
+    "Smart-Greenhouse-Monitoring-System",
+    "Hydro0x01",
+    "Plant-Disease-Detection",
+    "Smart_Farming",
+    "Smart-Farm-moxer",
+    "Smart-IoT-Planting-System",
+    "smartsilo"
+   ],
+   "w_ref": 807.0,
+   "mult_S": 1.0,
+   "mult_V": 1.0,
+   "runtime": {
+    "ollama_server": "0.40.13",
+    "think": {
+     "qwen": false
+    }
+   },
+   "model_ids": {
+    "qwen3.5:9b": "c97eb11d70b1"
+   },
+   "fingerprint": {
+    "rules_sha16": "76860f6e556ef809",
+    "prompt_sha16": "72ad289588817548",
+    "options": {
+     "think": false,
+     "num_ctx": 16384,
+     "num_predict": 4096
+    },
+    "ctx_limit": 8000,
+    "anchor_sha16": "c13210220f6a59b4"
+   },
+   "reproduction": {
+    "compared": 22,
+    "matched": 0,
+    "mismatched": [
+     "Farmbot-Web-App r1",
+     "HomeBlaze r1",
+     "HomeBlaze r2",
+     "HomeBlaze r3",
+     "HomeBlaze r4",
+     "HomeBlaze r5",
+     "Hydro0x01 r1",
+     "IOT-Smart_Farming r1",
+     "Plant-Disease-Detection r1",
+     "Plant-Disease-Detection r2",
+     "Plant-Disease-Detection r3",
+     "Plant-Disease-Detection r4",
+     "Plant-Disease-Detection r5",
+     "Smart-Farm-moxer r1",
+     "Smart-Farm-moxer r2",
+     "Smart-Farm-moxer r3",
+     "Smart-Farm-moxer r4",
+     "Smart-Farm-moxer r5",
+     "Smart-Greenhouse-Monitoring-System r1",
+     "Smart-IoT-Planting-System r1",
+     "Smart_Farming r1",
+     "smartsilo r1"
+    ]
+   },
+   "reproduced": false,
+   "paper": {
+    "w_ref": 849.0,
+    "tau": {
+     "tau_Q": 0.8964,
+     "tau_S": 0.5,
+     "tau_C": 0.5,
+     "tau_V": 0.0469
+    }
+   },
+   "anchor_values": {
+    "w_ref": 807.0,
+    "tau": {
+     "tau_Q": 0.9506,
+     "tau_S": 0.5,
+     "tau_C": 0.6667,
+     "tau_V": 0.0309
+    }
+   },
+   "models": {
+    "qwen": {
+     "tau_Q": 0.9506,
+     "tau_S": 0.5,
+     "tau_C": 0.6667,
+     "tau_V": 0.0309,
+     "n": 50,
+     "Q_median": 0.9997,
+     "S_median": 0.5,
+     "words_median": 807.0,
+     "accept_rate_in_sample": 0.74,
+     "paths_in_sample": {
+      "accept": 0.74,
+      "ensemble": 0.12,
+      "retry1": 0.1,
+      "retry2": 0.04
+     },
+     "escalate_rate_in_sample": 0.0,
+     "calls_mean_in_sample": 1.66
+    }
+   },
+   "notes": [
+    "실험 대장과 대조한 22건 중 22건의 sha256 이 달라 앵커 산출물로 재산출"
+   ]
+  }
+ }
+}

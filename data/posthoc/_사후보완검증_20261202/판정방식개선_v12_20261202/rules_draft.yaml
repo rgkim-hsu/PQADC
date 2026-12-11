@@ -1,0 +1,136 @@
+# =============================================================================
+# rules_draft.yaml — §6.3 의미 검증 규칙 세트 (v0.2 — E01 검수 반영)
+#
+# ★ 상태: DRAFT — 도메인 검수 전. 확정 전까지 논문 부록 수록 불가.
+#   - source: thesis  → §6.3 본문에 명시된 규칙 (그대로 옮김, 우선 확정 후보)
+#   - source: draft   → LLM 보조 생성 초안 (§6.4 절차) — 김용규 검수 필요
+# 검수 관점: (1) 패턴이 실제 코퍼스 표현을 포착하는가 (2) 오탐(정상 문서를
+#   위반 처리) 위험 (3) hard 지정의 타당성 — hard 는 Escalate 를 강제하므로 보수적으로.
+# SAREF4AGRI 어휘: ETSI TS 103 410-6 V1.1.2 스냅숏 기준 (§6.2.2)
+# =============================================================================
+
+rules:
+  # ── 존재 규칙 (existence) ──────────────────────────────────────────────
+  - id: E01
+    type: existence
+    severity: soft
+    source: thesis
+    # v0.2 (2026-07-07 검수 반영): 코퍼스 실제 표현 확장 — RESTful/WebSocket/
+    # GraphQL/NFC/5G/Wi-Fi/Kafka/ICMP 등. 'API' 단독은 과광범이라 제외.
+    description: "센서 데이터 수집 결정에는 데이터 전송 프로토콜 명시가 존재해야 한다"
+    trigger: ["센서", "데이터 수집"]
+    require: ["MQTT", "CoAP", "HTTP", "LoRa", "Zigbee", "Modbus", "프로토콜", "전송 방식",
+              "RESTful", "REST API", "WebSocket", "웹소켓", "GraphQL", "gRPC",
+              "NFC", "BLE", "블루투스", "5G", "LTE", "Wi-Fi", "와이파이", "셀룰러",
+              "Kafka", "TCP", "UDP", "ICMP", "이더넷", "RS-485", "RS-232", "CAN 버스",
+              "OPC-UA", "통신 방식", "전송 아키텍처"]
+
+  - id: E02
+    type: existence
+    severity: soft
+    source: thesis
+    description: "보안 관련 결정에는 인증 방식 언급이 존재해야 한다"
+    trigger: ["보안", "암호화", "접근 제어", "인증"]
+    require: ["인증", "TLS", "OAuth", "API 키", "토큰", "인증서", "권한"]
+
+  - id: E03
+    type: existence
+    severity: soft
+    source: draft
+    description: "실시간 제어 결정에는 지연(latency) 요건 또는 응답 시간 언급이 존재해야 한다"
+    trigger: ["실시간 제어", "실시간 모니터링", "제어 루프"]
+    require: ["지연", "latency", "응답 시간", "주기", "실시간성", "ms", "밀리초", "초 이내"]
+
+  - id: E04
+    type: existence
+    severity: soft
+    source: draft
+    description: "데이터 저장 결정에는 저장소 유형 명시가 존재해야 한다"
+    trigger: ["데이터 저장", "데이터베이스", "저장소", "이력 관리"]
+    require: ["DB", "데이터베이스", "시계열", "InfluxDB", "MySQL", "PostgreSQL", "MongoDB", "클라우드 스토리지", "로컬 저장"]
+
+  - id: E05
+    type: existence
+    severity: soft
+    source: draft
+    description: "무선 통신 채택 결정에는 전력 또는 통신 거리 고려가 존재해야 한다"
+    trigger: ["무선 통신", "LoRa", "Zigbee", "BLE", "무선 센서"]
+    require: ["전력", "배터리", "저전력", "통신 거리", "커버리지", "전송 거리"]
+
+  - id: E06
+    type: existence
+    severity: soft
+    source: draft
+    description: "장애/가용성 관련 결정에는 복구 또는 이중화 방안 언급이 존재해야 한다"
+    trigger: ["장애", "가용성", "다운타임", "중단"]
+    require: ["복구", "이중화", "백업", "failover", "재시도", "대체", "冗長", "redundancy"]
+
+  # ── 관계 규칙 (relation) — SAREF4AGRI 어휘 조회 ────────────────────────
+  - id: R01
+    type: relation
+    severity: soft
+    source: draft
+    description: "센서-측정속성 관계는 측정 어휘(measuresProperty 계열)로 표현되어야 한다"
+    subject: ["센서", "sensor", "감지기"]
+    object: ["온도", "습도", "조도", "CO2", "이산화탄소", "pH", "EC", "토양 수분", "염도"]
+    allowed_relations: ["측정", "계측", "감지", "수집", "모니터링", "measuresProperty", "measures"]
+
+  - id: R02
+    type: relation
+    severity: soft
+    source: draft
+    description: "액추에이터-제어속성 관계는 제어 어휘(controlsProperty 계열)로 표현되어야 한다"
+    subject: ["액추에이터", "actuator", "구동기", "밸브", "팬", "펌프", "개폐기"]
+    object: ["온도", "습도", "환기", "관수", "급수", "차광", "난방", "냉방"]
+    allowed_relations: ["제어", "조절", "구동", "작동", "controlsProperty", "controls"]
+
+  - id: R03
+    type: relation
+    severity: soft
+    source: draft
+    description: "장치-구성요소 관계는 구성 어휘(consistsOf 계열)로 표현되어야 한다"
+    subject: ["게이트웨이", "제어기", "컨트롤러", "시스템"]
+    object: ["모듈", "센서 노드", "통신부", "구성 요소", "서브시스템"]
+    allowed_relations: ["구성", "포함", "이루어", "탑재", "consistsOf", "hasPart"]
+
+  # ── 제약 규칙 (constraint) ─────────────────────────────────────────────
+  - id: C01
+    type: constraint
+    severity: hard
+    source: thesis
+    description: "엣지 디바이스 단독 결정에 클라우드 전용 서비스 의존을 결합 금지"
+    trigger: ["엣지"]
+    forbid_all:
+      - ["엣지 단독", "클라우드 전용"]
+      - ["오프라인 동작", "클라우드 필수"]
+      - ["로컬 처리만", "클라우드 API 의존"]
+
+  - id: C02
+    type: constraint
+    severity: hard
+    source: thesis
+    description: "실시간 제어 루프에 배치 처리 전제 금지"
+    trigger: ["실시간 제어", "제어 루프"]
+    forbid_all:
+      - ["실시간 제어", "배치 처리"]
+      - ["실시간 제어", "일괄 처리"]
+
+  - id: C03
+    type: constraint
+    severity: soft
+    source: draft
+    description: "저전력 무선 노드에 고빈도 대용량 영상 전송 전제 금지"
+    trigger: ["저전력", "배터리"]
+    forbid_all:
+      - ["저전력", "실시간 영상 스트리밍"]
+      - ["배터리 구동", "고해상도 영상 상시 전송"]
+
+  - id: C04
+    type: constraint
+    severity: soft
+    source: draft
+    description: "폐쇄망/온프레미스 전제 결정에 외부 SaaS 필수 의존 금지"
+    trigger: ["폐쇄망", "온프레미스", "내부망"]
+    forbid_all:
+      - ["폐쇄망", "외부 SaaS 필수"]
+      - ["온프레미스", "퍼블릭 클라우드 필수"]

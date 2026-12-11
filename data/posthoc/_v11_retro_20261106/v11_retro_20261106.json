@@ -1,0 +1,1115 @@
+{
+ "summary": {
+  "v11_flag": {
+   "FP_before": 60,
+   "FP_after": 27,
+   "FP_removed": 33,
+   "TP_before": 35,
+   "TP_after": 16,
+   "TP_lost": 19,
+   "undecided_before": 1,
+   "undecided_after": 1,
+   "flags_before": 96,
+   "flags_after": 44,
+   "FP_rate_before": 0.625,
+   "FP_rate_after": 0.614,
+   "FP_rate_after_excl_U": 0.628
+  },
+  "v11_loo_flag": {
+   "FP_before": 60,
+   "FP_after": 34,
+   "FP_removed": 26,
+   "TP_before": 35,
+   "TP_after": 16,
+   "TP_lost": 19,
+   "undecided_before": 1,
+   "undecided_after": 1,
+   "flags_before": 96,
+   "flags_after": 51,
+   "FP_rate_before": 0.625,
+   "FP_rate_after": 0.667,
+   "FP_rate_after_excl_U": 0.68
+  },
+  "removed_by": [
+   [
+    "E06",
+    "Y",
+    "어휘",
+    5
+   ],
+   [
+    "E05",
+    "Y",
+    "트리거",
+    12
+   ],
+   [
+    "E04",
+    "N",
+    "어휘",
+    7
+   ],
+   [
+    "E06",
+    "N",
+    "어휘",
+    12
+   ],
+   [
+    "R03",
+    "N",
+    "트리거",
+    9
+   ],
+   [
+    "E02",
+    "Y",
+    "어휘",
+    1
+   ],
+   [
+    "E05",
+    "N",
+    "트리거",
+    3
+   ],
+   [
+    "E02",
+    "N",
+    "어휘",
+    2
+   ],
+   [
+    "E04",
+    "Y",
+    "어휘",
+    1
+   ]
+  ],
+  "unmatched": [
+   4,
+   13,
+   36,
+   73
+  ],
+  "pool": {
+   "outputs": 975,
+   "flags_per_output_v10": 0.911,
+   "flags_per_output_v11": 0.987,
+   "hard_outputs_v10": 6,
+   "hard_outputs_v11": 6,
+   "per_rule_v10": {
+    "E04": 112,
+    "E06": 243,
+    "R03": 224,
+    "E02": 63,
+    "E05": 179,
+    "R01": 16,
+    "E01": 39,
+    "E03": 5,
+    "C02": 6,
+    "R02": 1
+   },
+   "per_rule_v11": {
+    "R03": 449,
+    "R01": 205,
+    "E02": 54,
+    "E06": 120,
+    "E01": 39,
+    "E03": 5,
+    "E05": 20,
+    "E04": 63,
+    "C02": 6,
+    "R02": 1
+   }
+  },
+  "true_flags_per_output": {
+   "v10": 0.342,
+   "v11_insample": 0.381,
+   "v11_loo": 0.329,
+   "seed_V1": 0.11
+  },
+  "support": {
+   "E02": {
+    "TPM": 1,
+    "하드웨어 보안 모듈": 1,
+    "RBAC": 1,
+    "역할 기반 접근 제어": 1
+   },
+   "E04": {
+    "캐시": 1,
+    "cache": 1,
+    "데이터 레이크": 1,
+    "data lake": 1,
+    "블록체인": 3,
+    "IPFS": 1,
+    "분산원장": 1,
+    "DLT": 1,
+    "Ledger": 1
+   },
+   "E06": {
+    "fallback": 2,
+    "폴백": 0,
+    "보조 프로토콜": 2,
+    "다중 클라우드": 1,
+    "멀티 클라우드": 1,
+    "멀티클라우드": 1,
+    "캐싱": 4,
+    "복제본": 1,
+    "degraded": 2,
+    "다중 네트워크": 1,
+    "오프라인 모드": 2,
+    "안전 모드": 1,
+    "safe mode": 1,
+    "fail-safe": 2,
+    "페일세이프": 0,
+    "mttr": 1,
+    "고가용성": 2,
+    "샤딩": 1,
+    "sharding": 2
+   }
+  }
+ },
+ "items": [
+  {
+   "no": 1,
+   "rule": "E06",
+   "maj": "Y",
+   "file": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1_r4_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 2,
+   "rule": "E06",
+   "maj": "Y",
+   "file": "IoF2020IoT개방형표준및아키텍쳐를통한글로벌농식품비즈니스통합에코시스템개발_244_1_r4_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 3,
+   "rule": "E05",
+   "maj": "Y",
+   "file": "1020220152590B1_12_1_r4_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 4,
+   "rule": "R03",
+   "maj": "N",
+   "status": "파일 미확인"
+  },
+  {
+   "no": 5,
+   "rule": "E04",
+   "maj": "N",
+   "file": "밀생산성향상디지털농업모델개발및실증_254_1_r1_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": true,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 6,
+   "rule": "E04",
+   "maj": "Y",
+   "file": "스마트팜ICT기기표준의확대고도화연구_23_1_r3_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 7,
+   "rule": "E06",
+   "maj": "N",
+   "file": "화재안전IoT센서네트워크실구축및플랫폼UI서비스개발_83_2_r1_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 8,
+   "rule": "E06",
+   "maj": "Y",
+   "file": "밀생산성향상디지털농업모델개발및실증_254_1_r4_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 9,
+   "rule": "E06",
+   "maj": "Y",
+   "file": "AI기반의스마트굴뚝자동측정기기TMS개발_50_2_r5_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 10,
+   "rule": "E06",
+   "maj": "N",
+   "file": "1020200152094B1_12_3_r2_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 11,
+   "rule": "E06",
+   "maj": "N",
+   "file": "지능형스마트팜서비스제공을위한엣지IoT클라우드기반스마트팜데이터서비스플랫폼표준개발_31_2_r4_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 12,
+   "rule": "R03",
+   "maj": "N",
+   "file": "스마트팜확산을위한클라우드기반스마트베드시스템및FarmAsAService기술개발_86_3_r5_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 13,
+   "rule": "R03",
+   "maj": "N",
+   "status": "파일 미확인"
+  },
+  {
+   "no": 14,
+   "rule": "E05",
+   "maj": "Y",
+   "file": "1020237001591B1_28_1_r3_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 15,
+   "rule": "R03",
+   "maj": "N",
+   "file": "스마트팜농업규격기자재통합제어시스템_33_1_r2_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 16,
+   "rule": "E05",
+   "maj": "N",
+   "file": "밀생산성향상디지털농업모델개발및실증_254_1_r2_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 17,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020240107829B1_11_2_r1_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 18,
+   "rule": "E05",
+   "maj": "Y",
+   "file": "1020190092258B1_9_1_r3_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 19,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020200152094B1_12_3_r1_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 20,
+   "rule": "E02",
+   "maj": "Y",
+   "file": "1020230100692B1_16_1_r1_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 21,
+   "rule": "E06",
+   "maj": "Y",
+   "file": "1020210096845B1_13_1_r5_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 22,
+   "rule": "E06",
+   "maj": "Y",
+   "file": "디지털트윈기반스마트팜공간기류최적화플랫폼기술개발_15_1_r1_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 23,
+   "rule": "E06",
+   "maj": "N",
+   "file": "지능형스마트팜서비스제공을위한엣지IoT클라우드기반스마트팜데이터서비스플랫폼표준개발_31_2_r1_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 24,
+   "rule": "E01",
+   "maj": "Y",
+   "file": "1020200185992B1_20_2_r4_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 25,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020200076428B1_22_1_r3_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 26,
+   "rule": "E06",
+   "maj": "N",
+   "file": "스마트팜기술을응용한인공지능복합환경제어및영상분석채렴시스템개발_8_1_r5_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 27,
+   "rule": "R03",
+   "maj": "N",
+   "file": "기후변화대응을위한코닉형태양광발전연계스마트팜옥상재배시스템개발_31_1_r3_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 28,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020190094344B1_15_1_r2_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 29,
+   "rule": "E01",
+   "maj": "Y",
+   "file": "축산질병예방및통제관리를위한ICT기반의지능형스마트안전축사기술개발_319_1_r5_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 30,
+   "rule": "E04",
+   "maj": "N",
+   "file": "오리축사바닥깔짚관리용자율주행로봇개발_13_1_r4_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 31,
+   "rule": "E06",
+   "maj": "N",
+   "file": "1020200076428B1_22_1_r3_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 32,
+   "rule": "E04",
+   "maj": "Y",
+   "file": "스마트팜기술을응용한인공지능복합환경제어및영상분석채렴시스템개발_8_1_r4_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 33,
+   "rule": "E06",
+   "maj": "N",
+   "file": "1020230172170B1_11_2_r3_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 34,
+   "rule": "R03",
+   "maj": "N",
+   "file": "노지농업의재배생산성향상을위한작물생육도생육환경모니터링및작업관리시스템개발_20_2_r1_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 35,
+   "rule": "E06",
+   "maj": "N",
+   "file": "스마트팜국제표준화기반구축_14_1_r4_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 36,
+   "rule": "R03",
+   "maj": "N",
+   "status": "파일 미확인"
+  },
+  {
+   "no": 37,
+   "rule": "E05",
+   "maj": "Y",
+   "file": "화재안전IoT센서네트워크실구축및플랫폼UI서비스개발_83_2_r4_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 38,
+   "rule": "E04",
+   "maj": "N",
+   "file": "1020240064612A_1_1_r5_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": true,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 39,
+   "rule": "E06",
+   "maj": "N",
+   "file": "화재안전IoT센서네트워크실구축및플랫폼UI서비스개발_83_2_r1_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 40,
+   "rule": "E01",
+   "maj": "Y",
+   "file": "디지털트윈기반스마트팜공간기류최적화플랫폼기술개발_15_1_r2_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 41,
+   "rule": "R03",
+   "maj": "N",
+   "file": "스마트팜확산을위한클라우드기반스마트베드시스템및FarmAsAService기술개발_86_3_r3_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 42,
+   "rule": "E05",
+   "maj": "Y",
+   "file": "IoF2020IoT개방형표준및아키텍쳐를통한글로벌농식품비즈니스통합에코시스템개발_244_1_r1_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 43,
+   "rule": "E06",
+   "maj": "Y",
+   "file": "AI기반의스마트굴뚝자동측정기기TMS개발_157_1_r3_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 44,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020220144926B1_15_1_r5_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 45,
+   "rule": "E06",
+   "maj": "Y",
+   "file": "스마트양잠영농자동화기반기술개발_21_1_r5_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 46,
+   "rule": "E05",
+   "maj": "N",
+   "file": "국내실정에적합한스마트팜개발전략6차산업의발전을위한ICT기술적특성을중심으로_3_1_r1_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 47,
+   "rule": "E04",
+   "maj": "N",
+   "file": "밀생산성향상디지털농업모델개발및실증_254_1_r1_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 48,
+   "rule": "E05",
+   "maj": "N",
+   "file": "1020200185992B1_20_2_r1_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 49,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020220027544B1_1_1_r5_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 50,
+   "rule": "E06",
+   "maj": "N",
+   "file": "오리축사바닥깔짚관리용자율주행로봇개발_13_1_r2_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 51,
+   "rule": "E06",
+   "maj": "N",
+   "file": "1020230040785B1_15_1_r2_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": true,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 52,
+   "rule": "E05",
+   "maj": "N",
+   "file": "1020240064612A_1_1_r1_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 53,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020190169096B1_10_4_r2_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 54,
+   "rule": "R03",
+   "maj": "N",
+   "file": "노지농업의재배생산성향상을위한작물생육도생육환경모니터링및작업관리시스템개발_20_2_r5_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 55,
+   "rule": "E06",
+   "maj": "N",
+   "file": "SW융합 서비스 사업화 지원 사업계획서_6_2_r5_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 56,
+   "rule": "R03",
+   "maj": "N",
+   "file": "벼재배관련빅데이터활용생산및영농정보지원스마트팜기반구축_24_1_r4_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 57,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020210096845B1_13_1_r4_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 58,
+   "rule": "E06",
+   "maj": "N",
+   "file": "1020230100692B1_16_1_r3_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 59,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020227017171B1_26_1_r1_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 60,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020210096845B1_13_2_r3_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 61,
+   "rule": "E05",
+   "maj": "Y",
+   "file": "1020220144926B1_15_1_r3_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 62,
+   "rule": "E06",
+   "maj": "N",
+   "file": "1020240107829B1_11_2_r4_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 63,
+   "rule": "E05",
+   "maj": "Y",
+   "file": "동충하초생육환경빅데이터구축과오염발생최소화를위한AI기반판별및예측솔루션기술개발을통한동충하초대량재배플랫폼구축_2_1_r1_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 64,
+   "rule": "E02",
+   "maj": "N",
+   "file": "오리축사바닥깔짚관리용자율주행로봇개발_13_1_r1_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": true,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 65,
+   "rule": "E04",
+   "maj": "N",
+   "file": "배액복잡계의개별이온모니터링을기반으로한양액제어시스템및양액자동공급장치개발_11_4_r1_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 66,
+   "rule": "R03",
+   "maj": "N",
+   "file": "스마트양잠영농자동화기반기술개발_21_1_r4_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 67,
+   "rule": "E05",
+   "maj": "Y",
+   "file": "스마트팜상용화통합솔루션기술개발_134_1_r3_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 68,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020210117060B1_1_1_r1_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 69,
+   "rule": "E05",
+   "maj": "Y",
+   "file": "1020240169543B1_1_1_r3_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 70,
+   "rule": "E06",
+   "maj": "N",
+   "file": "국내실정에적합한스마트팜개발전략6차산업의발전을위한ICT기술적특성을중심으로_3_1_r2_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 71,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020220152590B1_12_1_r3_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 72,
+   "rule": "E05",
+   "maj": "Y",
+   "file": "스마트팜기술을응용한인공지능복합환경제어및영상분석채렴시스템개발_8_1_r4_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 73,
+   "rule": "R01",
+   "maj": "N",
+   "status": "파일 미확인"
+  },
+  {
+   "no": 74,
+   "rule": "E05",
+   "maj": "Y",
+   "file": "국내실정에적합한스마트팜개발전략6차산업의발전을위한ICT기술적특성을중심으로_3_1_r5_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 75,
+   "rule": "R03",
+   "maj": "N",
+   "file": "IOT센서제어시스템개발_5_2_r4_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 76,
+   "rule": "E01",
+   "maj": "Y",
+   "file": "1020240107829B1_11_2_r2_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 77,
+   "rule": "E02",
+   "maj": "Y",
+   "file": "1020240144590B1_20_1_r1_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 78,
+   "rule": "E06",
+   "maj": "Y",
+   "file": "1020230160432B1_1_1_r4_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 79,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020190169096B1_10_4_r1_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 80,
+   "rule": "E04",
+   "maj": "Y",
+   "file": "AI기반의스마트굴뚝자동측정기기TMS개발_50_2_r3_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 81,
+   "rule": "E06",
+   "maj": "Y",
+   "file": "1020200152094B1_12_3_r5_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 82,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020220027544B1_1_1_r3_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 83,
+   "rule": "R03",
+   "maj": "N",
+   "file": "오리축사바닥깔짚관리용자율주행로봇개발_13_1_r1_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 84,
+   "rule": "R03",
+   "maj": "N",
+   "file": "AI기반의스마트굴뚝자동측정기기TMS개발_157_1_r1_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 85,
+   "rule": "E06",
+   "maj": "Y",
+   "file": "1020230040785B1_15_1_r1_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 86,
+   "rule": "E04",
+   "maj": "N",
+   "file": "축산질병예방및통제관리를위한ICT기반의지능형스마트안전축사기술개발_319_1_r5_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 87,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020230032361B1_14_2_r3_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 88,
+   "rule": "E04",
+   "maj": "N",
+   "file": "1020230172170B1_11_2_r4_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 89,
+   "rule": "E02",
+   "maj": "Y",
+   "file": "1020240144590B1_20_1_r4_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 90,
+   "rule": "E06",
+   "maj": "U",
+   "file": "1020237001591B1_28_1_r1_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 91,
+   "rule": "E02",
+   "maj": "N",
+   "file": "노지작물벼밀양파자동화기술현장실증및데이터관리플랫폼구축_34_2_r5_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": true,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 92,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020190092258B1_9_1_r2_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 93,
+   "rule": "E05",
+   "maj": "N",
+   "file": "1020230160432B1_1_1_r5_ministral_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 94,
+   "rule": "R03",
+   "maj": "N",
+   "file": "1020237001591B1_28_1_r1_qwen_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 95,
+   "rule": "E02",
+   "maj": "Y",
+   "file": "1020240144590B1_20_1_r1_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 96,
+   "rule": "E04",
+   "maj": "N",
+   "file": "스마트 축산기술 및 연구 동향_64_1_r5_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": true,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 97,
+   "rule": "E04",
+   "maj": "N",
+   "file": "스마트팜국제표준화기반구축_14_1_r2_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "어휘"
+  },
+  {
+   "no": 98,
+   "rule": "E06",
+   "maj": "Y",
+   "file": "지능형스마트팜서비스제공을위한엣지IoT클라우드기반스마트팜데이터서비스플랫폼표준개발_31_2_r5_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": true,
+   "v11_loo_flag": true
+  },
+  {
+   "no": 99,
+   "rule": "E05",
+   "maj": "Y",
+   "file": "IoF2020IoT개방형표준및아키텍쳐를통한글로벌농식품비즈니스통합에코시스템개발_244_1_r3_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": false,
+   "removed_by": "트리거"
+  },
+  {
+   "no": 100,
+   "rule": "E06",
+   "maj": "N",
+   "file": "1020200055941B1_18_1_r2_gemma_ADR.md",
+   "v10_flag": true,
+   "v11_flag": false,
+   "v11_loo_flag": true,
+   "removed_by": "어휘"
+  }
+ ]
+}

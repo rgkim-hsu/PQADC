@@ -1,0 +1,8 @@
+﻿project,component,ncloc,open_issues,issues_per_kloc
+HomeBlaze,src/HomeBlaze.Dynamic,1669,34,20.37
+HomeBlaze,src/HomeBlaze.Philips.Hue,1225,47,38.37
+HomeBlaze,src/HomeBlaze.Services,1562,68,43.53
+Plant-Disease-Detection,backend/app,1199,23,19.18
+Plant-Disease-Detection,backend/app/adapters,373,15,40.21
+Plant-Disease-Detection,scripts,513,13,25.34
+Smart-Farm-moxer,frontend/src/components/plants,1056,13,12.31

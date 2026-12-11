@@ -1,0 +1,10 @@
+﻿item_id,프로젝트,팔,rep,파일,이슈수
+A01,Plant-Disease-Detection,B1-전형,5,Plant-Disease-Detection_r5_qwen_ADR.md,4
+A02,HomeBlaze,B1-전형,4,HomeBlaze_r4_qwen_ADR.md,24
+A03,Smart-Farm-moxer,B1-전형,4,Smart-Farm-moxer_r4_qwen_ADR.md,4
+A04,Smart-Farm-moxer,B1-하단,3,Smart-Farm-moxer_r3_qwen_ADR.md,4
+A05,Plant-Disease-Detection,B1-하단,4,Plant-Disease-Detection_r4_qwen_ADR.md,4
+A06,HomeBlaze,T,1,HomeBlaze_r1_qwen_ADR.md,24
+A07,Plant-Disease-Detection,T,1,Plant-Disease-Detection_r1_qwen_ADR.md,4
+A08,HomeBlaze,B1-하단,3,HomeBlaze_r3_qwen_ADR.md,24
+A09,Smart-Farm-moxer,T,2,Smart-Farm-moxer_r2_qwen_ADR.md,4

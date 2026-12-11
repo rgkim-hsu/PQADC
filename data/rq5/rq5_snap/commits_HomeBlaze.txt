@@ -1,0 +1,12 @@
+@@30c4385	RQ5 AZ6BnozorWOMbpgyTbCL: PropertyCondition.Evaluate 비교 연산자 해석 분리 (A06-ADR004-결정-1)
+
+src/HomeBlaze.Dynamic/PropertyCondition.cs
+@@2c0e753	RQ5 AZ6Bno03rWOMbpgyTbC4: ThingManager.LoadState 상태 속성 종류별 처리 분리 (A06-ADR004-결정-1)
+
+src/HomeBlaze.Services/ThingManager.cs
+@@6dd290c	RQ5 AZ6Bno94rWOMbpgyTbKU: HueBridge.PollAsync 기기 유형별 생성·갱신 처리 분리 (A06-ADR004-결정-1)
+
+src/HomeBlaze.Philips.Hue/HueBridge.cs
+@@7298ab0	RQ5 AZ6Bno94rWOMbpgyTbKS: HueBridge.OnEventStreamMessage 기기 리소스 유형별 처리 분리 (A06-ADR004-결정-1)
+
+src/HomeBlaze.Philips.Hue/HueBridge.cs

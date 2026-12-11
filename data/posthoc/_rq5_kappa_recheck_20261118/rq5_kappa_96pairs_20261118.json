@@ -1,0 +1,41 @@
+{
+ "n_judgments": 288,
+ "n_pairs": 96,
+ "P0": {
+  "fleiss_kappa": 0.0243,
+  "unanimous_rate": 0.6875,
+  "yes": 35,
+  "yes_pct": 12.2,
+  "majority": {
+   "아니오": 91,
+   "예": 5
+  }
+ },
+ "P1": {
+  "fleiss_kappa": -0.0549,
+  "unanimous_rate": 0.8438,
+  "yes": 15,
+  "yes_pct": 5.2,
+  "majority": {
+   "아니오": 96
+  }
+ },
+ "P2": {
+  "fleiss_kappa": -0.0407,
+  "unanimous_rate": 0.8438,
+  "yes": 7,
+  "yes_pct": 2.4,
+  "majority": {
+   "해당없음": 96
+  }
+ },
+ "P3": {
+  "fleiss_kappa": -0.0549,
+  "unanimous_rate": 0.8438,
+  "yes": 0,
+  "yes_pct": 0.0,
+  "majority": {
+   "해당없음": 96
+  }
+ }
+}

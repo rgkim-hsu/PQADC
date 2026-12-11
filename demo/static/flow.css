@@ -1,0 +1,55 @@
+/* 단계 진행 배치: 왼쪽 단계 표시 고정, 오른쪽은 번호 순서대로 위에서 아래로만 진행 (2026-11-21) */
+.flow { display: grid; grid-template-columns: 232px minmax(0, 1fr); gap: 18px; align-items: start; }
+.rail { position: sticky; top: 8px; max-height: calc(100vh - 16px); overflow: auto; }
+.railtitle { font-size: .78rem; color: var(--text-3); margin: 0 0 6px 2px; }
+.rail .stepper { grid-template-columns: 1fr; gap: 0; margin: 0 0 12px; position: relative; }
+.rail .stepper li { border: 0; border-radius: 8px; background: none; padding: 7px 8px 7px 40px; cursor: pointer; min-height: 44px; }
+.rail .stepper li::before { content: attr(data-n); position: absolute; left: 6px; top: 8px; width: 24px; height: 24px; line-height: 24px;
+  text-align: center; border-radius: 50%; background: var(--surface-2); border: 1px solid var(--line); font-size: .8rem; font-weight: 600; color: var(--text-2); }
+.rail .stepper li::after { content: ""; position: absolute; left: 18px; top: 34px; bottom: -8px; width: 2px; background: var(--line); }
+.rail .stepper li:last-child::after { display: none; }
+.rail .stepper li .n { display: none; }
+.rail .stepper li .nm { font-size: .92rem; }
+.rail .stepper li .tm { font-size: .76rem; min-height: 0; }
+.rail .stepper li.run { box-shadow: none; background: var(--accent-soft); }
+.rail .stepper li.run::before { background: var(--accent); border-color: var(--accent); color: #fff; }
+.rail .stepper li.done { background: none; }
+.rail .stepper li.done::before { content: "✓"; background: var(--good); border-color: var(--good); color: #fff; }
+.rail .stepper li.done::after { background: var(--good); }
+.rail .stepper li.cur { outline: 2px solid var(--accent-soft); }
+.rail .stepper li:hover { background: var(--surface-2); }
+.rail .metrics { flex-direction: column; gap: 6px; }
+.rail .metric { min-width: 0; padding: 6px 10px; }
+.rail .metric .v { font-size: 1.05rem; }
+.rail .flowall { width: 100%; font-size: .8rem; padding: 5px 8px; }
+
+.flowmain { min-width: 0; }
+.stage { padding: 0; overflow: hidden; scroll-margin-top: 8px; }
+.stagehead { display: flex; align-items: center; gap: 12px; padding: 10px 16px; cursor: pointer; user-select: none; }
+.stagehead h3 { margin: 0; white-space: nowrap; }
+.stagehead .snum { flex: none; min-width: 34px; height: 34px; line-height: 34px; padding: 0 8px; text-align: center; border-radius: 17px;
+  background: var(--surface-2); border: 1px solid var(--line); font-weight: 700; color: var(--text-2); }
+.stagehead .ssum { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text-2); font-size: .86rem; }
+.stagehead .stog::before { content: "▸"; color: var(--text-3); }
+.stage.open > .stagehead .stog::before { content: "▾"; }
+.stage.open > .stagehead { border-bottom: 1px solid var(--line); }
+.stagebody { display: none; padding: 14px 18px 16px; }
+.stage.open > .stagebody { display: block; }
+.stage.pending > .stagehead { opacity: .55; }
+.stage.run { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+.stage.run > .stagehead .snum { background: var(--accent); border-color: var(--accent); color: #fff; }
+.stage.done > .stagehead .snum { background: var(--good); border-color: var(--good); color: #fff; }
+.stage.prep > .stagehead .snum { font-size: .8rem; }
+.stagebody > .card { border: 0; padding: 0; background: none; margin-bottom: 12px; }
+.stagebody > .card + .card, .stagebody > .controls + .card { border-top: 1px dashed var(--line); padding-top: 12px; border-radius: 0; }
+.stagebody .gen { height: 380px; }
+.stage .imgbox img { max-height: 320px; width: auto; max-width: 100%; }
+
+.loopgroup { border-left: 3px solid var(--accent); padding: 0 0 0 12px; margin: 0 0 14px; }
+.loopgroup > .stage:last-child { margin-bottom: 0; }
+.looplabel { font-size: .82rem; font-weight: 600; color: var(--accent); margin: 0 0 6px; }
+.looplabel small { font-weight: 400; color: var(--text-2); margin-left: 6px; }
+.loopcnt { margin-left: 10px; font-weight: 600; color: var(--text); }
+body.flow-all .stagebody { display: block; }
+@media (max-width: 1100px) { .flow { grid-template-columns: 1fr; } .rail { position: static; max-height: none; } }
+@media print { .rail { position: static; } .stagebody { display: block !important; } }

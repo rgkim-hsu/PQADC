@@ -1,0 +1,484 @@
+﻿key,rule,severity,type,component,line,message,tags
+AZ58futvfeNRQCeuBrw3,python:S3923,MAJOR,BUG,RPi Scripts/air_quality_testing.py,10,Remove this if statement or edit its code blocks so that they're not all the same.,convention;suspicious
+AZ58fusafeNRQCeuBrwt,python:S125,MAJOR,CODE_SMELL,RPi Scripts/bh1750.py,27,Remove this commented out code.,unused
+AZ58fusafeNRQCeuBrwu,python:S1542,MAJOR,CODE_SMELL,RPi Scripts/bh1750.py,30,"Rename function ""convertToNumber"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ58fusafeNRQCeuBrwv,python:S1542,MAJOR,CODE_SMELL,RPi Scripts/bh1750.py,35,"Rename function ""readLight"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ58fusafeNRQCeuBrww,python:PrintStatementUsage,MAJOR,CODE_SMELL,RPi Scripts/bh1750.py,42,Replace print statement by built-in function.,obsolete;python3
+AZ58futofeNRQCeuBrw2,python:S5754,CRITICAL,CODE_SMELL,RPi Scripts/humidity_logger.py,13,Specify an exception class to catch or reraise the exception,bad-practice;error-handling;suspicious
+AZ58fut2feNRQCeuBrw4,python:S1542,MAJOR,CODE_SMELL,RPi Scripts/light_intensity.py,14,"Rename function ""convertToNumber"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ58fut2feNRQCeuBrw5,python:S1542,MAJOR,CODE_SMELL,RPi Scripts/light_intensity.py,19,"Rename function ""readLight"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ58fut-feNRQCeuBrw6,python:S1313,MINOR,CODE_SMELL,RPi Scripts/motor_testig_1.py,23,"Make sure using this hardcoded IP address ""192.168.137.166"" is safe here.",bad-practice;former-hotspot
+AZ58fuuGfeNRQCeuBrw8,python:S1481,MINOR,CODE_SMELL,RPi Scripts/soil.py,24,"Remove the unused local variable ""e"".",unused
+AZ58futffeNRQCeuBrwx,python:S125,MAJOR,CODE_SMELL,RPi Scripts/test.py,26,Remove this commented out code.,unused
+AZ58futffeNRQCeuBrwy,python:S1313,MINOR,CODE_SMELL,RPi Scripts/test.py,52,"Make sure using this hardcoded IP address ""192.168.137.166"" is safe here.",bad-practice;former-hotspot
+AZ58futffeNRQCeuBrw0,python:S5754,CRITICAL,CODE_SMELL,RPi Scripts/test.py,68,Specify an exception class to catch or reraise the exception,bad-practice;error-handling;suspicious
+AZ58futffeNRQCeuBrw1,python:S2772,MINOR,CODE_SMELL,RPi Scripts/test.py,70,"Remove this unneeded ""pass"".",confusing
+AZ58fusRfeNRQCeuBrwq,Web:S7926,MAJOR,CODE_SMELL,smart_greenhouse_website/public/index.html,6,Meta viewport disables zoom via user-scalable=no.,accessibility;html;wcag
+AZ58fusRfeNRQCeuBrwr,Web:AvoidCommentedOutCodeCheck,MAJOR,CODE_SMELL,smart_greenhouse_website/public/index.html,43,Remove this commented out code.,unused
+AZ58fusRfeNRQCeuBrws,Web:AvoidCommentedOutCodeCheck,MAJOR,CODE_SMELL,smart_greenhouse_website/public/index.html,55,Remove this commented out code.,unused
+AZ58fuqMfeNRQCeuBruw,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,179,"Duplicate selector ""h3"", first used at line 171",
+AZ58fuqMfeNRQCeuBrux,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,253,"Duplicate selector "".ps__thumb-y"", first used at line 242",
+AZ58fuqMfeNRQCeuBrum,css:S4656,MAJOR,BUG,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,528,"Duplicate property ""height""",
+AZ58fuqMfeNRQCeuBrun,css:S4656,MAJOR,BUG,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,1518,"Duplicate property ""padding-top""",
+AZ58fuqMfeNRQCeuBruy,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,1529,"Duplicate selector "".nav-tabs .nav-link.active, .nav-tabs .nav-item.show .nav-link"", first used at line 1486",
+AZ58fuqMfeNRQCeuBruz,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,2164,"Duplicate selector ""#app-container"", first used at line 1927",
+AZ58fuqMfeNRQCeuBru0,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,2626,"Duplicate selector ""#app-container"", first used at line 1927",
+AZ58fuqMfeNRQCeuBrui,css:S125,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,2841,Remove this commented out code.,unused
+AZ58fuqMfeNRQCeuBruj,css:S125,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,2842,Remove this commented out code.,unused
+AZ58fuqMfeNRQCeuBruo,css:S4656,MAJOR,BUG,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,2847,"Duplicate property ""background-size""",
+AZ58fuqMfeNRQCeuBru1,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,3309,"Duplicate selector "".alert-dismissible .close"", first used at line 510",
+AZ58fuqMfeNRQCeuBru2,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,3462,"Duplicate selector "".form-control:focus"", first used at line 3449",
+AZ58fuqMfeNRQCeuBru3,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,3524,"Duplicate selector "".custom-checkbox .custom-control-input:checked~.custom-control-label::before, .custom-radio .custom-control-input:checked~.custom-control-label::before"", first used at line 3518",
+AZ58fuqMfeNRQCeuBru4,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,3535,"Duplicate selector "".custom-control-label::before"", first used at line 3503",
+AZ58fuqMfeNRQCeuBruk,css:S125,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,3717,Remove this commented out code.,unused
+AZ58fuqMfeNRQCeuBru5,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,3840,"Duplicate selector "".react-datepicker__input-container input"", first used at line 3819",
+AZ58fuqMfeNRQCeuBru6,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,3850,"Duplicate selector "".react-datepicker"", first used at line 3814",
+AZ58fuqMfeNRQCeuBru7,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,3899,"Duplicate selector "".react-datepicker__day-name, .react-datepicker__day, .react-datepicker__time-name"", first used at line 3861",
+AZ58fuqMfeNRQCeuBru8,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,3905,"Duplicate selector "".react-datepicker__input-container input"", first used at line 3819",
+AZ58fuqMfeNRQCeuBru9,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,3947,"Duplicate selector "".react-datepicker__day--selected, .react-datepicker__day--in-selecting-range, .react-datepicker__day--in-range"", first used at line 3919",
+AZ58fuqMfeNRQCeuBrup,css:S4656,MAJOR,BUG,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,3990,"Duplicate property ""padding""",
+AZ58fuqMfeNRQCeuBruq,css:S4656,MAJOR,BUG,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,4045,"Duplicate property ""height""",
+AZ58fuqMfeNRQCeuBru-,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,4302,"Duplicate selector "".custom-switch .custom-switch-input+.custom-switch-btn"", first used at line 4258",
+AZ58fuqMfeNRQCeuBrul,css:S125,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,4320,Remove this commented out code.,unused
+AZ58fuqMfeNRQCeuBru_,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,4340,"Duplicate selector ""input:-webkit-autofill"", first used at line 4335",
+AZ58fuqMfeNRQCeuBrvA,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,4373,"Duplicate selector "".custom-select"", first used at line 4362",
+AZ58fuqMfeNRQCeuBrvB,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,4400,"Duplicate selector "".custom-file-label"", first used at line 4395",
+AZ58fuqMfeNRQCeuBrvC,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,4416,"Duplicate selector "".custom-file-label::after"", first used at line 4385",
+AZ58fuqMfeNRQCeuBrvD,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,4459,"Duplicate selector "".rc-slider-handle"", first used at line 4438",
+AZ58fuqMfeNRQCeuBrvE,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,4521,"Duplicate selector ""&.prev"", first used at line 4520",
+AZ58fuqMfeNRQCeuBrvF,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,4714,"Duplicate selector "".bs-tooltip-right .arrow::before, .bs-tooltip-auto[x-placement^=""right""] .arrow::before, .bs-tooltip-right .arrow::after, .bs-tooltip-auto[x-placement^=""right""] .arrow::after"", first used at line 4695",
+AZ58fuqMfeNRQCeuBrvG,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,4740,"Duplicate selector "".bs-tooltip-top .arrow::before, .bs-tooltip-auto[x-placement^=""top""] .arrow::before, .bs-tooltip-top .arrow::after, .bs-tooltip-auto[x-placement^=""top""] .arrow::after"", first used at line 4727",
+AZ58fuqMfeNRQCeuBrvH,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,4760,"Duplicate selector "".bs-tooltip-bottom .arrow::before, .bs-tooltip-auto[x-placement^=""bottom""] .arrow::before, .bs-tooltip-bottom .arrow::after, .bs-tooltip-auto[x-placement^=""bottom""] .arrow::after"", first used at line 4747",
+AZ58fuqMfeNRQCeuBrvI,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,4786,"Duplicate selector "".bs-tooltip-left .arrow::before, .bs-tooltip-auto[x-placement^=""left""] .arrow::before, .bs-tooltip-left .arrow::after, .bs-tooltip-auto[x-placement^=""left""] .arrow::after"", first used at line 4773",
+AZ58fuqMfeNRQCeuBruu,css:S4649,MAJOR,BUG,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,4814,Missing generic font family,
+AZ58fuqMfeNRQCeuBrvJ,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,4828,"Duplicate selector "".notification"", first used at line 3335",
+AZ58fuqMfeNRQCeuBruv,css:S4649,MAJOR,BUG,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,5157,Missing generic font family,
+AZ58fuqMfeNRQCeuBrut,css:S4657,CRITICAL,BUG,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,5250,"Overridden property ""outline-color"" by shorthand ""outline""",
+AZ58fuqMfeNRQCeuBrur,css:S4656,MAJOR,BUG,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,5567,"Duplicate property ""color""",
+AZ58fuqMfeNRQCeuBrus,css:S4656,MAJOR,BUG,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,5650,"Duplicate property ""color""",
+AZ58fuqMfeNRQCeuBrvK,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,5732,"Duplicate selector "".has-float-label label::after, .has-float-label>span::after"", first used at line 5707",
+AZ58fuqMfeNRQCeuBrvL,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,5946,"Duplicate selector "".form-group.has-top-label .form-control, .form-group.has-top-label .react-tagsinput, .form-group.has-top-label .react-datepicker__input-container input, .form-group.has-top-label .react-select__value-container"", first used at line 5814",
+AZ58fuqMfeNRQCeuBrvM,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,6106,"Duplicate selector "".vjs-progress-holder"", first used at line 6091",
+AZ58fuqMfeNRQCeuBrvN,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,6120,"Duplicate selector "".vjs-play-progress:before"", first used at line 6101",
+AZ58fuqMfeNRQCeuBrvO,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,6149,"Duplicate selector "".vjs-control-bar"", first used at line 6141",
+AZ58fuqMfeNRQCeuBrvP,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,6914,"Duplicate selector "".mobile-menu"", first used at line 6183",
+AZ58fuqMfeNRQCeuBrvQ,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,7271,"Duplicate selector ""&>li:before,   &>li:after"", first used at line 7261",
+AZ58fuqMfeNRQCeuBrvR,css:S4666,MAJOR,CODE_SMELL,smart_greenhouse_website/src/assets/css/sass/_gogo.style.scss,7277,"Duplicate selector ""&>li:after"", first used at line 7267",
+AZ58fuq5feNRQCeuBrvT,css:S4649,MAJOR,BUG,smart_greenhouse_website/src/assets/fonts/iconsmind/style.css,13,Missing generic font family,
+AZ58fuqYfeNRQCeuBrvS,css:S4649,MAJOR,BUG,smart_greenhouse_website/src/assets/fonts/simple-line-icons/css/simple-line-icons.css,201,Missing generic font family,
+AZ58fumtfeNRQCeuBrq8,javascript:S6788,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ApplicationMenu/index.js,16,Do not use findDOMNode. It doesn't work with function components and is deprecated in StrictMode.,react
+AZ58fumtfeNRQCeuBrq9,javascript:S7735,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ApplicationMenu/index.js,27,Unexpected negated condition.,readability
+AZ58fumtfeNRQCeuBrq-,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ApplicationMenu/index.js,56,'children' is missing in props validation,react
+AZ58fuo0feNRQCeuBrtE,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/BreadcrumbContainer/index.js,18,'heading' is missing in props validation,react
+AZ58fuo0feNRQCeuBrtF,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/BreadcrumbContainer/index.js,18,'match' is missing in props validation,react
+AZ58fuo0feNRQCeuBrtG,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/BreadcrumbContainer/index.js,27,'match' is missing in props validation,react
+AZ58fuo0feNRQCeuBrtH,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/BreadcrumbContainer/index.js,28,'match.path' is missing in props validation,react
+AZ58fuo0feNRQCeuBrtI,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/BreadcrumbContainer/index.js,28,'match.path.substr' is missing in props validation,react
+AZ58fuo0feNRQCeuBrtJ,javascript:S7765,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/BreadcrumbContainer/index.js,30,"Use `.includes()`, rather than `.indexOf()`, when checking for existence.",es2016;readability
+AZ58fuo0feNRQCeuBrtK,javascript:S7765,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/BreadcrumbContainer/index.js,31,"Use `.includes()`, rather than `.indexOf()`, when checking for existence.",es2016;readability
+AZ58fuo0feNRQCeuBrtL,javascript:S6749,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/BreadcrumbContainer/index.js,34,A fragment with only one child is redundant.,react
+AZ58fuo0feNRQCeuBrtM,javascript:S6479,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/BreadcrumbContainer/index.js,38,Do not use Array index in keys,jsx;performance;react
+AZ58fuo0feNRQCeuBrtN,javascript:S7735,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/BreadcrumbContainer/index.js,39,Unexpected negated condition.,readability
+AZ58fupefeNRQCeuBrtq,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,22,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrtr,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,23,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrts,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,24,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrtt,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,27,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrtu,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,28,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrtv,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,29,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrtw,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,30,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrtx,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,31,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrty,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,33,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrtz,javascript:S7773,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,33,Prefer `Number.parseFloat` over `parseFloat`.,convention;es2015
+AZ58fupefeNRQCeuBrt0,javascript:S7773,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,46,Prefer `Number.parseFloat` over `parseFloat`.,convention;es2015
+AZ58fupefeNRQCeuBrt1,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,56,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrt2,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,64,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrt3,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,72,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrt4,javascript:S6791,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,83,componentWillMount is unsafe for use in async rendering.,react
+AZ58fupefeNRQCeuBrt5,javascript:S6441,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,104,"Remove this property or method or refactor ""PolarShadow"", as ""chart_instance"" is not used inside component body",react
+AZ58fupefeNRQCeuBrt6,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,104,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fupefeNRQCeuBrt7,javascript:S6791,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,113,componentWillMount is unsafe for use in async rendering.,react
+AZ58fupefeNRQCeuBrt8,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,118,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrt-,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,135,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fupefeNRQCeuBrt9,javascript:S6441,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,135,"Remove this property or method or refactor ""LineShadow"", as ""chart_instance"" is not used inside component body",react
+AZ58fupefeNRQCeuBrt_,javascript:S6791,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,144,componentWillMount is unsafe for use in async rendering.,react
+AZ58fupefeNRQCeuBruA,javascript:S6441,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,165,"Remove this property or method or refactor ""ScatterShadow"", as ""chart_instance"" is not used inside component body",react
+AZ58fupefeNRQCeuBruB,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,165,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fupefeNRQCeuBruC,javascript:S6791,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,174,componentWillMount is unsafe for use in async rendering.,react
+AZ58fupefeNRQCeuBruD,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,179,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBruE,javascript:S6441,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,195,"Remove this property or method or refactor ""BarShadow"", as ""chart_instance"" is not used inside component body",react
+AZ58fupefeNRQCeuBruF,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,195,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fupefeNRQCeuBruG,javascript:S6791,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,204,componentWillMount is unsafe for use in async rendering.,react
+AZ58fupefeNRQCeuBruH,javascript:S6441,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,225,"Remove this property or method or refactor ""RadarShadow"", as ""chart_instance"" is not used inside component body",react
+AZ58fupefeNRQCeuBruI,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,225,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fupefeNRQCeuBruJ,javascript:S6791,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,234,componentWillMount is unsafe for use in async rendering.,react
+AZ58fupefeNRQCeuBruK,javascript:S6441,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,255,"Remove this property or method or refactor ""PieShadow"", as ""chart_instance"" is not used inside component body",react
+AZ58fupefeNRQCeuBruL,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,255,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fupefeNRQCeuBruM,javascript:S6791,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,264,componentWillMount is unsafe for use in async rendering.,react
+AZ58fupefeNRQCeuBruN,javascript:S6441,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,285,"Remove this property or method or refactor ""DoughnutShadow"", as ""chart_instance"" is not used inside component body",react
+AZ58fupefeNRQCeuBruO,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,285,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fupefeNRQCeuBruP,javascript:S6791,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,303,componentWillMount is unsafe for use in async rendering.,react
+AZ58fupefeNRQCeuBruQ,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,309,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fupefeNRQCeuBruR,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,310,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBruS,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,311,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBruT,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,312,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBruU,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,313,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBruV,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,314,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBruW,javascript:S6441,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,346,"Remove this property or method or refactor ""SmallLineChart"", as ""chart_instance"" is not used inside component body",react
+AZ58fupefeNRQCeuBruX,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,346,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fupefeNRQCeuBruY,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,381,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fupefeNRQCeuBruZ,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,382,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrua,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,383,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrub,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,384,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBruc,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,393,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrud,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,394,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupefeNRQCeuBrue,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/Charts/index.js,395,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58funHfeNRQCeuBrrS,javascript:S6788,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,22,Do not use findDOMNode. It doesn't work with function components and is deprecated in StrictMode.,react
+AZ58funHfeNRQCeuBrrT,javascript:S7735,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,28,Unexpected negated condition.,readability
+AZ58funHfeNRQCeuBrrU,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,42,Prefer `globalThis` over `window`.,es2020;portability
+AZ58funHfeNRQCeuBrrV,javascript:S6791,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,46,componentWillMount is unsafe for use in async rendering.,react
+AZ58funHfeNRQCeuBrrW,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,77,Anchor used as a button. Anchors are primarily expected to navigate. Use the button element instead.,accessibility;react
+AZ58funHfeNRQCeuBrrX,javascript:S6827,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,77,Anchors must have content and the content must be accessible by a screen reader.,accessibility;react
+AZ58funHfeNRQCeuBrrY,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,78,Anchor used as a button. Anchors are primarily expected to navigate. Use the button element instead.,accessibility;react
+AZ58funHfeNRQCeuBrrZ,javascript:S6827,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,78,Anchors must have content and the content must be accessible by a screen reader.,accessibility;react
+AZ58funHfeNRQCeuBrra,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,79,Anchor used as a button. Anchors are primarily expected to navigate. Use the button element instead.,accessibility;react
+AZ58funHfeNRQCeuBrrb,javascript:S6827,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,79,Anchors must have content and the content must be accessible by a screen reader.,accessibility;react
+AZ58funHfeNRQCeuBrrc,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,80,Anchor used as a button. Anchors are primarily expected to navigate. Use the button element instead.,accessibility;react
+AZ58funHfeNRQCeuBrrd,javascript:S6827,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,80,Anchors must have content and the content must be accessible by a screen reader.,accessibility;react
+AZ58funHfeNRQCeuBrre,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,81,Anchor used as a button. Anchors are primarily expected to navigate. Use the button element instead.,accessibility;react
+AZ58funHfeNRQCeuBrrf,javascript:S6827,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,81,Anchors must have content and the content must be accessible by a screen reader.,accessibility;react
+AZ58funHfeNRQCeuBrrg,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,85,Anchor used as a button. Anchors are primarily expected to navigate. Use the button element instead.,accessibility;react
+AZ58funHfeNRQCeuBrrh,javascript:S6827,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,85,Anchors must have content and the content must be accessible by a screen reader.,accessibility;react
+AZ58funHfeNRQCeuBrri,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,86,Anchor used as a button. Anchors are primarily expected to navigate. Use the button element instead.,accessibility;react
+AZ58funHfeNRQCeuBrrj,javascript:S6827,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,86,Anchors must have content and the content must be accessible by a screen reader.,accessibility;react
+AZ58funHfeNRQCeuBrrk,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,87,Anchor used as a button. Anchors are primarily expected to navigate. Use the button element instead.,accessibility;react
+AZ58funHfeNRQCeuBrrl,javascript:S6827,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,87,Anchors must have content and the content must be accessible by a screen reader.,accessibility;react
+AZ58funHfeNRQCeuBrrm,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,88,Anchor used as a button. Anchors are primarily expected to navigate. Use the button element instead.,accessibility;react
+AZ58funHfeNRQCeuBrrn,javascript:S6827,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,88,Anchors must have content and the content must be accessible by a screen reader.,accessibility;react
+AZ58funHfeNRQCeuBrro,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,89,Anchor used as a button. Anchors are primarily expected to navigate. Use the button element instead.,accessibility;react
+AZ58funHfeNRQCeuBrrp,javascript:S6827,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,89,Anchors must have content and the content must be accessible by a screen reader.,accessibility;react
+AZ58funHfeNRQCeuBrrq,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ColorSwitcher/index.js,92,Anchor used as a button. Anchors are primarily expected to navigate. Use the button element instead.,accessibility;react
+AZ58fuo8feNRQCeuBrtO,javascript:S1128,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/CustomBootstrap/index.js,1,Remove this unused import of 'Component'.,es2015;type-dependent;unused
+AZ58fuo8feNRQCeuBrtP,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/CustomBootstrap/index.js,7,'className' is missing in props validation,react
+AZ58fuojfeNRQCeuBrsv,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/CustomSelectInput/index.js,5,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fuojfeNRQCeuBrsw,javascript:S6661,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/CustomSelectInput/index.js,5,Use an object spread instead of `Object.assign` eg: `{ ...foo }`.,es2018
+AZ58fuobfeNRQCeuBrsi,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/DataTables/pagination.js,20,'page' is missing in props validation,react
+AZ58fuobfeNRQCeuBrsj,javascript:S6791,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/DataTables/pagination.js,24,componentWillReceiveProps is unsafe for use in async rendering.,react
+AZ58fuobfeNRQCeuBrsk,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/DataTables/pagination.js,25,'page' is missing in props validation,react
+AZ58fuobfeNRQCeuBrsl,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/DataTables/pagination.js,30,'page' is missing in props validation,react
+AZ58fuobfeNRQCeuBrsm,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/DataTables/pagination.js,32,'pages' is missing in props validation,react
+AZ58fuobfeNRQCeuBrsn,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/DataTables/pagination.js,38,'page' is missing in props validation,react
+AZ58fuobfeNRQCeuBrso,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/DataTables/pagination.js,39,'onPageChange' is missing in props validation,react
+AZ58fuobfeNRQCeuBrsp,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/DataTables/pagination.js,48,'page' is missing in props validation,react
+AZ58fuobfeNRQCeuBrsq,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/DataTables/pagination.js,56,'pages' is missing in props validation,react
+AZ58fuobfeNRQCeuBrsr,javascript:S6644,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/DataTables/pagination.js,59,Unnecessary use of boolean literals in conditional expression.,
+AZ58fuobfeNRQCeuBrss,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/DataTables/pagination.js,73,'page' is missing in props validation,react
+AZ58fuobfeNRQCeuBrst,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/DataTables/pagination.js,74,'canPrevious' is missing in props validation,react
+AZ58fuobfeNRQCeuBrsu,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/DataTables/pagination.js,75,'canNext' is missing in props validation,react
+AZ58fuorfeNRQCeuBrsx,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,54,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fuorfeNRQCeuBrsy,javascript:S6848,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,71,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",accessibility;react
+AZ58fuorfeNRQCeuBrsz,javascript:S1082,MINOR,BUG,smart_greenhouse_website/src/components/EditorDraft/index.js,71,"Visible, non-interactive elements with click handlers must have at least one keyboard listener.",accessibility;react
+AZ58fuorfeNRQCeuBrs0,javascript:S6790,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,78,Using string literals in ref attributes is deprecated.,react
+AZ58fuorfeNRQCeuBrs1,javascript:S1301,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,89,"Replace this ""switch"" statement by ""if"" statements to increase readability.",bad-practice
+AZ58fuorfeNRQCeuBrs2,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,100,'onToggle' is missing in props validation,react
+AZ58fuorfeNRQCeuBrs3,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,100,'style' is missing in props validation,react
+AZ58fuorfeNRQCeuBrs4,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,106,'active' is missing in props validation,react
+AZ58fuorfeNRQCeuBrs5,javascript:S6848,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,111,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",accessibility;react
+AZ58fuorfeNRQCeuBrs6,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,112,'label' is missing in props validation,react
+AZ58fuorfeNRQCeuBrs7,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,132,'editorState' is missing in props validation,react
+AZ58fuorfeNRQCeuBrs8,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,133,'editorState.getSelection' is missing in props validation,react
+AZ58fuorfeNRQCeuBrs9,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,135,'editorState.getCurrentContent' is missing in props validation,react
+AZ58fuorfeNRQCeuBrs-,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,146,'onToggle' is missing in props validation,react
+AZ58fuorfeNRQCeuBrs_,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,154,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fuorfeNRQCeuBrtA,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,162,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fuorfeNRQCeuBrtB,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,162,'editorState' is missing in props validation,react
+AZ58fuorfeNRQCeuBrtC,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,162,'editorState.getCurrentInlineStyle' is missing in props validation,react
+AZ58fuorfeNRQCeuBrtD,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/EditorDraft/index.js,170,'onToggle' is missing in props validation,react
+AZ58ful6feNRQCeuBrqn,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionBlog.js,14,'intl.messages' is missing in props validation,react
+AZ58ful6feNRQCeuBrqo,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionBlog.js,14,'intl' is missing in props validation,react
+AZ58ful6feNRQCeuBrqp,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionBlog.js,40,'intl.messages.lp.blogsection.title-1' is missing in props validation,react
+AZ58ful6feNRQCeuBrqq,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionBlog.js,49,'intl.messages.lp.blogsection.detail-1' is missing in props validation,react
+AZ58ful6feNRQCeuBrqr,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionBlog.js,77,'intl.messages.lp.blogsection.title-2' is missing in props validation,react
+AZ58ful6feNRQCeuBrqs,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionBlog.js,86,'intl.messages.lp.blogsection.detail-2' is missing in props validation,react
+AZ58ful6feNRQCeuBrqt,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionBlog.js,113,'intl.messages.lp.blogsection.title-3' is missing in props validation,react
+AZ58ful6feNRQCeuBrqu,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionBlog.js,122,'intl.messages.lp.blogsection.detail-3' is missing in props validation,react
+AZ58ful6feNRQCeuBrqv,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionBlog.js,149,'intl.messages.lp.blogsection.title-4' is missing in props validation,react
+AZ58ful6feNRQCeuBrqw,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionBlog.js,158,'intl.messages.lp.blogsection.detail-4' is missing in props validation,react
+AZ58fulWfeNRQCeuBrqa,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionCareerHerd.js,18,'onClick' is missing in props validation,react
+AZ58fumMfeNRQCeuBrqy,javascript:S1128,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionConnect.js,2,Remove this unused import of 'Button'.,es2015;type-dependent;unused
+AZ58fulnfeNRQCeuBrqk,javascript:S1128,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFeatureCarousel.js,2,Remove this unused import of 'NavLink'.,es2015;type-dependent;unused
+AZ58fulnfeNRQCeuBrql,javascript:S1128,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFeatureCarousel.js,4,Remove this unused import of 'IntlMessages'.,es2015;type-dependent;unused
+AZ58fui3feNRQCeuBrpY,javascript:S1128,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFeaturesScreens.js,2,Remove this unused import of 'Card'.,es2015;type-dependent;unused
+AZ58fui3feNRQCeuBrpZ,javascript:S1128,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFeaturesScreens.js,2,Remove this unused import of 'Button'.,es2015;type-dependent;unused
+AZ58fui3feNRQCeuBrpa,javascript:S1128,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFeaturesScreens.js,2,Remove this unused import of 'CardTitle'.,es2015;type-dependent;unused
+AZ58fui3feNRQCeuBrpb,javascript:S1128,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFeaturesScreens.js,2,Remove this unused import of 'CardText'.,es2015;type-dependent;unused
+AZ58fulefeNRQCeuBrqb,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFeedback.js,13,'intl' is missing in props validation,react
+AZ58fulefeNRQCeuBrqc,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFeedback.js,13,'intl.messages' is missing in props validation,react
+AZ58fulefeNRQCeuBrqd,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFeedback.js,13,'intl.messages.lp.feedback.default' is missing in props validation,react
+AZ58fulefeNRQCeuBrqe,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFeedback.js,17,'intl.messages' is missing in props validation,react
+AZ58fulefeNRQCeuBrqf,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFeedback.js,17,'intl' is missing in props validation,react
+AZ58fulefeNRQCeuBrqg,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFeedback.js,22,'intl.messages.lp.feedback.dislike' is missing in props validation,react
+AZ58fulefeNRQCeuBrqh,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFeedback.js,28,'intl.messages.lp.feedback.like' is missing in props validation,react
+AZ58fulefeNRQCeuBrqi,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFeedback.js,34,'intl.messages.lp.feedback.nay' is missing in props validation,react
+AZ58fulefeNRQCeuBrqj,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFeedback.js,37,'intl.messages.lp.feedback.yay' is missing in props validation,react
+AZ58fulOfeNRQCeuBrqI,javascript:S1128,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,2,Remove this unused import of 'Button'.,es2015;type-dependent;unused
+AZ58fulOfeNRQCeuBrqJ,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,34,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fulOfeNRQCeuBrqK,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,46,'onClick' is missing in props validation,react
+AZ58fulOfeNRQCeuBrqL,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,60,Anchor used as a button. Anchors are primarily expected to navigate. Use the button element instead.,accessibility;react
+AZ58fulOfeNRQCeuBrqM,javascript:S6848,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,60,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",accessibility;react
+AZ58fulOfeNRQCeuBrqN,javascript:S1082,MINOR,BUG,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,60,"Visible, non-interactive elements with click handlers must have at least one keyboard listener.",accessibility;react
+AZ58fulOfeNRQCeuBrqO,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,96,Anchor used as a button. Anchors are primarily expected to navigate. Use the button element instead.,accessibility;react
+AZ58fulOfeNRQCeuBrqP,javascript:S6848,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,96,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",accessibility;react
+AZ58fulOfeNRQCeuBrqQ,javascript:S1082,MINOR,BUG,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,96,"Visible, non-interactive elements with click handlers must have at least one keyboard listener.",accessibility;react
+AZ58fulOfeNRQCeuBrqR,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,132,Anchor used as a button. Anchors are primarily expected to navigate. Use the button element instead.,accessibility;react
+AZ58fulOfeNRQCeuBrqS,javascript:S6848,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,132,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",accessibility;react
+AZ58fulOfeNRQCeuBrqT,javascript:S1082,MINOR,BUG,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,132,"Visible, non-interactive elements with click handlers must have at least one keyboard listener.",accessibility;react
+AZ58fulOfeNRQCeuBrqU,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,168,Anchor used as a button. Anchors are primarily expected to navigate. Use the button element instead.,accessibility;react
+AZ58fulOfeNRQCeuBrqV,javascript:S6848,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,168,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",accessibility;react
+AZ58fulOfeNRQCeuBrqW,javascript:S1082,MINOR,BUG,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,168,"Visible, non-interactive elements with click handlers must have at least one keyboard listener.",accessibility;react
+AZ58fulOfeNRQCeuBrqX,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,209,"The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles.",accessibility;react
+AZ58fulOfeNRQCeuBrqY,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,212,"The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles.",accessibility;react
+AZ58fulOfeNRQCeuBrqZ,javascript:S6844,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionFooter.js,215,"The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles.",accessibility;react
+AZ58fulEfeNRQCeuBrqG,javascript:S6647,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionHeroHome.js,8,Useless constructor.,es2015
+AZ58fulEfeNRQCeuBrqH,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionHeroHome.js,22,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fuk8feNRQCeuBrqC,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionHeroSub.js,17,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fuk8feNRQCeuBrqD,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionHeroSub.js,27,'title' is missing in props validation,react
+AZ58fuk8feNRQCeuBrqE,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionHeroSub.js,30,'detail' is missing in props validation,react
+AZ58fuk8feNRQCeuBrqF,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionHeroSub.js,32,'children' is missing in props validation,react
+AZ58fukyfeNRQCeuBrpc,javascript:S3863,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,4,'reactstrap' imported multiple times.,es2015
+AZ58fukyfeNRQCeuBrpd,javascript:S1128,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,9,Remove this unused import of 'DropdownItem'.,es2015;type-dependent;unused
+AZ58fukyfeNRQCeuBrpe,javascript:S3863,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,11,'reactstrap' imported multiple times.,es2015
+AZ58fukyfeNRQCeuBrpf,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,17,'onMobileMenuToggle' is missing in props validation,react
+AZ58fukyfeNRQCeuBrpg,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,27,Prefer `globalThis` over `window`.,es2020;portability
+AZ58fukyfeNRQCeuBrph,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,32,Prefer `globalThis` over `window`.,es2020;portability
+AZ58fukyfeNRQCeuBrpi,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,32,Prefer `globalThis` over `window`.,es2020;portability
+AZ58fukyfeNRQCeuBrpj,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,32,Prefer `globalThis` over `window`.,es2020;portability
+AZ58fukyfeNRQCeuBrpk,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,50,Prefer `globalThis` over `window`.,es2020;portability
+AZ58fukyfeNRQCeuBrpl,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,55,Prefer `globalThis` over `window`.,es2020;portability
+AZ58fukyfeNRQCeuBrpm,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,60,Prefer `globalThis` over `window`.,es2020;portability
+AZ58fukyfeNRQCeuBrpn,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,100,'onUnmountingMenu' is missing in props validation,react
+AZ58fukyfeNRQCeuBrpo,javascript:S6788,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,104,Do not use findDOMNode. It doesn't work with function components and is deprecated in StrictMode.,react
+AZ58fukyfeNRQCeuBrpp,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,108,'onUnmountingMenu' is missing in props validation,react
+AZ58fukyfeNRQCeuBrpq,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,118,Prefer `globalThis` over `window`.,es2020;portability
+AZ58fukyfeNRQCeuBrpr,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,123,Prefer `globalThis` over `window`.,es2020;portability
+AZ58fukyfeNRQCeuBrps,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,123,Prefer `globalThis` over `window`.,es2020;portability
+AZ58fukyfeNRQCeuBrpt,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,123,Prefer `globalThis` over `window`.,es2020;portability
+AZ58fukzfeNRQCeuBrpu,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,141,Prefer `globalThis` over `window`.,es2020;portability
+AZ58fukzfeNRQCeuBrpv,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,146,Prefer `globalThis` over `window`.,es2020;portability
+AZ58fukzfeNRQCeuBrpw,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,155,Prefer `globalThis` over `window`.,es2020;portability
+AZ58fukzfeNRQCeuBrpx,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,160,Prefer `globalThis` over `window`.,es2020;portability
+AZ58fukzfeNRQCeuBrpy,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,175,'onMobileMenuToggle' is missing in props validation,react
+AZ58fukzfeNRQCeuBrpz,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,184,'onClick' is missing in props validation,react
+AZ58fukzfeNRQCeuBrp0,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,195,'onClick' is missing in props validation,react
+AZ58fukzfeNRQCeuBrp1,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,205,'onClick' is missing in props validation,react
+AZ58fukzfeNRQCeuBrp2,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,215,'onClick' is missing in props validation,react
+AZ58fukzfeNRQCeuBrp3,javascript:S125,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,221,Remove this commented out code.,unused
+AZ58fukzfeNRQCeuBrp4,javascript:S4144,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,264,Update this function so that its implementation is not identical to the one on line 91.,confusing;duplicate;suspicious
+AZ58fukzfeNRQCeuBrp5,javascript:S4144,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,269,Update this function so that its implementation is not identical to the one on line 96.,confusing;duplicate;suspicious
+AZ58fukzfeNRQCeuBrp6,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,273,'onUnmountingMenu' is missing in props validation,react
+AZ58fukzfeNRQCeuBrp7,javascript:S4144,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,276,Update this function so that its implementation is not identical to the one on line 103.,confusing;duplicate;suspicious
+AZ58fukzfeNRQCeuBrp8,javascript:S6788,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,277,Do not use findDOMNode. It doesn't work with function components and is deprecated in StrictMode.,react
+AZ58fukzfeNRQCeuBrp9,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,281,'onUnmountingMenu' is missing in props validation,react
+AZ58fukzfeNRQCeuBrp-,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,290,'onClick' is missing in props validation,react
+AZ58fukzfeNRQCeuBrp_,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,297,'onClick' is missing in props validation,react
+AZ58fukzfeNRQCeuBrqA,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,302,'onClick' is missing in props validation,react
+AZ58fukzfeNRQCeuBrqB,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionMenu.js,307,'onClick' is missing in props validation,react
+AZ58fumTfeNRQCeuBrq0,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionNewsletter.js,9,'intl' is missing in props validation,react
+AZ58fumTfeNRQCeuBrqz,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionNewsletter.js,9,'intl.messages' is missing in props validation,react
+AZ58fumTfeNRQCeuBrq1,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionNewsletter.js,21,'intl.messages.lp.newsletter.placeholder' is missing in props validation,react
+AZ58fulwfeNRQCeuBrqm,javascript:S1128,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionNumbers.js,6,Remove this unused import of 'NavLink'.,es2015;type-dependent;unused
+AZ58fumcfeNRQCeuBrq2,javascript:S1128,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/LandingPage/SectionPricingComparison.js,2,Remove this unused import of 'NavLink'.,es2015;type-dependent;unused
+AZ58funQfeNRQCeuBrrr,javascript:S1186,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/List/Pagination.js,5,Unexpected empty method 'componentDidMount'.,suspicious
+AZ58funQfeNRQCeuBrrs,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/List/Pagination.js,7,'onChangePage' is missing in props validation,react
+AZ58funQfeNRQCeuBrrt,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/List/Pagination.js,11,'totalPage' is missing in props validation,react
+AZ58funQfeNRQCeuBrru,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/List/Pagination.js,12,'currentPage' is missing in props validation,react
+AZ58funQfeNRQCeuBrrv,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/List/Pagination.js,13,'numberLimit' is missing in props validation,react
+AZ58funQfeNRQCeuBrrw,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/List/Pagination.js,14,'lastIsActive' is missing in props validation,react
+AZ58funQfeNRQCeuBrrx,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/List/Pagination.js,15,'firstIsActive' is missing in props validation,react
+AZ58funQfeNRQCeuBrry,javascript:S1854,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/List/Pagination.js,19,"Remove this useless assignment to variable ""endPoint"".",cwe;unused
+AZ58funQfeNRQCeuBrrz,javascript:S4165,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/List/Pagination.js,22,"Review this redundant assignment: ""startPoint"" already holds the assigned value along all execution paths.",redundant
+AZ58funQfeNRQCeuBrr0,javascript:S7773,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/List/Pagination.js,24,Prefer `Number.parseInt` over `parseInt`.,convention;es2015
+AZ58funQfeNRQCeuBrr1,javascript:S4165,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/List/Pagination.js,25,"Review this redundant assignment: ""startPoint"" already holds the assigned value along all execution paths.",redundant
+AZ58funQfeNRQCeuBrr2,javascript:S4165,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/List/Pagination.js,26,"Review this redundant assignment: ""endPoint"" already holds the assigned value along all execution paths.",redundant
+AZ58funQfeNRQCeuBrr3,javascript:S7773,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/List/Pagination.js,27,Prefer `Number.parseInt` over `parseInt`.,convention;es2015
+AZ58funQfeNRQCeuBrr4,javascript:S7773,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/List/Pagination.js,28,Prefer `Number.parseInt` over `parseInt`.,convention;es2015
+AZ58funQfeNRQCeuBrr5,javascript:S7773,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/List/Pagination.js,29,Prefer `Number.parseInt` over `parseInt`.,convention;es2015
+AZ58funQfeNRQCeuBrr6,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/List/Pagination.js,36,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupFfeNRQCeuBrtQ,javascript:S6756,MAJOR,BUG,smart_greenhouse_website/src/components/PopoverTooltip/index.js,22,Use callback in setState when referencing the previous state.,react
+AZ58fupFfeNRQCeuBrtR,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/PopoverTooltip/index.js,32,'id' is missing in props validation,react
+AZ58fupFfeNRQCeuBrtS,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/PopoverTooltip/index.js,35,'item' is missing in props validation,react
+AZ58fupFfeNRQCeuBrtT,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/PopoverTooltip/index.js,35,'item.text' is missing in props validation,react
+AZ58fupFfeNRQCeuBrtU,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/PopoverTooltip/index.js,38,'item' is missing in props validation,react
+AZ58fupFfeNRQCeuBrtV,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/PopoverTooltip/index.js,38,'item.placement' is missing in props validation,react
+AZ58fupFfeNRQCeuBrtW,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/PopoverTooltip/index.js,40,'id' is missing in props validation,react
+AZ58fupFfeNRQCeuBrtX,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/PopoverTooltip/index.js,43,'item' is missing in props validation,react
+AZ58fupFfeNRQCeuBrtY,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/PopoverTooltip/index.js,43,'item.body' is missing in props validation,react
+AZ58fupFfeNRQCeuBrtZ,javascript:S6756,MAJOR,BUG,smart_greenhouse_website/src/components/PopoverTooltip/index.js,62,Use callback in setState when referencing the previous state.,react
+AZ58fupFfeNRQCeuBrta,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/PopoverTooltip/index.js,72,'id' is missing in props validation,react
+AZ58fupFfeNRQCeuBrtb,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/PopoverTooltip/index.js,74,'item' is missing in props validation,react
+AZ58fupFfeNRQCeuBrtc,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/PopoverTooltip/index.js,74,'item.text' is missing in props validation,react
+AZ58fupFfeNRQCeuBrtd,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/PopoverTooltip/index.js,77,'item' is missing in props validation,react
+AZ58fupFfeNRQCeuBrte,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/PopoverTooltip/index.js,77,'item.placement' is missing in props validation,react
+AZ58fupFfeNRQCeuBrtf,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/PopoverTooltip/index.js,79,'id' is missing in props validation,react
+AZ58fupFfeNRQCeuBrtg,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/PopoverTooltip/index.js,82,'item' is missing in props validation,react
+AZ58fupFfeNRQCeuBrth,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/PopoverTooltip/index.js,82,'item.body' is missing in props validation,react
+AZ58fuoJfeNRQCeuBrsN,javascript:S6661,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Rating/index.js,12,Use an object spread instead of `Object.assign` eg: `{ ...foo }`.,es2018
+AZ58fuoJfeNRQCeuBrsO,javascript:S878,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/Rating/index.js,20,Unexpected use of comma operator.,
+AZ58fumlfeNRQCeuBrq3,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactAutosuggest/index.js,21,'data' is missing in props validation,react
+AZ58fumlfeNRQCeuBrq4,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactAutosuggest/index.js,44,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fumlfeNRQCeuBrq5,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactAutosuggest/index.js,44,'onChange' is missing in props validation,react
+AZ58fumlfeNRQCeuBrq6,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactAutosuggest/index.js,44,'onChange' is missing in props validation,react
+AZ58fumlfeNRQCeuBrq7,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactAutosuggest/index.js,62,'placeholder' is missing in props validation,react
+AZ58funwfeNRQCeuBrsB,javascript:S6775,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactNotifications/Notification.js,19,"defaultProp ""message"" defined for isRequired propType.",react
+AZ58funwfeNRQCeuBrsC,javascript:S6848,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactNotifications/Notification.js,62,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",accessibility;react
+AZ58funwfeNRQCeuBrsD,javascript:S1082,MINOR,BUG,smart_greenhouse_website/src/components/ReactNotifications/Notification.js,62,"Visible, non-interactive elements with click handlers must have at least one keyboard listener.",accessibility;react
+AZ58fungfeNRQCeuBrr9,javascript:S6791,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactNotifications/NotificationContainer.js,21,componentWillMount is unsafe for use in async rendering.,react
+AZ58funofeNRQCeuBrr-,javascript:S7772,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactNotifications/NotificationManager.js,1,Prefer `node:events` over `events`.,convention;import;nodejs
+AZ58funofeNRQCeuBrr_,javascript:S7767,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactNotifications/NotificationManager.js,6,Use `Math.trunc` instead of `| 0`.,confusing;es2015
+AZ58funXfeNRQCeuBrr7,javascript:S6775,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactNotifications/Notifications.js,16,"defaultProp ""notifications"" defined for isRequired propType.",react
+AZ58funXfeNRQCeuBrr8,javascript:S7759,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactNotifications/Notifications.js,43,Prefer `Date.now()` over `Date#getTime()`.,performance;readability
+AZ58fupVfeNRQCeuBrtk,javascript:S1128,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactSiema/ReactSiemaCarousel.js,1,Remove this unused import of 'Component'.,es2015;type-dependent;unused
+AZ58fupVfeNRQCeuBrtl,javascript:S6441,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactSiema/ReactSiemaCarousel.js,12,"Remove this property or method or refactor ""ReactSiemaCarousel"", as ""slider"" is not used inside component body",react
+AZ58fupVfeNRQCeuBrtm,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactSiema/ReactSiemaCarousel.js,14,'children' is missing in props validation,react
+AZ58fupVfeNRQCeuBrtn,javascript:S6790,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactSiema/ReactSiemaCarousel.js,99,Using string literals in ref attributes is deprecated.,react
+AZ58fupVfeNRQCeuBrto,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactSiema/ReactSiemaCarousel.js,108,'children' is missing in props validation,react
+AZ58fupVfeNRQCeuBrtp,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ReactSiema/ReactSiemaCarousel.js,110,'controls' is missing in props validation,react
+AZ58fupMfeNRQCeuBrti,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/SliderTooltip/index.js,24,'handle' is missing in props validation,react
+AZ58fupMfeNRQCeuBrtj,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/SliderTooltip/index.js,33,'handle' is missing in props validation,react
+AZ58fum_feNRQCeuBrrL,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/StateButton/index.js,24,'onClick' is missing in props validation,react
+AZ58fum_feNRQCeuBrrM,javascript:S2004,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/StateButton/index.js,39,Refactor this code to not nest functions more than 4 levels deep.,brain-overload
+AZ58fum_feNRQCeuBrrN,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/StateButton/index.js,53,'id' is missing in props validation,react
+AZ58fum_feNRQCeuBrrO,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/StateButton/index.js,54,'className' is missing in props validation,react
+AZ58fum_feNRQCeuBrrP,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/StateButton/index.js,59,'color' is missing in props validation,react
+AZ58fum_feNRQCeuBrrQ,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/StateButton/index.js,63,'id' is missing in props validation,react
+AZ58fum_feNRQCeuBrrR,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/StateButton/index.js,77,'children' is missing in props validation,react
+AZ58fuoSfeNRQCeuBrsP,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,38,'expanded' is missing in props validation,react
+AZ58fuoSfeNRQCeuBrsQ,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,40,'id' is missing in props validation,react
+AZ58fuoSfeNRQCeuBrsR,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,41,'title' is missing in props validation,react
+AZ58fuoSfeNRQCeuBrsS,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,42,'question' is missing in props validation,react
+AZ58fuoSfeNRQCeuBrsT,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,43,'answerType' is missing in props validation,react
+AZ58fuoSfeNRQCeuBrsU,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,45,'answerType' is missing in props validation,react
+AZ58fuoSfeNRQCeuBrsV,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,48,'answers' is missing in props validation,react
+AZ58fuoSfeNRQCeuBrsW,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,52,'deleteClick' is missing in props validation,react
+AZ58fuoSfeNRQCeuBrsX,javascript:S6756,MAJOR,BUG,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,55,Use callback in setState when referencing the previous state.,react
+AZ58fuoSfeNRQCeuBrsY,javascript:S6756,MAJOR,BUG,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,79,Use callback in setState when referencing the previous state.,react
+AZ58fuoSfeNRQCeuBrsZ,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,83,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fuoSfeNRQCeuBrsa,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,85,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fuoSfeNRQCeuBrsb,javascript:S6756,MAJOR,BUG,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,91,Use callback in setState when referencing the previous state.,react
+AZ58fuoSfeNRQCeuBrsc,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,96,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fuoSfeNRQCeuBrsd,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,99,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fuoSfeNRQCeuBrse,javascript:S6756,MAJOR,BUG,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,99,Use callback in setState when referencing the previous state.,react
+AZ58fuoSfeNRQCeuBrsf,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,160,'order' is missing in props validation,react
+AZ58fuoSfeNRQCeuBrsg,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,254,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fuoSfeNRQCeuBrsh,javascript:S6756,MAJOR,BUG,smart_greenhouse_website/src/components/SurveyQuestionBuilder/index.js,254,Use callback in setState when referencing the previous state.,react
+AZ58fuoAfeNRQCeuBrsH,javascript:S6647,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailImage/index.js,5,Useless constructor.,es2015
+AZ58fuoAfeNRQCeuBrsI,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailImage/index.js,11,'alt' is missing in props validation,react
+AZ58fuoAfeNRQCeuBrsJ,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailImage/index.js,11,'src' is missing in props validation,react
+AZ58fuoAfeNRQCeuBrsK,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailImage/index.js,11,'className' is missing in props validation,react
+AZ58fuoAfeNRQCeuBrsL,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailImage/index.js,12,'rounded' is missing in props validation,react
+AZ58fuoAfeNRQCeuBrsM,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailImage/index.js,12,'small' is missing in props validation,react
+AZ58fum2feNRQCeuBrq_,javascript:S6647,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailLetters/index.js,5,Useless constructor.,es2015
+AZ58fum2feNRQCeuBrrA,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailLetters/index.js,11,'text' is missing in props validation,react
+AZ58fum2feNRQCeuBrrB,javascript:S7765,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailLetters/index.js,13,"Use `.includes()`, rather than `.indexOf()`, when checking for existence.",es2016;readability
+AZ58fum2feNRQCeuBrrC,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailLetters/index.js,13,'text.indexOf' is missing in props validation,react
+AZ58fum2feNRQCeuBrrD,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailLetters/index.js,15,'text.split' is missing in props validation,react
+AZ58fum2feNRQCeuBrrE,javascript:S3626,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailLetters/index.js,18,Remove this redundant jump.,clumsy;redundant
+AZ58fum2feNRQCeuBrrF,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailLetters/index.js,21,'text.slice' is missing in props validation,react
+AZ58fum2feNRQCeuBrrG,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailLetters/index.js,28,'color' is missing in props validation,react
+AZ58fum2feNRQCeuBrrH,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailLetters/index.js,28,'color' is missing in props validation,react
+AZ58fum2feNRQCeuBrrI,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailLetters/index.js,28,'className' is missing in props validation,react
+AZ58fum2feNRQCeuBrrJ,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailLetters/index.js,29,'rounded' is missing in props validation,react
+AZ58fum2feNRQCeuBrrK,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/ThumbnailLetters/index.js,29,'small' is missing in props validation,react
+AZ58fun4feNRQCeuBrsE,javascript:S4084,MINOR,CODE_SMELL,smart_greenhouse_website/src/components/VideoPlayer/index.js,26,Media elements such as <audio> and <video> must have a <track> for captions.,accessibility;react
+AZ58fun4feNRQCeuBrsF,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/VideoPlayer/index.js,26,'poster' is missing in props validation,react
+AZ58fun4feNRQCeuBrsG,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/components/VideoPlayer/index.js,26,'className' is missing in props validation,react
+AZ58furRfeNRQCeuBrvY,javascript:S1135,INFO,CODE_SMELL,smart_greenhouse_website/src/constants/actionTypes.js,20,"Complete the task associated to this ""TODO"" comment.",cwe
+AZ58fur-feNRQCeuBrwB,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/App.js,42,'component' is missing in props validation,react
+AZ58fur-feNRQCeuBrwC,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/App.js,51,'location' is missing in props validation,react
+AZ58fur-feNRQCeuBrwD,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/App.js,58,'location' is missing in props validation,react
+AZ58fur-feNRQCeuBrwE,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/App.js,58,'match' is missing in props validation,react
+AZ58fur-feNRQCeuBrwF,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/App.js,58,'user' is missing in props validation,react
+AZ58fur-feNRQCeuBrwG,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/App.js,58,'locale' is missing in props validation,react
+AZ58fur-feNRQCeuBrwH,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/App.js,60,'location.pathname' is missing in props validation,react
+AZ58fur-feNRQCeuBrwI,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/App.js,60,'location.pathname' is missing in props validation,react
+AZ58fur-feNRQCeuBrwJ,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/App.js,60,'location.pathname' is missing in props validation,react
+AZ58fur-feNRQCeuBrwK,javascript:S6749,MINOR,CODE_SMELL,smart_greenhouse_website/src/containers/App.js,64,A fragment with only one child is redundant.,react
+AZ58fur-feNRQCeuBrwL,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/App.js,74,'match.url' is missing in props validation,react
+AZ58fur1feNRQCeuBrve,javascript:S3863,MINOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,5,'react-router-dom' imported multiple times.,es2015
+AZ58fur1feNRQCeuBrvf,javascript:S3863,MINOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,8,'react-router-dom' imported multiple times.,es2015
+AZ58fur1feNRQCeuBrvg,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,40,'containerClassnames' is missing in props validation,react
+AZ58fur1feNRQCeuBrvh,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,42,'setContainerClassnames' is missing in props validation,react
+AZ58fur1feNRQCeuBrvi,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,49,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fur1feNRQCeuBrvj,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,56,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fur1feNRQCeuBrvk,javascript:S1871,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,60,This branch's code block is the same as the block for the branch on line 53.,design;suspicious
+AZ58fur1feNRQCeuBrvl,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,63,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fur1feNRQCeuBrvm,javascript:S1871,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,70,This branch's code block is the same as the block for the branch on line 60.,design;suspicious
+AZ58fur1feNRQCeuBrvn,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,86,'menuHiddenBreakpoint' is missing in props validation,react
+AZ58fur1feNRQCeuBrvo,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,86,'subHiddenBreakpoint' is missing in props validation,react
+AZ58fur1feNRQCeuBrvp,javascript:S6788,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,112,Do not use findDOMNode. It doesn't work with function components and is deprecated in StrictMode.,react
+AZ58fur1feNRQCeuBrvq,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,116,'containerClassnames' is missing in props validation,react
+AZ58fur1feNRQCeuBrvr,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,116,'menuClickCount' is missing in props validation,react
+AZ58fur1feNRQCeuBrvs,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,118,'containerClassnames.split' is missing in props validation,react
+AZ58fur1feNRQCeuBrvt,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,122,'setContainerClassnames' is missing in props validation,react
+AZ58fur1feNRQCeuBrvu,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,127,'setContainerClassnames' is missing in props validation,react
+AZ58fur1feNRQCeuBrvv,javascript:S7735,MINOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,153,Unexpected negated condition.,readability
+AZ58fur1feNRQCeuBrvw,javascript:S7761,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,156,Prefer `.dataset` over `getAttribute(…)`.,api;dom;html
+AZ58fur1feNRQCeuBrvx,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,161,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fur1feNRQCeuBrvy,javascript:S7761,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,164,Prefer `.dataset` over `getAttribute(…)`.,api;dom;html
+AZ58fur1feNRQCeuBrv0,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,178,'location.pathname' is missing in props validation,react
+AZ58fur1feNRQCeuBrv1,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,178,'location' is missing in props validation,react
+AZ58fur1feNRQCeuBrv2,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,178,'location.pathname' is missing in props validation,react
+AZ58fur1feNRQCeuBrvz,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,178,'location' is missing in props validation,react
+AZ58fur1feNRQCeuBrv3,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,201,'setContainerClassnames' is missing in props validation,react
+AZ58fur1feNRQCeuBrv4,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,206,'containerClassnames' is missing in props validation,react
+AZ58fur1feNRQCeuBrv5,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,206,'menuClickCount' is missing in props validation,react
+AZ58fur1feNRQCeuBrv6,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,208,'containerClassnames.split' is missing in props validation,react
+AZ58fur1feNRQCeuBrv7,javascript:S7735,MINOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,211,Unexpected negated condition.,readability
+AZ58fur1feNRQCeuBrv8,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,216,'setContainerClassnames' is missing in props validation,react
+AZ58fur1feNRQCeuBrv9,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,221,'setContainerClassnames' is missing in props validation,react
+AZ58fur1feNRQCeuBrv-,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,227,'setContainerClassnames' is missing in props validation,react
+AZ58fur1feNRQCeuBrv_,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,230,'addContainerClassname' is missing in props validation,react
+AZ58fur1feNRQCeuBrwA,javascript:S6441,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/Sidebar/index.js,239,"Remove this property or method or refactor ""Sidebar"", as ""changeViewingParentMenu"" is not used inside component body",react
+AZ58fusIfeNRQCeuBrwM,javascript:S1128,MINOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,9,Remove this unused import of 'Button'.,es2015;type-dependent;unused
+AZ58fusIfeNRQCeuBrwN,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,46,'changeLocale' is missing in props validation,react
+AZ58fusIfeNRQCeuBrwO,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,93,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fusIfeNRQCeuBrwP,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,103,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fusIfeNRQCeuBrwQ,javascript:S6582,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,112,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ58fusIfeNRQCeuBrwR,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,131,'history' is missing in props validation,react
+AZ58fusIfeNRQCeuBrwS,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,131,'history.push' is missing in props validation,react
+AZ58fusIfeNRQCeuBrwT,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,140,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fusIfeNRQCeuBrwU,javascript:S7735,MINOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,141,Unexpected negated condition.,readability
+AZ58fusIfeNRQCeuBrwV,javascript:S6660,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,152,'If' statement should not be the only statement in 'else' block,
+AZ58fusIfeNRQCeuBrwW,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,168,'logoutUser' is missing in props validation,react
+AZ58fusIfeNRQCeuBrwX,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,168,'history' is missing in props validation,react
+AZ58fusIfeNRQCeuBrwY,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,175,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fusIfeNRQCeuBrwZ,javascript:S1874,MINOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,176,"The signature '(type: string, bubbles?: boolean, cancelable?: boolean): void' of 'event.initEvent' is deprecated.",cwe;obsolete;type-dependent
+AZ58fusIfeNRQCeuBrwa,javascript:S7764,MINOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,177,Prefer `globalThis` over `window`.,es2020;portability
+AZ58fusIfeNRQCeuBrwb,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,179,'setContainerClassnames' is missing in props validation,react
+AZ58fusIfeNRQCeuBrwc,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,183,'clickOnMobileMenu' is missing in props validation,react
+AZ58fusIfeNRQCeuBrwd,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,187,'containerClassnames' is missing in props validation,react
+AZ58fusIfeNRQCeuBrwe,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,187,'menuClickCount' is missing in props validation,react
+AZ58fusIfeNRQCeuBrwf,javascript:S1481,MINOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,187,Remove the declaration of the unused 'locale' variable.,unused
+AZ58fusIfeNRQCeuBrwg,javascript:S1854,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,187,"Remove this useless assignment to variable ""locale"".",cwe;unused
+AZ58fusIfeNRQCeuBrwh,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,187,'locale' is missing in props validation,react
+AZ58fusIfeNRQCeuBrwi,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,188,'intl.messages' is missing in props validation,react
+AZ58fusIfeNRQCeuBrwj,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,188,'intl' is missing in props validation,react
+AZ58fusIfeNRQCeuBrwk,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,233,'intl.messages.menu.search' is missing in props validation,react
+AZ58fusIfeNRQCeuBrwl,javascript:S6848,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,238,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",accessibility;react
+AZ58fusIfeNRQCeuBrwm,javascript:S1082,MINOR,BUG,smart_greenhouse_website/src/containers/TopNav/index.js,238,"Visible, non-interactive elements with click handlers must have at least one keyboard listener.",accessibility;react
+AZ58fusIfeNRQCeuBrwn,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,254,'locale' is missing in props validation,react
+AZ58fusIfeNRQCeuBrwo,javascript:S6774,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,254,'locale.toUpperCase' is missing in props validation,react
+AZ58fusIfeNRQCeuBrwp,javascript:S6479,MAJOR,CODE_SMELL,smart_greenhouse_website/src/containers/TopNav/index.js,356,Do not use Array index in keys,jsx;performance;react
+AZ58fupnfeNRQCeuBruf,javascript:S3504,CRITICAL,CODE_SMELL,smart_greenhouse_website/src/index.js,12,"Unexpected var, use let or const instead.",bad-practice;es2015
+AZ58fupnfeNRQCeuBrug,javascript:S1481,MINOR,CODE_SMELL,smart_greenhouse_website/src/index.js,18,Remove the declaration of the unused 'css' variable.,unused
+AZ58fupnfeNRQCeuBruh,javascript:S1854,MAJOR,CODE_SMELL,smart_greenhouse_website/src/index.js,18,"Remove this useless assignment to variable ""css"".",cwe;unused
+AZ58furqfeNRQCeuBrvc,javascript:S1135,INFO,CODE_SMELL,smart_greenhouse_website/src/lang/locales/en_US.js,13,"Complete the task associated to this ""TODO"" comment.",cwe
+AZ58furqfeNRQCeuBrvd,javascript:S1135,INFO,CODE_SMELL,smart_greenhouse_website/src/lang/locales/en_US.js,226,"Complete the task associated to this ""TODO"" comment.",cwe
+AZ58furdfeNRQCeuBrvZ,javascript:S2068,MAJOR,VULNERABILITY,smart_greenhouse_website/src/lang/locales/es_ES.js,44,Review this potentially hard-coded password.,cwe;former-hotspot
+AZ58furdfeNRQCeuBrva,javascript:S2068,MAJOR,VULNERABILITY,smart_greenhouse_website/src/lang/locales/es_ES.js,387,Review this potentially hard-coded password.,cwe;former-hotspot
+AZ58furdfeNRQCeuBrvb,javascript:S2068,MAJOR,VULNERABILITY,smart_greenhouse_website/src/lang/locales/es_ES.js,402,Review this potentially hard-coded password.,cwe;former-hotspot
+AZ58furIfeNRQCeuBrvX,javascript:S7726,MINOR,CODE_SMELL,smart_greenhouse_website/src/redux/auth/reducer.js,14,The arrow function should be named.,convention;es2015
+AZ58furBfeNRQCeuBrvU,javascript:S7735,MINOR,CODE_SMELL,smart_greenhouse_website/src/redux/auth/saga.js,27,Unexpected negated condition.,readability
+AZ58furBfeNRQCeuBrvV,javascript:S7735,MINOR,CODE_SMELL,smart_greenhouse_website/src/redux/auth/saga.js,51,Unexpected negated condition.,readability
+AZ58furBfeNRQCeuBrvW,javascript:S2486,MINOR,CODE_SMELL,smart_greenhouse_website/src/redux/auth/saga.js,77,Handle this exception or don't catch it at all.,cwe;error-handling;suspicious
+AZ58fuuRfeNRQCeuBrw_,secrets:S6687,BLOCKER,VULNERABILITY,SmartGreenhouseMonitoringSystemBackend/SmartGreenhouseMonitoringSystemBackend/settings.py,23,"Make sure this Django key gets revoked, changed, and removed from the code.",cwe
+AZ58fuuRfeNRQCeuBrw-,python:S2115,BLOCKER,VULNERABILITY,SmartGreenhouseMonitoringSystemBackend/SmartGreenhouseMonitoringSystemBackend/settings.py,83,Add password protection to this database.,cwe

@@ -1,0 +1,12 @@
+{
+ "seed": 20260708,
+ "n": 30,
+ "n_calib": 2,
+ "tier_bounds": [
+  0.5537,
+  0.5723
+ ],
+ "gate_pass_in_sample": 21,
+ "hard_violation_in_sample": 2,
+ "note": "hard 위반 6건은 원자료에서 중·상 q층에 분포(하위층 부재) — hard 위반과 낮은 q의 비상관을 반영, 게이트 하한 검증용으로 층무관 2건 포함"
+}

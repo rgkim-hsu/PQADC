@@ -1,0 +1,7 @@
+@@c1e27ef	RQ5 AZ53r7VvGzJsVDTRBAjj: onUpdateMeasurement 타입을 실제 비동기 처리기에 맞춰 Promise 반환으로 (A09-ADR004-결정-1)
+
+frontend/src/components/plants/PlantDetails.tsx
+frontend/src/components/plants/PlantDetailsModal.tsx
+@@606462a	RQ5 AZ53r7VvGzJsVDTRBAjY AZ53r7VvGzJsVDTRBAjZ: PlantDetails onUpdate 기본값을 Promise 반환 함수로 (A09-ADR004-결정-1)
+
+frontend/src/components/plants/PlantDetails.tsx

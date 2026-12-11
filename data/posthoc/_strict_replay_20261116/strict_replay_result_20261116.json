@@ -1,0 +1,3349 @@
+{
+ "input_sha256_16": "2857ddcd59fa08db",
+ "operating_point": "tau_S x0.8, tau_V x1.2",
+ "label": "사후 탐색(post hoc), 사전 등록 판정 불변",
+ "gemma": {
+  "base": {
+   "tau": {
+    "tau_Q": 0.9446,
+    "tau_S": 0.8,
+    "tau_C": 0.7778,
+    "tau_V": 0.020392185889662646
+   },
+   "n": 325,
+   "cv_med_pct": 1.1948043629657779,
+   "qmin_med": 0.5532644569035542,
+   "mean_q": 0.5630230127992361,
+   "calls": 1.5353846153846153,
+   "calls_total": 499,
+   "paths": {
+    "accept": 212,
+    "retry1": 74,
+    "retry2": 22,
+    "ensemble": 13,
+    "escalate_hard": 2,
+    "escalate": 2
+   },
+   "accept": 212,
+   "retry": 96,
+   "ensemble": 13,
+   "escalate": 2,
+   "escalate_hard": 2,
+   "escalate_hard_retry": 0,
+   "leak_hard": 1,
+   "adopt_nonacc": 50,
+   "cv_b1_med_pct": 1.2559510550500324,
+   "qmin_b1_med": 0.5516844294813409,
+   "H1_p": 0.001797844308965625,
+   "H2_p": 0.04396780357118121
+  },
+  "elig": {
+   "tau": {
+    "tau_Q": 0.9446,
+    "tau_S": 0.8,
+    "tau_C": 0.7778,
+    "tau_V": 0.020392185889662646
+   },
+   "n": 325,
+   "cv_med_pct": 1.0757490927974216,
+   "qmin_med": 0.5532644569035542,
+   "mean_q": 0.56298417942165,
+   "calls": 1.6307692307692307,
+   "calls_total": 530,
+   "paths": {
+    "accept": 212,
+    "retry1": 45,
+    "retry2": 34,
+    "escalate": 18,
+    "ensemble": 14,
+    "escalate_hard": 2
+   },
+   "accept": 212,
+   "retry": 79,
+   "ensemble": 14,
+   "escalate": 18,
+   "escalate_hard": 2,
+   "escalate_hard_retry": 0,
+   "leak_hard": 0,
+   "adopt_nonacc": 0,
+   "cv_b1_med_pct": 1.2559510550500324,
+   "qmin_b1_med": 0.5516844294813409,
+   "H1_p": 0.00017761305859691586,
+   "H2_p": 0.005408534016416124,
+   "changed_replays": 50,
+   "docs_cv_changed": 25,
+   "docs_qmin_changed": 7,
+   "changes": [
+    {
+     "doc_id": "1020190094344B1_15_1",
+     "k": 1,
+     "path_base": "retry2",
+     "path": "retry2",
+     "q_base": 0.5587965919786279,
+     "q": 0.5501323360644724,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020190094344B1_15_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5587965919786279,
+     "q": 0.5501323360644724,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020190094344B1_15_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5551178655781628,
+     "q": 0.5712701209788346,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "1020190094344B1_15_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5598972827182671,
+     "q": 0.5587965919786279,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020190169096B1_10_4",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5440093215827732,
+     "q": 0.548400310535221,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020190169096B1_10_4",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5440093215827732,
+     "q": 0.548400310535221,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020190169096B1_9_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5977858824707162,
+     "q": 0.6047512610375375,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020190169096B1_9_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5977858824707162,
+     "q": 0.6047512610375375,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020200076428B1_22_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5637646639252799,
+     "q": 0.5619072513172993,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020200076428B1_22_2",
+     "k": 1,
+     "path_base": "retry2",
+     "path": "escalate",
+     "q_base": 0.592483285120704,
+     "q": 0.592483285120704,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020200076428B1_22_2",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.592483285120704,
+     "q": 0.592483285120704,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020200076428B1_22_2",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.592483285120704,
+     "q": 0.6042586585464776,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020200152094B1_12_3",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5684069689533808,
+     "q": 0.580944468160056,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020210096845B1_13_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5716449278178541,
+     "q": 0.5716449278178541,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020210096845B1_13_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5716449278178541,
+     "q": 0.5716449278178541,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020220027544B1_1_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5635444472910088,
+     "q": 0.5440410834499629,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020220027544B1_1_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5635444472910088,
+     "q": 0.5440410834499629,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020220152590B1_12_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5713283709933178,
+     "q": 0.5954940922289933,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020230040785B1_15_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5837737841673502,
+     "q": 0.5781968367091072,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020240144590B1_20_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5769804985051152,
+     "q": 0.5931430976115857,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "AI기반의스마트굴뚝자동측정기기TMS개발_157_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5836478328461392,
+     "q": 0.5583228804526917,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "AI기반의스마트굴뚝자동측정기기TMS개발_157_1",
+     "k": 2,
+     "path_base": "retry2",
+     "path": "retry2",
+     "q_base": 0.5583228804526917,
+     "q": 0.5639510364058836,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "AI기반의스마트굴뚝자동측정기기TMS개발_157_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5583228804526917,
+     "q": 0.5639510364058836,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "AI기반의스마트굴뚝자동측정기기TMS개발_50_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.570155333500852,
+     "q": 0.5760403568192809,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "IoF2020IoT개방형표준및아키텍쳐를통한글로벌농식품비즈니스통합에코시스템개발_244_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5580797970076362,
+     "q": 0.5580797970076362,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "IoF2020IoT개방형표준및아키텍쳐를통한글로벌농식품비즈니스통합에코시스템개발_244_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5580797970076362,
+     "q": 0.5583051361837199,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "IoF2020IoT개방형표준및아키텍쳐를통한글로벌농식품비즈니스통합에코시스템개발_244_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5620956048514462,
+     "q": 0.5583051361837199,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.53880394106543,
+     "q": 0.53880394106543,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5522720282889222,
+     "q": 0.5519718486713233,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5519718486713233,
+     "q": 0.536393445024184,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.536393445024184,
+     "q": 0.536393445024184,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.536393445024184,
+     "q": 0.536393445024184,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "TCC-0085(NFC기반지하매설물정보제공스마트표지기)-최종본_13_2",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5478283322934514,
+     "q": 0.5397272483117757,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "TCC-0085(NFC기반지하매설물정보제공스마트표지기)-최종본_13_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5397272483117757,
+     "q": 0.5435020640328819,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "TCC-0085(NFC기반지하매설물정보제공스마트표지기)-최종본_13_2",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5397272483117757,
+     "q": 0.5435020640328819,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "노지농업의재배생산성향상을위한작물생육도생육환경모니터링및작업관리시스템개발_20_2",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5410572878957286,
+     "q": 0.5410572878957286,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "노지농업의재배생산성향상을위한작물생육도생육환경모니터링및작업관리시스템개발_20_2",
+     "k": 3,
+     "path_base": "retry2",
+     "path": "retry2",
+     "q_base": 0.5346991219941114,
+     "q": 0.5398547112312209,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "노지스마트팜실시간생육정보모니터링및관개제어를위한무선센서네트워크시스템구축및활용연구_23_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5521579607422822,
+     "q": 0.558882418168878,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "동충하초생육환경빅데이터구축과오염발생최소화를위한AI기반판별및예측솔루션기술개발을통한동충하초대량재배플랫폼구축_2_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.562420987256676,
+     "q": 0.5532644569035542,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "밀생산성향상디지털농업모델개발및실증_254_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5852434988280416,
+     "q": 0.5689874297597307,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "벼재배관련빅데이터활용생산및영농정보지원스마트팜기반구축_24_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.548762036565928,
+     "q": 0.5578236352526253,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "스마트 축산기술 및 연구 동향_64_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.556627052968073,
+     "q": 0.5697319737537254,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트 축산기술 및 연구 동향_64_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5517922601565438,
+     "q": 0.5697319737537254,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "스마트팜국제표준화기반구축_14_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5514445433265547,
+     "q": 0.54665665244138,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트팜확산을위한클라우드기반스마트베드시스템및FarmAsAService기술개발_86_3",
+     "k": 1,
+     "path_base": "retry2",
+     "path": "retry2",
+     "q_base": 0.5323216711284852,
+     "q": 0.5167409421295951,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트팜확산을위한클라우드기반스마트베드시스템및FarmAsAService기술개발_86_3",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5323216711284852,
+     "q": 0.5167409421295951,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "축산질병예방및통제관리를위한ICT기반의지능형스마트안전축사기술개발_319_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5557300474008714,
+     "q": 0.5492316872789348,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5628002227121106,
+     "q": 0.5628002227121106,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5628002227121106,
+     "q": 0.5564745604437731,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5573528278308647,
+     "q": 0.5564745604437731,
+     "calls_base": 2,
+     "calls": 2
+    }
+   ]
+  },
+  "strict": {
+   "tau": {
+    "tau_Q": 0.9446,
+    "tau_S": 0.8,
+    "tau_C": 0.7778,
+    "tau_V": 0.020392185889662646
+   },
+   "n": 325,
+   "cv_med_pct": 1.1402086841190597,
+   "qmin_med": 0.5532644569035542,
+   "mean_q": 0.5630041743758714,
+   "calls": 1.6276923076923078,
+   "calls_total": 529,
+   "paths": {
+    "accept": 212,
+    "retry1": 45,
+    "retry2": 33,
+    "escalate": 18,
+    "ensemble": 14,
+    "escalate_hard": 2,
+    "escalate_hard_retry": 1
+   },
+   "accept": 212,
+   "retry": 78,
+   "ensemble": 14,
+   "escalate": 18,
+   "escalate_hard": 2,
+   "escalate_hard_retry": 1,
+   "leak_hard": 0,
+   "adopt_nonacc": 0,
+   "cv_b1_med_pct": 1.2559510550500324,
+   "qmin_b1_med": 0.5516844294813409,
+   "H1_p": 0.0001840781045533861,
+   "H2_p": 0.005408534016416124,
+   "changed_replays": 50,
+   "docs_cv_changed": 24,
+   "docs_qmin_changed": 7,
+   "changes": [
+    {
+     "doc_id": "1020190094344B1_15_1",
+     "k": 1,
+     "path_base": "retry2",
+     "path": "retry2",
+     "q_base": 0.5587965919786279,
+     "q": 0.5501323360644724,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020190094344B1_15_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5587965919786279,
+     "q": 0.5501323360644724,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020190094344B1_15_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5551178655781628,
+     "q": 0.5712701209788346,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "1020190094344B1_15_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5598972827182671,
+     "q": 0.5587965919786279,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020190169096B1_10_4",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5440093215827732,
+     "q": 0.548400310535221,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020190169096B1_10_4",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5440093215827732,
+     "q": 0.548400310535221,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020190169096B1_9_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5977858824707162,
+     "q": 0.6047512610375375,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020190169096B1_9_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5977858824707162,
+     "q": 0.6047512610375375,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020200076428B1_22_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5637646639252799,
+     "q": 0.5619072513172993,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020200076428B1_22_2",
+     "k": 1,
+     "path_base": "retry2",
+     "path": "escalate",
+     "q_base": 0.592483285120704,
+     "q": 0.592483285120704,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020200076428B1_22_2",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.592483285120704,
+     "q": 0.592483285120704,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020200076428B1_22_2",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.592483285120704,
+     "q": 0.6042586585464776,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020200152094B1_12_3",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5684069689533808,
+     "q": 0.580944468160056,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020210096845B1_13_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5716449278178541,
+     "q": 0.5716449278178541,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020210096845B1_13_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5716449278178541,
+     "q": 0.5716449278178541,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020220027544B1_1_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5635444472910088,
+     "q": 0.5440410834499629,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020220027544B1_1_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5635444472910088,
+     "q": 0.5440410834499629,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020220152590B1_12_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5713283709933178,
+     "q": 0.5954940922289933,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020230040785B1_15_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5837737841673502,
+     "q": 0.5781968367091072,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020240144590B1_20_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5769804985051152,
+     "q": 0.5931430976115857,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "AI기반의스마트굴뚝자동측정기기TMS개발_157_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5836478328461392,
+     "q": 0.5583228804526917,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "AI기반의스마트굴뚝자동측정기기TMS개발_157_1",
+     "k": 2,
+     "path_base": "retry2",
+     "path": "retry2",
+     "q_base": 0.5583228804526917,
+     "q": 0.5639510364058836,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "AI기반의스마트굴뚝자동측정기기TMS개발_157_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5583228804526917,
+     "q": 0.5639510364058836,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "AI기반의스마트굴뚝자동측정기기TMS개발_50_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.570155333500852,
+     "q": 0.5760403568192809,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "IoF2020IoT개방형표준및아키텍쳐를통한글로벌농식품비즈니스통합에코시스템개발_244_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5580797970076362,
+     "q": 0.5580797970076362,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "IoF2020IoT개방형표준및아키텍쳐를통한글로벌농식품비즈니스통합에코시스템개발_244_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5580797970076362,
+     "q": 0.5583051361837199,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "IoF2020IoT개방형표준및아키텍쳐를통한글로벌농식품비즈니스통합에코시스템개발_244_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5620956048514462,
+     "q": 0.5583051361837199,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.53880394106543,
+     "q": 0.53880394106543,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5522720282889222,
+     "q": 0.5519718486713233,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5519718486713233,
+     "q": 0.536393445024184,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.536393445024184,
+     "q": 0.536393445024184,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.536393445024184,
+     "q": 0.536393445024184,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "TCC-0085(NFC기반지하매설물정보제공스마트표지기)-최종본_13_2",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5478283322934514,
+     "q": 0.5397272483117757,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "TCC-0085(NFC기반지하매설물정보제공스마트표지기)-최종본_13_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5397272483117757,
+     "q": 0.5435020640328819,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "TCC-0085(NFC기반지하매설물정보제공스마트표지기)-최종본_13_2",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5397272483117757,
+     "q": 0.5435020640328819,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "노지농업의재배생산성향상을위한작물생육도생육환경모니터링및작업관리시스템개발_20_2",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5410572878957286,
+     "q": 0.5410572878957286,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "노지농업의재배생산성향상을위한작물생육도생육환경모니터링및작업관리시스템개발_20_2",
+     "k": 3,
+     "path_base": "retry2",
+     "path": "retry2",
+     "q_base": 0.5346991219941114,
+     "q": 0.5398547112312209,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "노지스마트팜실시간생육정보모니터링및관개제어를위한무선센서네트워크시스템구축및활용연구_23_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5521579607422822,
+     "q": 0.558882418168878,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "동충하초생육환경빅데이터구축과오염발생최소화를위한AI기반판별및예측솔루션기술개발을통한동충하초대량재배플랫폼구축_2_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.562420987256676,
+     "q": 0.5532644569035542,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "밀생산성향상디지털농업모델개발및실증_254_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5852434988280416,
+     "q": 0.5689874297597307,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "벼재배관련빅데이터활용생산및영농정보지원스마트팜기반구축_24_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.548762036565928,
+     "q": 0.5578236352526253,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "스마트 축산기술 및 연구 동향_64_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.556627052968073,
+     "q": 0.5697319737537254,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트 축산기술 및 연구 동향_64_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5517922601565438,
+     "q": 0.5697319737537254,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "스마트팜국제표준화기반구축_14_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5514445433265547,
+     "q": 0.54665665244138,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트팜확산을위한클라우드기반스마트베드시스템및FarmAsAService기술개발_86_3",
+     "k": 1,
+     "path_base": "retry2",
+     "path": "retry2",
+     "q_base": 0.5323216711284852,
+     "q": 0.5167409421295951,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트팜확산을위한클라우드기반스마트베드시스템및FarmAsAService기술개발_86_3",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5323216711284852,
+     "q": 0.5167409421295951,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "축산질병예방및통제관리를위한ICT기반의지능형스마트안전축사기술개발_319_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate_hard_retry",
+     "q_base": 0.5557300474008714,
+     "q": 0.5557300474008714,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5628002227121106,
+     "q": 0.5628002227121106,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5628002227121106,
+     "q": 0.5564745604437731,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5573528278308647,
+     "q": 0.5564745604437731,
+     "calls_base": 2,
+     "calls": 2
+    }
+   ]
+  }
+ },
+ "qwen": {
+  "base": {
+   "tau": {
+    "tau_Q": 0.8638,
+    "tau_S": 0.78,
+    "tau_C": 0.7047799999999999,
+    "tau_V": 0.07004213359471778
+   },
+   "n": 325,
+   "cv_med_pct": 4.586580146354014,
+   "qmin_med": 0.5297566925779386,
+   "mean_q": 0.5599231667106446,
+   "calls": 1.6307692307692307,
+   "calls_total": 530,
+   "paths": {
+    "accept": 210,
+    "retry1": 73,
+    "ensemble": 25,
+    "retry2": 14,
+    "escalate": 2,
+    "escalate_hard": 1
+   },
+   "accept": 210,
+   "retry": 87,
+   "ensemble": 25,
+   "escalate": 2,
+   "escalate_hard": 1,
+   "escalate_hard_retry": 0,
+   "leak_hard": 0,
+   "adopt_nonacc": 34,
+   "cv_b1_med_pct": 6.675003838759628,
+   "qmin_b1_med": 0.4985013689132297,
+   "H1_p": 0.0006067551021770615,
+   "H2_p": 6.1451611051242046e-06
+  },
+  "elig": {
+   "tau": {
+    "tau_Q": 0.8638,
+    "tau_S": 0.78,
+    "tau_C": 0.7047799999999999,
+    "tau_V": 0.07004213359471778
+   },
+   "n": 325,
+   "cv_med_pct": 4.280027675299572,
+   "qmin_med": 0.5297566925779386,
+   "mean_q": 0.5599792552926564,
+   "calls": 1.7046153846153846,
+   "calls_total": 554,
+   "paths": {
+    "accept": 210,
+    "retry1": 51,
+    "retry2": 27,
+    "ensemble": 26,
+    "escalate": 10,
+    "escalate_hard": 1
+   },
+   "accept": 210,
+   "retry": 78,
+   "ensemble": 26,
+   "escalate": 10,
+   "escalate_hard": 1,
+   "escalate_hard_retry": 0,
+   "leak_hard": 0,
+   "adopt_nonacc": 0,
+   "cv_b1_med_pct": 6.675003838759628,
+   "qmin_b1_med": 0.4985013689132297,
+   "H1_p": 1.2367035011356216e-05,
+   "H2_p": 1.8948097207904354e-06,
+   "changed_replays": 36,
+   "docs_cv_changed": 22,
+   "docs_qmin_changed": 4,
+   "changes": [
+    {
+     "doc_id": "1020190169096B1_10_4",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5785481950800776,
+     "q": 0.5783171379766534,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020200076428B1_22_2",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5958661009880408,
+     "q": 0.6070394459153534,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020210096845B1_13_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.4604769261406306,
+     "q": 0.5416141676290194,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020220144926B1_15_1",
+     "k": 2,
+     "path_base": "escalate",
+     "path": "retry2",
+     "q_base": 0.594517587611764,
+     "q": 0.5931265397097961,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020220144926B1_15_1",
+     "k": 3,
+     "path_base": "escalate",
+     "path": "retry1",
+     "q_base": 0.594517587611764,
+     "q": 0.5931265397097961,
+     "calls_base": 3,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020220152590B1_12_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.6268173615859648,
+     "q": 0.5931948040745031,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020230032361B1_13_1",
+     "k": 2,
+     "path_base": "retry2",
+     "path": "escalate",
+     "q_base": 0.5838656841613384,
+     "q": 0.5838656841613384,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020230032361B1_13_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5838656841613384,
+     "q": 0.5322120338257313,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020230032361B1_14_2",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.4348179073635506,
+     "q": 0.450680204367656,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020230160432B1_1_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.6027222737828465,
+     "q": 0.6001590679514345,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020230160432B1_1_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.6027222737828465,
+     "q": 0.6001590679514345,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020237001591B1_28_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5342419006035293,
+     "q": 0.5342419006035293,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020240064612A_1_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5819217031654472,
+     "q": 0.5810496149442472,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020240064612A_1_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5819217031654472,
+     "q": 0.5810496149442472,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "AI기반의스마트굴뚝자동측정기기TMS개발_157_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5856677991190651,
+     "q": 0.586903321940863,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "AI기반의스마트굴뚝자동측정기기TMS개발_50_2",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.6093852832385032,
+     "q": 0.6107105396698298,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "AI기반의스마트굴뚝자동측정기기TMS개발_50_2",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.6093852832385032,
+     "q": 0.6107105396698298,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 2,
+     "path_base": "retry2",
+     "path": "escalate",
+     "q_base": 0.5535772842941296,
+     "q": 0.5535772842941296,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5535772842941296,
+     "q": 0.5535772842941296,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5407529491203038,
+     "q": 0.5399735647469805,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "TCC-0085(NFC기반지하매설물정보제공스마트표지기)-최종본_13_2",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5678894182421305,
+     "q": 0.5523886360206136,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "노지농업의재배생산성향상을위한작물생육도생육환경모니터링및작업관리시스템개발_20_2",
+     "k": 3,
+     "path_base": "retry2",
+     "path": "escalate",
+     "q_base": 0.6033582876709227,
+     "q": 0.6033582876709227,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "노지농업의재배생산성향상을위한작물생육도생육환경모니터링및작업관리시스템개발_20_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5555023877077583,
+     "q": 0.5749132575243912,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "노지작물벼밀양파자동화기술현장실증및데이터관리플랫폼구축_34_2",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.6031736589479727,
+     "q": 0.5879794045466498,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "디지털트윈기반스마트팜공간기류최적화플랫폼기술개발_15_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5184597974385915,
+     "q": 0.59557682652213,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "밀생산성향상디지털농업모델개발및실증_254_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5557532494044095,
+     "q": 0.5557532494044095,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "밀생산성향상디지털농업모델개발및실증_254_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5606409457687527,
+     "q": 0.5606409457687527,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "벼재배관련빅데이터활용생산및영농정보지원스마트팜기반구축_24_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5007053762587,
+     "q": 0.5652611961254288,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트팜국제표준화기반구축_14_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5761516061584118,
+     "q": 0.5550061512590987,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "스마트팜확산을위한클라우드기반스마트베드시스템및FarmAsAService기술개발_86_3",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5811029474994543,
+     "q": 0.576167846425893,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "인공지능강화학습기반의토마토온실최적환경자동제어알고리즘개발_7_3",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5750200476697769,
+     "q": 0.6331327736658412,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "인공지능강화학습기반의토마토온실최적환경자동제어알고리즘개발_7_3",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.6331327736658412,
+     "q": 0.6331327736658412,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "축산질병예방및통제관리를위한ICT기반의지능형스마트안전축사기술개발_319_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5789377630514596,
+     "q": 0.5758911357164761,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "축산질병예방및통제관리를위한ICT기반의지능형스마트안전축사기술개발_319_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5758911357164761,
+     "q": 0.4630379656595798,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5774864451707717,
+     "q": 0.5622638088913903,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.6064856998186369,
+     "q": 0.5772964846051529,
+     "calls_base": 2,
+     "calls": 2
+    }
+   ]
+  },
+  "strict": {
+   "tau": {
+    "tau_Q": 0.8638,
+    "tau_S": 0.78,
+    "tau_C": 0.7047799999999999,
+    "tau_V": 0.07004213359471778
+   },
+   "n": 325,
+   "cv_med_pct": 4.280027675299572,
+   "qmin_med": 0.5297566925779386,
+   "mean_q": 0.5599792552926564,
+   "calls": 1.7046153846153846,
+   "calls_total": 554,
+   "paths": {
+    "accept": 210,
+    "retry1": 51,
+    "retry2": 27,
+    "ensemble": 26,
+    "escalate": 10,
+    "escalate_hard": 1
+   },
+   "accept": 210,
+   "retry": 78,
+   "ensemble": 26,
+   "escalate": 10,
+   "escalate_hard": 1,
+   "escalate_hard_retry": 0,
+   "leak_hard": 0,
+   "adopt_nonacc": 0,
+   "cv_b1_med_pct": 6.675003838759628,
+   "qmin_b1_med": 0.4985013689132297,
+   "H1_p": 1.2367035011356216e-05,
+   "H2_p": 1.8948097207904354e-06,
+   "changed_replays": 36,
+   "docs_cv_changed": 22,
+   "docs_qmin_changed": 4,
+   "changes": [
+    {
+     "doc_id": "1020190169096B1_10_4",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5785481950800776,
+     "q": 0.5783171379766534,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020200076428B1_22_2",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5958661009880408,
+     "q": 0.6070394459153534,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020210096845B1_13_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.4604769261406306,
+     "q": 0.5416141676290194,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020220144926B1_15_1",
+     "k": 2,
+     "path_base": "escalate",
+     "path": "retry2",
+     "q_base": 0.594517587611764,
+     "q": 0.5931265397097961,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020220144926B1_15_1",
+     "k": 3,
+     "path_base": "escalate",
+     "path": "retry1",
+     "q_base": 0.594517587611764,
+     "q": 0.5931265397097961,
+     "calls_base": 3,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020220152590B1_12_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.6268173615859648,
+     "q": 0.5931948040745031,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020230032361B1_13_1",
+     "k": 2,
+     "path_base": "retry2",
+     "path": "escalate",
+     "q_base": 0.5838656841613384,
+     "q": 0.5838656841613384,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020230032361B1_13_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5838656841613384,
+     "q": 0.5322120338257313,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020230032361B1_14_2",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.4348179073635506,
+     "q": 0.450680204367656,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020230160432B1_1_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.6027222737828465,
+     "q": 0.6001590679514345,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020230160432B1_1_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.6027222737828465,
+     "q": 0.6001590679514345,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020237001591B1_28_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5342419006035293,
+     "q": 0.5342419006035293,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020240064612A_1_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5819217031654472,
+     "q": 0.5810496149442472,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020240064612A_1_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5819217031654472,
+     "q": 0.5810496149442472,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "AI기반의스마트굴뚝자동측정기기TMS개발_157_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5856677991190651,
+     "q": 0.586903321940863,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "AI기반의스마트굴뚝자동측정기기TMS개발_50_2",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.6093852832385032,
+     "q": 0.6107105396698298,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "AI기반의스마트굴뚝자동측정기기TMS개발_50_2",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.6093852832385032,
+     "q": 0.6107105396698298,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 2,
+     "path_base": "retry2",
+     "path": "escalate",
+     "q_base": 0.5535772842941296,
+     "q": 0.5535772842941296,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5535772842941296,
+     "q": 0.5535772842941296,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5407529491203038,
+     "q": 0.5399735647469805,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "TCC-0085(NFC기반지하매설물정보제공스마트표지기)-최종본_13_2",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5678894182421305,
+     "q": 0.5523886360206136,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "노지농업의재배생산성향상을위한작물생육도생육환경모니터링및작업관리시스템개발_20_2",
+     "k": 3,
+     "path_base": "retry2",
+     "path": "escalate",
+     "q_base": 0.6033582876709227,
+     "q": 0.6033582876709227,
+     "calls_base": 3,
+     "calls": 3
+    },
+    {
+     "doc_id": "노지농업의재배생산성향상을위한작물생육도생육환경모니터링및작업관리시스템개발_20_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5555023877077583,
+     "q": 0.5749132575243912,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "노지작물벼밀양파자동화기술현장실증및데이터관리플랫폼구축_34_2",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.6031736589479727,
+     "q": 0.5879794045466498,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "디지털트윈기반스마트팜공간기류최적화플랫폼기술개발_15_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5184597974385915,
+     "q": 0.59557682652213,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "밀생산성향상디지털농업모델개발및실증_254_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5557532494044095,
+     "q": 0.5557532494044095,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "밀생산성향상디지털농업모델개발및실증_254_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5606409457687527,
+     "q": 0.5606409457687527,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "벼재배관련빅데이터활용생산및영농정보지원스마트팜기반구축_24_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5007053762587,
+     "q": 0.5652611961254288,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트팜국제표준화기반구축_14_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5761516061584118,
+     "q": 0.5550061512590987,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "스마트팜확산을위한클라우드기반스마트베드시스템및FarmAsAService기술개발_86_3",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5811029474994543,
+     "q": 0.576167846425893,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "인공지능강화학습기반의토마토온실최적환경자동제어알고리즘개발_7_3",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5750200476697769,
+     "q": 0.6331327736658412,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "인공지능강화학습기반의토마토온실최적환경자동제어알고리즘개발_7_3",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.6331327736658412,
+     "q": 0.6331327736658412,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "축산질병예방및통제관리를위한ICT기반의지능형스마트안전축사기술개발_319_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5789377630514596,
+     "q": 0.5758911357164761,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "축산질병예방및통제관리를위한ICT기반의지능형스마트안전축사기술개발_319_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5758911357164761,
+     "q": 0.4630379656595798,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5774864451707717,
+     "q": 0.5622638088913903,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.6064856998186369,
+     "q": 0.5772964846051529,
+     "calls_base": 2,
+     "calls": 2
+    }
+   ]
+  }
+ },
+ "ministral": {
+  "base": {
+   "tau": {
+    "tau_Q": 1.0,
+    "tau_S": 0.7600159999999997,
+    "tau_C": 0.7143,
+    "tau_V": 0.037223517432017524
+   },
+   "n": 325,
+   "cv_med_pct": 4.4060412906887025,
+   "qmin_med": 0.5132784023464273,
+   "mean_q": 0.5539365048605923,
+   "calls": 1.9230769230769231,
+   "calls_total": 625,
+   "paths": {
+    "accept": 181,
+    "retry1": 82,
+    "ensemble": 50,
+    "retry2": 7,
+    "escalate_hard": 3,
+    "escalate": 2
+   },
+   "accept": 181,
+   "retry": 89,
+   "ensemble": 50,
+   "escalate": 2,
+   "escalate_hard": 3,
+   "escalate_hard_retry": 0,
+   "leak_hard": 0,
+   "adopt_nonacc": 63,
+   "cv_b1_med_pct": 4.800254080732882,
+   "qmin_b1_med": 0.510118258931163,
+   "H1_p": 0.08123010106541745,
+   "H2_p": 0.008511159722960609
+  },
+  "elig": {
+   "tau": {
+    "tau_Q": 1.0,
+    "tau_S": 0.7600159999999997,
+    "tau_C": 0.7143,
+    "tau_V": 0.037223517432017524
+   },
+   "n": 325,
+   "cv_med_pct": 2.9254506607523694,
+   "qmin_med": 0.530958624624027,
+   "mean_q": 0.5550290368064351,
+   "calls": 2.12,
+   "calls_total": 689,
+   "paths": {
+    "accept": 181,
+    "ensemble": 60,
+    "retry1": 38,
+    "escalate": 29,
+    "retry2": 14,
+    "escalate_hard": 3
+   },
+   "accept": 181,
+   "retry": 52,
+   "ensemble": 60,
+   "escalate": 29,
+   "escalate_hard": 3,
+   "escalate_hard_retry": 0,
+   "leak_hard": 0,
+   "adopt_nonacc": 0,
+   "cv_b1_med_pct": 4.800254080732882,
+   "qmin_b1_med": 0.510118258931163,
+   "H1_p": 0.009405880488810196,
+   "H2_p": 0.0001442791300690624,
+   "changed_replays": 64,
+   "docs_cv_changed": 29,
+   "docs_qmin_changed": 13,
+   "changes": [
+    {
+     "doc_id": "1020190092258B1_9_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5090496376186407,
+     "q": 0.5557932366449987,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020190094344B1_15_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.4894276605806973,
+     "q": 0.5567717597578874,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020190094344B1_15_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.4965991917241524,
+     "q": 0.5567717597578874,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020190169096B1_10_4",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5624740494681801,
+     "q": 0.5624740494681801,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020190169096B1_10_4",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5680412511637434,
+     "q": 0.5680412511637434,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020190169096B1_10_4",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5680412511637434,
+     "q": 0.5603173940829244,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020190169096B1_10_4",
+     "k": 5,
+     "path_base": "retry2",
+     "path": "retry1",
+     "q_base": 0.5624740494681801,
+     "q": 0.5603173940829244,
+     "calls_base": 3,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020200055941B1_18_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5054948619366362,
+     "q": 0.558620500308435,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020200152094B1_12_3",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.583935230194272,
+     "q": 0.5923192386014784,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020200185992B1_20_2",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5688960711404737,
+     "q": 0.5688960711404737,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020200185992B1_20_2",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5688960711404737,
+     "q": 0.4998792767005644,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020210117060B1_1_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5794882394227687,
+     "q": 0.5794882394227687,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020210117060B1_1_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5836049569485748,
+     "q": 0.5836049569485748,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020210117060B1_1_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.585039258649217,
+     "q": 0.585039258649217,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020210117060B1_1_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5905610495240887,
+     "q": 0.5905610495240887,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020210117060B1_1_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5844467307948786,
+     "q": 0.5844467307948786,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020220150538B1_21_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5658871865251482,
+     "q": 0.5036900248199139,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020220152590B1_12_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5616163240112948,
+     "q": 0.5626988823450154,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020220152590B1_12_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5532447522830807,
+     "q": 0.5626988823450154,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020220152590B1_12_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.4923464134236134,
+     "q": 0.5527508615687122,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020230100692B1_16_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.4958463249099445,
+     "q": 0.4958463249099445,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020230160432B1_1_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5803229814932896,
+     "q": 0.5803229814932896,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020230160432B1_1_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5803229814932896,
+     "q": 0.58509155857424,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "1020230172170B1_11_2",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5754830289913716,
+     "q": 0.5732631558446594,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "1020240066246A_11_1",
+     "k": 1,
+     "path_base": "retry2",
+     "path": "retry1",
+     "q_base": 0.5693187080727402,
+     "q": 0.5604165237352944,
+     "calls_base": 3,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020240169543B1_1_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5723395059890218,
+     "q": 0.5555357460555935,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "1020240169543B1_1_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5762785651763056,
+     "q": 0.5762785651763056,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020240169543B1_1_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5574017330984531,
+     "q": 0.5574017330984531,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "IOT센서제어시스템개발_5_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5068863981594302,
+     "q": 0.5068863981594302,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "IOT센서제어시스템개발_5_2",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.555772545342704,
+     "q": 0.5479979141264906,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "IoF2020IoT개방형표준및아키텍쳐를통한글로벌농식품비즈니스통합에코시스템개발_244_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5108211097347253,
+     "q": 0.5455458795762321,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5742792929894232,
+     "q": 0.5328582796514916,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5089077980335109,
+     "q": 0.5328582796514916,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "국내실정에적합한스마트팜개발전략6차산업의발전을위한ICT기술적특성을중심으로_3_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5111998833081273,
+     "q": 0.5111998833081273,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "국내실정에적합한스마트팜개발전략6차산업의발전을위한ICT기술적특성을중심으로_3_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.572759097822837,
+     "q": 0.572759097822837,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "국내실정에적합한스마트팜개발전략6차산업의발전을위한ICT기술적특성을중심으로_3_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5369548870372094,
+     "q": 0.5609901947497925,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "노지농업의재배생산성향상을위한작물생육도생육환경모니터링및작업관리시스템개발_20_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5029115766859265,
+     "q": 0.5193440724747679,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "노지작물벼밀양파자동화기술현장실증및데이터관리플랫폼구축_34_2",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5137600677955446,
+     "q": 0.5142890865274402,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "동충하초생육환경빅데이터구축과오염발생최소화를위한AI기반판별및예측솔루션기술개발을통한동충하초대량재배플랫폼구축_2_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5691062560108473,
+     "q": 0.5691062560108473,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "동충하초생육환경빅데이터구축과오염발생최소화를위한AI기반판별및예측솔루션기술개발을통한동충하초대량재배플랫폼구축_2_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5690589332406832,
+     "q": 0.5690589332406832,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "동충하초생육환경빅데이터구축과오염발생최소화를위한AI기반판별및예측솔루션기술개발을통한동충하초대량재배플랫폼구축_2_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5690589332406832,
+     "q": 0.5690589332406832,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "동충하초생육환경빅데이터구축과오염발생최소화를위한AI기반판별및예측솔루션기술개발을통한동충하초대량재배플랫폼구축_2_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.6038295282127467,
+     "q": 0.6038295282127467,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "동충하초생육환경빅데이터구축과오염발생최소화를위한AI기반판별및예측솔루션기술개발을통한동충하초대량재배플랫폼구축_2_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5691062560108473,
+     "q": 0.5691062560108473,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "밀생산성향상디지털농업모델개발및실증_254_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5686067855552569,
+     "q": 0.5634759427977891,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "스마트 축산기술 및 연구 동향_64_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5317644715797455,
+     "q": 0.5317644715797455,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트 축산기술 및 연구 동향_64_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5551852779164719,
+     "q": 0.5551852779164719,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트 축산기술 및 연구 동향_64_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5515150563233037,
+     "q": 0.5515150563233037,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트 축산기술 및 연구 동향_64_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5043568397871369,
+     "q": 0.5043568397871369,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트 축산기술 및 연구 동향_64_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5375523628006169,
+     "q": 0.5375523628006169,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트팜ICT기기표준의확대고도화연구_23_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5618550411131285,
+     "q": 0.5589016804582744,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "스마트팜ICT기기표준의확대고도화연구_23_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5584605336289785,
+     "q": 0.5506255215466721,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "스마트팜국제표준화기반구축_14_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5494740486730075,
+     "q": 0.5486803422875595,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "스마트팜국제표준화기반구축_14_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5500182581349924,
+     "q": 0.5486803422875595,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트팜기술을응용한인공지능복합환경제어및영상분석채렴시스템개발_8_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5206219042835833,
+     "q": 0.5669027863462918,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트팜기술을응용한인공지능복합환경제어및영상분석채렴시스템개발_8_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5621766092556737,
+     "q": 0.5669027863462918,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "스마트팜확산을위한클라우드기반스마트베드시스템및FarmAsAService기술개발_86_3",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.599095296763092,
+     "q": 0.598465600981348,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "영상정보기반스마트축사플랫폼개발_77_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.4950343412583611,
+     "q": 0.5088902721978795,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "오리축사바닥깔짚관리용자율주행로봇개발_13_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5537832434637237,
+     "q": 0.5704705366597588,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "중량제어방식의스마트팜용양액재배관리장치개발_13_2",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5632961804895026,
+     "q": 0.5567114746847417,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "중소형스마트팜복합환경제어를위한보급형클라우드관제시스템개발_13_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5128520687818429,
+     "q": 0.5775833440377479,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "축산질병예방및통제관리를위한ICT기반의지능형스마트안전축사기술개발_319_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.512477276570181,
+     "q": 0.5722205627560288,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5890490120505253,
+     "q": 0.5890490120505253,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5902699447133262,
+     "q": 0.5793132145499359,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5869789771520724,
+     "q": 0.5793132145499359,
+     "calls_base": 2,
+     "calls": 2
+    }
+   ]
+  },
+  "strict": {
+   "tau": {
+    "tau_Q": 1.0,
+    "tau_S": 0.7600159999999997,
+    "tau_C": 0.7143,
+    "tau_V": 0.037223517432017524
+   },
+   "n": 325,
+   "cv_med_pct": 2.9254506607523694,
+   "qmin_med": 0.530958624624027,
+   "mean_q": 0.5550593832732528,
+   "calls": 2.116923076923077,
+   "calls_total": 688,
+   "paths": {
+    "accept": 181,
+    "ensemble": 60,
+    "retry1": 38,
+    "escalate": 29,
+    "retry2": 13,
+    "escalate_hard": 3,
+    "escalate_hard_retry": 1
+   },
+   "accept": 181,
+   "retry": 51,
+   "ensemble": 60,
+   "escalate": 29,
+   "escalate_hard": 3,
+   "escalate_hard_retry": 1,
+   "leak_hard": 0,
+   "adopt_nonacc": 0,
+   "cv_b1_med_pct": 4.800254080732882,
+   "qmin_b1_med": 0.510118258931163,
+   "H1_p": 0.009405880488810196,
+   "H2_p": 0.0001442791300690624,
+   "changed_replays": 64,
+   "docs_cv_changed": 29,
+   "docs_qmin_changed": 13,
+   "changes": [
+    {
+     "doc_id": "1020190092258B1_9_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5090496376186407,
+     "q": 0.5557932366449987,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020190094344B1_15_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.4894276605806973,
+     "q": 0.5567717597578874,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020190094344B1_15_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.4965991917241524,
+     "q": 0.5567717597578874,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020190169096B1_10_4",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5624740494681801,
+     "q": 0.5624740494681801,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020190169096B1_10_4",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5680412511637434,
+     "q": 0.5680412511637434,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020190169096B1_10_4",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5680412511637434,
+     "q": 0.5603173940829244,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020190169096B1_10_4",
+     "k": 5,
+     "path_base": "retry2",
+     "path": "retry1",
+     "q_base": 0.5624740494681801,
+     "q": 0.5603173940829244,
+     "calls_base": 3,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020200055941B1_18_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5054948619366362,
+     "q": 0.558620500308435,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020200152094B1_12_3",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.583935230194272,
+     "q": 0.5923192386014784,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020200185992B1_20_2",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5688960711404737,
+     "q": 0.5688960711404737,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020200185992B1_20_2",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5688960711404737,
+     "q": 0.4998792767005644,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020210117060B1_1_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5794882394227687,
+     "q": 0.5794882394227687,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020210117060B1_1_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5836049569485748,
+     "q": 0.5836049569485748,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020210117060B1_1_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.585039258649217,
+     "q": 0.585039258649217,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020210117060B1_1_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5905610495240887,
+     "q": 0.5905610495240887,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020210117060B1_1_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5844467307948786,
+     "q": 0.5844467307948786,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020220150538B1_21_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5658871865251482,
+     "q": 0.5036900248199139,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020220152590B1_12_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5616163240112948,
+     "q": 0.5626988823450154,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020220152590B1_12_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5532447522830807,
+     "q": 0.5626988823450154,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020220152590B1_12_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.4923464134236134,
+     "q": 0.5527508615687122,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020230100692B1_16_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.4958463249099445,
+     "q": 0.4958463249099445,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020230160432B1_1_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5803229814932896,
+     "q": 0.5803229814932896,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020230160432B1_1_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5803229814932896,
+     "q": 0.58509155857424,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "1020230172170B1_11_2",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5754830289913716,
+     "q": 0.5732631558446594,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "1020240066246A_11_1",
+     "k": 1,
+     "path_base": "retry2",
+     "path": "retry1",
+     "q_base": 0.5693187080727402,
+     "q": 0.5604165237352944,
+     "calls_base": 3,
+     "calls": 2
+    },
+    {
+     "doc_id": "1020240169543B1_1_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5723395059890218,
+     "q": 0.5555357460555935,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "1020240169543B1_1_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5762785651763056,
+     "q": 0.5762785651763056,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "1020240169543B1_1_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5574017330984531,
+     "q": 0.5574017330984531,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "IOT센서제어시스템개발_5_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5068863981594302,
+     "q": 0.5068863981594302,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "IOT센서제어시스템개발_5_2",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.555772545342704,
+     "q": 0.5479979141264906,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "IoF2020IoT개방형표준및아키텍쳐를통한글로벌농식품비즈니스통합에코시스템개발_244_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5108211097347253,
+     "q": 0.5455458795762321,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5742792929894232,
+     "q": 0.5328582796514916,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "SW융합 서비스 사업화 지원 사업계획서_6_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5089077980335109,
+     "q": 0.5328582796514916,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "국내실정에적합한스마트팜개발전략6차산업의발전을위한ICT기술적특성을중심으로_3_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5111998833081273,
+     "q": 0.5111998833081273,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "국내실정에적합한스마트팜개발전략6차산업의발전을위한ICT기술적특성을중심으로_3_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.572759097822837,
+     "q": 0.572759097822837,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "국내실정에적합한스마트팜개발전략6차산업의발전을위한ICT기술적특성을중심으로_3_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5369548870372094,
+     "q": 0.5609901947497925,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "노지농업의재배생산성향상을위한작물생육도생육환경모니터링및작업관리시스템개발_20_2",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5029115766859265,
+     "q": 0.5193440724747679,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "노지작물벼밀양파자동화기술현장실증및데이터관리플랫폼구축_34_2",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5137600677955446,
+     "q": 0.5142890865274402,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "동충하초생육환경빅데이터구축과오염발생최소화를위한AI기반판별및예측솔루션기술개발을통한동충하초대량재배플랫폼구축_2_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5691062560108473,
+     "q": 0.5691062560108473,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "동충하초생육환경빅데이터구축과오염발생최소화를위한AI기반판별및예측솔루션기술개발을통한동충하초대량재배플랫폼구축_2_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5690589332406832,
+     "q": 0.5690589332406832,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "동충하초생육환경빅데이터구축과오염발생최소화를위한AI기반판별및예측솔루션기술개발을통한동충하초대량재배플랫폼구축_2_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5690589332406832,
+     "q": 0.5690589332406832,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "동충하초생육환경빅데이터구축과오염발생최소화를위한AI기반판별및예측솔루션기술개발을통한동충하초대량재배플랫폼구축_2_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.6038295282127467,
+     "q": 0.6038295282127467,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "동충하초생육환경빅데이터구축과오염발생최소화를위한AI기반판별및예측솔루션기술개발을통한동충하초대량재배플랫폼구축_2_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5691062560108473,
+     "q": 0.5691062560108473,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "밀생산성향상디지털농업모델개발및실증_254_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5686067855552569,
+     "q": 0.5634759427977891,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "스마트 축산기술 및 연구 동향_64_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5317644715797455,
+     "q": 0.5317644715797455,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트 축산기술 및 연구 동향_64_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5551852779164719,
+     "q": 0.5551852779164719,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트 축산기술 및 연구 동향_64_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5515150563233037,
+     "q": 0.5515150563233037,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트 축산기술 및 연구 동향_64_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5043568397871369,
+     "q": 0.5043568397871369,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트 축산기술 및 연구 동향_64_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5375523628006169,
+     "q": 0.5375523628006169,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트팜ICT기기표준의확대고도화연구_23_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5618550411131285,
+     "q": 0.5589016804582744,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "스마트팜ICT기기표준의확대고도화연구_23_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5584605336289785,
+     "q": 0.5506255215466721,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "스마트팜국제표준화기반구축_14_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5494740486730075,
+     "q": 0.5486803422875595,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "스마트팜국제표준화기반구축_14_1",
+     "k": 5,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5500182581349924,
+     "q": 0.5486803422875595,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트팜기술을응용한인공지능복합환경제어및영상분석채렴시스템개발_8_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5206219042835833,
+     "q": 0.5669027863462918,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "스마트팜기술을응용한인공지능복합환경제어및영상분석채렴시스템개발_8_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5621766092556737,
+     "q": 0.5669027863462918,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "스마트팜확산을위한클라우드기반스마트베드시스템및FarmAsAService기술개발_86_3",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.599095296763092,
+     "q": 0.598465600981348,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "영상정보기반스마트축사플랫폼개발_77_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.4950343412583611,
+     "q": 0.5088902721978795,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "오리축사바닥깔짚관리용자율주행로봇개발_13_1",
+     "k": 4,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5537832434637237,
+     "q": 0.5704705366597588,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "중량제어방식의스마트팜용양액재배관리장치개발_13_2",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "ensemble",
+     "q_base": 0.5632961804895026,
+     "q": 0.5567114746847417,
+     "calls_base": 2,
+     "calls": 5
+    },
+    {
+     "doc_id": "중소형스마트팜복합환경제어를위한보급형클라우드관제시스템개발_13_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "escalate_hard_retry",
+     "q_base": 0.5128520687818429,
+     "q": 0.587445945753462,
+     "calls_base": 2,
+     "calls": 2
+    },
+    {
+     "doc_id": "축산질병예방및통제관리를위한ICT기반의지능형스마트안전축사기술개발_319_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.512477276570181,
+     "q": 0.5722205627560288,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1",
+     "k": 1,
+     "path_base": "retry1",
+     "path": "escalate",
+     "q_base": 0.5890490120505253,
+     "q": 0.5890490120505253,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1",
+     "k": 2,
+     "path_base": "retry1",
+     "path": "retry2",
+     "q_base": 0.5902699447133262,
+     "q": 0.5793132145499359,
+     "calls_base": 2,
+     "calls": 3
+    },
+    {
+     "doc_id": "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1",
+     "k": 3,
+     "path_base": "retry1",
+     "path": "retry1",
+     "q_base": 0.5869789771520724,
+     "q": 0.5793132145499359,
+     "calls_base": 2,
+     "calls": 2
+    }
+   ]
+  }
+ }
+}

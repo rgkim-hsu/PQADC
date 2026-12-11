@@ -1,0 +1,280 @@
+{
+ "built_at": "2026-10-09T19:51:47",
+ "root": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view",
+ "files": {
+  "rq2/rq2_signals.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq2_signals.csv",
+   "sha256": "9b55394999c8cf8cb2578249efc624525b5840da581c3ccb48d487c1e71e63b4"
+  },
+  "rq2/rq2_joined.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq2_joined.csv",
+   "sha256": "530c2b3f02d36820b30f4040a4df859fe2a2fc49eb36120228a9f9952bef2902"
+  },
+  "rq2/sec84_summary.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/sec84_summary.csv",
+   "sha256": "05bfccf8ccb91332a61f223f6910ae8108f29ad59219e7ea12900455f0304e16"
+  },
+  "rq2/sec84_per_output.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/sec84_per_output.csv",
+   "sha256": "3097d8f92b04492de5eaee24b67331403e9e482dd3ac6cf32b97dcf8c0cf453b"
+  },
+  "rq2/rq2_manifest_rel.csv": {
+   "source": "rq2_manifest.csv (경로를 Bot@re-view 기준 상대경로로 변환)",
+   "sha256": "f5ec40aeb1d5b296b19f0fcddd004465d9cd638bf347811aea0abf5970eed48c"
+  },
+  "rq2/pool_meta.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/pool_manifest.jsonl",
+   "sha256": "1e7813a9ab0c7d6989b4a2d79533a7331b447db7fd9d02e447eb09d20343bd74",
+   "note": "2026-11-09 gemma4:e4b→gemma4:12b 라벨 정정"
+  },
+  "rq2/model_params.json": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/model_params.json",
+   "sha256": "9c3e5832a35f85020eddc01702139a04cc97e654bee0a4f905d3f239deadd84b",
+   "note": "2026-11-09 gemma4:e4b→gemma4:12b 라벨 정정"
+  },
+  "pool/1020190092258B1_9_1_r1_gemma_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/1020190092258B1_9_1_r1_gemma_ADR.md",
+   "sha256": "bdabc3a8828be4275fc269096ec93f1efd202bfd0ef10ffbf3d97d22dbcb0f9c"
+  },
+  "pool/1020190092258B1_9_1_r1_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/1020190092258B1_9_1_r1_qwen_ADR.md",
+   "sha256": "601b8b28f4a013443c5c350fa7313bae24c13c00f1bf2344e1bc106c22c3cdb4"
+  },
+  "pool/1020190092258B1_9_1_r2_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/1020190092258B1_9_1_r2_qwen_ADR.md",
+   "sha256": "09b58f83694e5bd93ac8a7db7787ff86bef831de6827144c52d5ec7662129b6f"
+  },
+  "pool/1020190092258B1_9_1_r3_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/1020190092258B1_9_1_r3_qwen_ADR.md",
+   "sha256": "84af8bf88cf60013b1e7541e4d01ffa5a7f2c4780733e9419f53ce2b18abfc40"
+  },
+  "pool/1020190092258B1_9_1_r4_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/1020190092258B1_9_1_r4_qwen_ADR.md",
+   "sha256": "b176c2e71448b05a716c085a3ec9309295448f7ce08b8b549147dfc55d2b2a1a"
+  },
+  "pool/1020190092258B1_9_1_r5_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/1020190092258B1_9_1_r5_qwen_ADR.md",
+   "sha256": "83d928efdc65613c9b0e5f2d22025a75ecbb6524cbd8f6177440d56819c3d1f8"
+  },
+  "pool/1020190092258B1_9_1_r1_ministral_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/1020190092258B1_9_1_r1_ministral_ADR.md",
+   "sha256": "12b75c7042d33074b47b9903554c2aae5ba69ac87c2851152d36ef1dc801f280"
+  },
+  "pool/1020210157846B1_8_1_r1_gemma_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/1020210157846B1_8_1_r1_gemma_ADR.md",
+   "sha256": "94e6230acdda30074943d712b2e718a98602606b27e3845c43cc0f0f4f34311d"
+  },
+  "pool/1020210157846B1_8_1_r1_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/1020210157846B1_8_1_r1_qwen_ADR.md",
+   "sha256": "9499c5e11b535a197ca26182121316774ae9913d51a28479312affdbdcbbad3f"
+  },
+  "pool/1020210157846B1_8_1_r2_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/1020210157846B1_8_1_r2_qwen_ADR.md",
+   "sha256": "74c17f103af15ad8ba34bbd65e7bcad7c3137ba28d05538de0d83dd8f8d846fe"
+  },
+  "pool/1020210157846B1_8_1_r3_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/1020210157846B1_8_1_r3_qwen_ADR.md",
+   "sha256": "3a7fbf0cf608db2300199f3f32bfd9378e8de27f1e3d34314aed8ca30ee335e2"
+  },
+  "pool/1020210157846B1_8_1_r4_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/1020210157846B1_8_1_r4_qwen_ADR.md",
+   "sha256": "115442429b990a0bd356b1536c40d736e5ee28a199856651b241f5e1c488f49d"
+  },
+  "pool/1020210157846B1_8_1_r5_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/1020210157846B1_8_1_r5_qwen_ADR.md",
+   "sha256": "491885cbb41e5e207c37126969b03cacecc10eef33c98e5e9adf25e44a682b82"
+  },
+  "pool/1020210157846B1_8_1_r1_ministral_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/1020210157846B1_8_1_r1_ministral_ADR.md",
+   "sha256": "e063f990dbe8e578e414b3ce2b6043244fce9c53e95dffe4e051bb6066fe7b6c"
+  },
+  "pool/스마트팜국제표준화기반구축_14_1_r1_gemma_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/스마트팜국제표준화기반구축_14_1_r1_gemma_ADR.md",
+   "sha256": "3c55e622d95679d8f59993e09a7c4f99655ffc8cd3df3b0b803a9ed063ecf6f6"
+  },
+  "pool/스마트팜국제표준화기반구축_14_1_r1_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/스마트팜국제표준화기반구축_14_1_r1_qwen_ADR.md",
+   "sha256": "80ff7317c3b88d176ef8d234f9569a3380f548503b82e4623f9f3d8b72f3eed6"
+  },
+  "pool/스마트팜국제표준화기반구축_14_1_r2_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/스마트팜국제표준화기반구축_14_1_r2_qwen_ADR.md",
+   "sha256": "d34e4c987dad70a9b98b28588b1caa0bf78bd9a182fd3cc36bf205c7cc54796c"
+  },
+  "pool/스마트팜국제표준화기반구축_14_1_r3_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/스마트팜국제표준화기반구축_14_1_r3_qwen_ADR.md",
+   "sha256": "fa4a79b7d87a1b407601b42deb027e22fa8464cedc951c5f19cfe6b9b84c5bcf"
+  },
+  "pool/스마트팜국제표준화기반구축_14_1_r4_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/스마트팜국제표준화기반구축_14_1_r4_qwen_ADR.md",
+   "sha256": "d4f93ad81998edff0462b36869e497e8b5869188f400e31e55facb6579b181ad"
+  },
+  "pool/스마트팜국제표준화기반구축_14_1_r5_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/스마트팜국제표준화기반구축_14_1_r5_qwen_ADR.md",
+   "sha256": "6cdb7d3a45d788443aca75aae968f364662ec03444ed7c71061cef8625a7b416"
+  },
+  "pool/스마트팜국제표준화기반구축_14_1_r1_ministral_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/스마트팜국제표준화기반구축_14_1_r1_ministral_ADR.md",
+   "sha256": "a39b862fae167ae31bcb24be5a32abdb25bdf3a62354dbf862504f47c875536b"
+  },
+  "pool/1020240144590B1_20_1_r1_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/1020240144590B1_20_1_r1_qwen_ADR.md",
+   "sha256": "30da02a2b95f18bd54b38a9560198f53b392799ed191ef760f8a28d08258204f"
+  },
+  "pool/1020240144590B1_20_1_r2_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/3_RESULT/rq2_pool/1020240144590B1_20_1_r2_qwen_ADR.md",
+   "sha256": "904750611309e3f071d92b5e37081852b64f8081ab96bea5a2357dc77ff7c688"
+  },
+  "inputs/1020190092258B1_9_1.png": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/_demo_stage/1020190092258B1_9_1.png",
+   "sha256": "e3d6241b77a7d306e8176ca4e32fa21ccf2fd4d9aa5c7cc5227ca60abb6fe753"
+  },
+  "inputs/1020190092258B1_9_1.reasoning.txt": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/_demo_stage/1020190092258B1_9_1.txt",
+   "sha256": "030a9968f63c10e12068453dd039b8d4ada21e8dd59508a4c16b68c0fc11c948"
+  },
+  "inputs/1020210157846B1_8_1.png": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/_demo_stage/1020210157846B1_8_1.png",
+   "sha256": "82cef340152e5d748122ecb98753c651155742f8301dd06ae9bad5904272b5ec"
+  },
+  "inputs/1020210157846B1_8_1.reasoning.txt": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/_demo_stage/1020210157846B1_8_1.txt",
+   "sha256": "95119a10b3e5ab4c6f38afbad2778731aff2a7404068737990dfec196e449749"
+  },
+  "inputs/스마트팜국제표준화기반구축_14_1.png": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/_demo_stage/스마트팜국제표준화기반구축_14_1.png",
+   "sha256": "b5032fcc89cdfd1c867b6172aad80cdc6f6df363f3753518496d7b9a7d4d19a3"
+  },
+  "inputs/스마트팜국제표준화기반구축_14_1.reasoning.txt": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/_demo_stage/스마트팜국제표준화기반구축_14_1.txt",
+   "sha256": "5cff8fd3c7737190ff75688241f2bf6ccb11aafd9acc22eb271825f2fc9a33fa"
+  },
+  "inputs/1020240144590B1_20_1.png": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/_demo_stage/1020240144590B1_20_1.png",
+   "sha256": "7561103a107e5aed73dfd62f15520193fe48fe803903bffd6d6199a6672f3896"
+  },
+  "inputs/1020240144590B1_20_1.reasoning.txt": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/_demo_stage/1020240144590B1_20_1.txt",
+   "sha256": "faf35ad289cdc653ca692dc36a39a8611c40cab4e0051d09ffc6345525728e8f"
+  },
+  "rq1/ref_scores.csv": {
+   "source": "3_RESULT/rq2_scores/similarity_*_as_reference_*.xlsx (overall_score)",
+   "sha256": "3c3ce09902f6ce436ccbf2ecebd83619342e570ee74f6c0649687c14e76caebb"
+  },
+  "rq5/rq5_b1_signals.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_b1_signals.csv",
+   "sha256": "dd9f5e3821483ce47717a9cc34cb22a0ce932fff25b6a43c918260f5d324bbfa"
+  },
+  "rq5/rq5_b1_rule_check.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_b1_rule_check.csv",
+   "sha256": "f7a278cd85ea128c0bbf93ad8669b4b40d51d6c9d0068bd00d5b327a4e0f230b"
+  },
+  "rq5/rq5_arms.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_arms.csv",
+   "sha256": "aa5620d28a3f24281a057efe121bc335d0a249e00dd591b6dfde83a433b8f366"
+  },
+  "rq5/rq5_blind_key.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_blind_key.csv",
+   "sha256": "b7bb42b17e1aaa9884d99153f6cf245be9930e15a3426dab1b4f1816256ca4a2"
+  },
+  "rq5/rq5_intervention_results.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_intervention_results.csv",
+   "sha256": "7c5ccc5762b6dac81a5576feb4af474cd3d70cd504ff770c9b7d4a21242102d7"
+  },
+  "rq5/rq5_target_issues_preregistered.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_target_issues_preregistered.csv",
+   "sha256": "e84397a6522ca742f2c3ebe7b1ee1e4dbbce51f9f7dd26044906dad4a537f214"
+  },
+  "rq5/rq5_baseline_commits.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_baseline_commits.csv",
+   "sha256": "a58140487494fea38950f8995f41b3f2a3d487a6e41cfe621148c35bdd830885"
+  },
+  "rq5/pool/HomeBlaze_r1_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_b1_pool/HomeBlaze_r1_qwen_ADR.md",
+   "sha256": "5e3decea83f23bf23c834da89326d8fbc9032e42e63f28c39b472d1a85883eaa"
+  },
+  "rq5/pool/Plant-Disease-Detection_r1_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_b1_pool/Plant-Disease-Detection_r1_qwen_ADR.md",
+   "sha256": "98b356ba9ea74ea9ffcd20878d9e351010221f54b9b43a75cbc22b4ca71de8a9"
+  },
+  "rq5/pool/Smart-Farm-moxer_r1_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_b1_pool/Smart-Farm-moxer_r1_qwen_ADR.md",
+   "sha256": "0e5d7999ec905f6a4db30bf1a6a269d83704aabb377a0d6ca10a051a687d540b"
+  },
+  "rq5/pool/Smart-Farm-moxer_r2_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_b1_pool/Smart-Farm-moxer_r2_qwen_ADR.md",
+   "sha256": "628fad86797dd046ee0117221b2d9fb8126e2d5f00df0d7b3221eafbc534943a"
+  },
+  "rq5/pool/Smart-Farm-moxer_r3_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_b1_pool/Smart-Farm-moxer_r3_qwen_ADR.md",
+   "sha256": "a7f63334c95813585cb4ec5ed21a54efb9457dc93f74f102f766977addf9ff8d"
+  },
+  "rq5/pool/Smart-Farm-moxer_r4_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_b1_pool/Smart-Farm-moxer_r4_qwen_ADR.md",
+   "sha256": "4bc6aea365ba593cd488174d589f592afaf3cc4bad5db2b992720790a40ceb6c"
+  },
+  "rq5/pool/Smart-Farm-moxer_r5_qwen_ADR.md": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_b1_pool/Smart-Farm-moxer_r5_qwen_ADR.md",
+   "sha256": "dc9fd1b6493151024b2079f10e0382fe2c0d5a9c288de99ceb727623bbe95f37"
+  },
+  "rq5/snap/components_before.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_snap/components_before.csv",
+   "sha256": "2e44d4762cbc833ea8f0f829e1a577d6c89411e38bb0eb453693c344cc601689"
+  },
+  "rq5/snap/components_after.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_snap/components_after.csv",
+   "sha256": "3b44b4d124e88cd6bc00de49c3e2c1eee9550e85740621b2c2ff4ebeca820a06"
+  },
+  "rq5/snap/qualitygate_before.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_snap/qualitygate_before.csv",
+   "sha256": "4ca6a7568070761d5fc8e1dea9b7acb2cf935000d7451fe6ef4a57a3de8cce6f"
+  },
+  "rq5/snap/qualitygate_after.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_snap/qualitygate_after.csv",
+   "sha256": "a2f622df659e6ec4bf7ec00a4f3532734a72732c270764816b142f3ea444621f"
+  },
+  "rq5/snap/new_issues_summary.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq5_snap/new_issues_summary.csv",
+   "sha256": "51a756c6711031b7a55068972fdfee2949554beea7a7d00769f054e0f57603d3"
+  },
+  "rq3/mapping_items.json": {
+   "source": "RQ3a_mapping_validated.xlsx [ADR항목_검증]",
+   "sha256": "34a9f88b65ee9358cb7faa0c7cbfcb20fe3e7c17fbf1c6383b480d116251d21e"
+  },
+  "rq3/rq3a_results.json": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rq3a_results.json",
+   "sha256": "454be43d2a599bea5af3abdfc70c4293d28b4bfdb680cd01c9d1b9942acff2a2"
+  },
+  "rq3/snapshot/projects.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/sonar_snapshot/projects.csv",
+   "sha256": "af8ba4f1b3a892aedce5844fa8ba81558023730a7dbdcc5dfec1815f174fa72d"
+  },
+  "rq3/snapshot/measures.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/sonar_snapshot/measures.csv",
+   "sha256": "eef7edca372b481c5a9fdd45b5f0ca2ea1bc11fe9ef5ae1422ae65f09489666f"
+  },
+  "rq3/snapshot/severity_summary.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/sonar_snapshot/severity_summary.csv",
+   "sha256": "882cbe51d9f7861ff8faa5a3f1911c7fd71694aef2fc100be86046e3e0fc6df8"
+  },
+  "rq3/snapshot/table6-5_density.csv": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/sonar_snapshot/table6-5_density.csv",
+   "sha256": "50c1d6618989f9f64509aba85700ff62441b223f6d04580c0caed837d16eba38"
+  },
+  "rq3/snapshot/snapshot_ledger.json": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/sonar_snapshot/snapshot_ledger.json",
+   "sha256": "0af2788bda4c6e1f4f173e95c1ce525835cbda70045bba67b68e0fb2014b5fb4"
+  },
+  "rq3/issues_summary.json": {
+   "source": "sonar_snapshot/issues_rgkim-hsu_*.csv (2026-07)",
+   "sha256": "98feb8f3bf25e1ca177f11d15a3cdee68db69f9438bab7007b5b0abf6cebcb52"
+  },
+  "rules/rules_v1.0.yaml": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/scripts/rules_draft.yaml",
+   "sha256": "76860f6e556ef809ab9e01970cc109c64bd0e89f853d813877f5f5cc86bfd111"
+  },
+  "prompts/adr_prompt_template.txt": {
+   "source": "/mnt/user-data/uploads/i/내 드라이브/rgApexAI/Bot@re-view/2_CODE/doc_pipeline/rag_module.py (prompt_template 리터럴)",
+   "sha256": "c280e8cecad9a0564f2a4beab90c902d0a85860890854588b9b71dd7d21183ad"
+  }
+ }
+}

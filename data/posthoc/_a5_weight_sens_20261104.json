@@ -1,0 +1,104 @@
+{
+ "inputs_sha256_16": {
+  "data/rq2_signals.csv": "9b55394999c8cf8c",
+  "data/rq2_joined.csv": "530c2b3f02d36820"
+ },
+ "tau": {
+  "tau_Q": 0.8638,
+  "tau_S": 0.78,
+  "tau_C": 0.7047799999999999,
+  "tau_V": 0.07004213359471778
+ },
+ "mult": "tau_S x0.8, tau_V x1.2 (논문 τ* 작동점)",
+ "(0.3,0.7)": {
+  "cv_med_T": 4.587,
+  "qmin_med_T": 0.5298,
+  "calls": 1.64,
+  "paths": {
+   "accept": 210,
+   "retry1": 70,
+   "ensemble": 25,
+   "retry2": 17,
+   "escalate": 2,
+   "escalate_hard": 1
+  },
+  "changed_choice": 31,
+  "docs_cv_changed": 6,
+  "docs_qmin_changed": 0,
+  "rank_cv": [
+   "B2",
+   "T",
+   "B1"
+  ],
+  "H1_p": 0.00038261482397819013,
+  "H2_p": 6.1451611051242046e-06
+ },
+ "(0.7,0.3)": {
+  "cv_med_T": 4.587,
+  "qmin_med_T": 0.5298,
+  "calls": 1.631,
+  "paths": {
+   "accept": 210,
+   "retry1": 73,
+   "ensemble": 25,
+   "retry2": 14,
+   "escalate": 2,
+   "escalate_hard": 1
+  },
+  "changed_choice": 25,
+  "docs_cv_changed": 0,
+  "docs_qmin_changed": 0,
+  "rank_cv": [
+   "B2",
+   "T",
+   "B1"
+  ],
+  "H1_p": 0.0006067551021770615,
+  "H2_p": 6.1451611051242046e-06
+ },
+ "(1.0,0.0)": {
+  "cv_med_T": 4.587,
+  "qmin_med_T": 0.5298,
+  "calls": 1.628,
+  "paths": {
+   "accept": 210,
+   "retry1": 74,
+   "ensemble": 25,
+   "retry2": 15,
+   "escalate_hard": 1
+  },
+  "changed_choice": 31,
+  "docs_cv_changed": 4,
+  "docs_qmin_changed": 1,
+  "rank_cv": [
+   "B2",
+   "T",
+   "B1"
+  ],
+  "H1_p": 0.0002642718138099636,
+  "H2_p": 6.1451611051242046e-06
+ },
+ "(0.0,1.0)": {
+  "cv_med_T": 4.87,
+  "qmin_med_T": 0.5276,
+  "calls": 1.735,
+  "paths": {
+   "accept": 210,
+   "retry1": 45,
+   "escalate": 32,
+   "ensemble": 28,
+   "retry2": 9,
+   "escalate_hard": 1
+  },
+  "changed_choice": 76,
+  "docs_cv_changed": 36,
+  "docs_qmin_changed": 10,
+  "rank_cv": [
+   "B2",
+   "T",
+   "B1"
+  ],
+  "H1_p": 0.000957791579830887,
+  "H2_p": 0.00014652626009624466
+ }
+}

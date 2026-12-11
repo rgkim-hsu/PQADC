@@ -1,0 +1,49 @@
+== S0 주 분석 재현
+gemma CV 1.19(B1 1.26) qmin 0.5533(B1 0.5517) calls 1.535 H1 p=0.0018 r=-0.493 H2 p=0.044 r=0.485 argmin {}
+qwen CV 4.59(B1 6.68) qmin 0.5298(B1 0.4985) calls 1.631 H1 p=0.00061 r=-0.511 H2 p=6.1e-06 r=1.000 argmin {'10': [0.8, 1.2], '20': [0.8, 1.2], '50': [0.8, 1.2]}
+ministral CV 4.41(B1 4.80) qmin 0.5133(B1 0.5101) calls 1.923 H1 p=0.081 r=-0.234 H2 p=0.0085 r=0.581 argmin {}
+== S1 재시도 분기 교정, 3계열
+gemma base   CV 1.19(B1 1.26) qmin 0.5533(B1 0.5517) calls 1.535 H1 p=0.0018 r=-0.493 H2 p=0.044 r=0.485
+gemma strict CV 1.14(B1 1.26) qmin 0.5533(B1 0.5517) calls 1.628 H1 p=0.00018 r=-0.573 H2 p=0.0054 r=0.621 changed 50 {'accept': 212, 'retry1': 45, 'retry2': 33, 'escalate': 18, 'ensemble': 14, 'escalate_hard': 2, 'escalate_hard_retry': 1}
+qwen base   CV 4.59(B1 6.68) qmin 0.5298(B1 0.4985) calls 1.631 H1 p=0.00061 r=-0.511 H2 p=6.1e-06 r=1.000
+qwen strict CV 4.28(B1 6.68) qmin 0.5298(B1 0.4985) calls 1.705 H1 p=1.2e-05 r=-0.648 H2 p=1.9e-06 r=1.000 changed 36 {'accept': 210, 'retry1': 51, 'retry2': 27, 'ensemble': 26, 'escalate': 10, 'escalate_hard': 1}
+ministral base   CV 4.41(B1 4.80) qmin 0.5133(B1 0.5101) calls 1.923 H1 p=0.081 r=-0.234 H2 p=0.0085 r=0.581
+ministral strict CV 2.93(B1 4.80) qmin 0.5310(B1 0.5101) calls 2.117 H1 p=0.0094 r=-0.361 H2 p=0.00014 r=0.746 changed 64 {'accept': 181, 'ensemble': 60, 'retry1': 38, 'escalate': 29, 'retry2': 13, 'escalate_hard': 3, 'escalate_hard_retry': 1}
+== S2 문서 층화 5겹 교차 검증 (작동점과 분위를 학습 문서에서만 정함)
+gemma CV T 1.19 [1.17,1.25] qmin 0.5533 [0.5533,0.5533] calls 1.549 H1 sig 1.00 H2 sig 0.95 choose(0.8,1.2) 1.00
+qwen CV T 4.64 [4.28,4.64] qmin 0.5291 [0.5281,0.5298] calls 1.629 H1 sig 1.00 H2 sig 1.00 choose(0.8,1.2) 1.00
+ministral CV T 4.48 [4.12,4.64] qmin 0.5125 [0.5108,0.5136] calls 1.771 H1 sig 0.15 H2 sig 1.00 choose(0.8,1.2) 0.83
+== S3 레퍼런스 하나 빼기
+gemma without chatgpt CV 0.94(B1 1.03) qmin 0.6365(B1 0.6366) calls 1.535 H1 p=0.009 r=-0.401 H2 p=0.31 r=0.135 argmin None
+gemma without claude CV 1.28(B1 1.24) qmin 0.6196(B1 0.6225) calls 1.535 H1 p=0.038 r=-0.301 H2 p=0.76 r=-0.231 argmin None
+gemma without gemini CV 1.24(B1 1.22) qmin 0.5392(B1 0.5399) calls 1.535 H1 p=0.013 r=-0.378 H2 p=0.27 r=0.205 argmin None
+gemma without mistral CV 0.94(B1 1.04) qmin 0.6365(B1 0.6366) calls 1.535 H1 p=0.0093 r=-0.399 H2 p=0.45 r=0.033 argmin None
+gemma without qwen3_6 CV 1.24(B1 1.22) qmin 0.5392(B1 0.5399) calls 1.535 H1 p=0.013 r=-0.378 H2 p=0.27 r=0.205 argmin None
+qwen without chatgpt CV 5.41(B1 7.92) qmin 0.5729(B1 0.5410) calls 1.631 H1 p=0.00085 r=-0.495 H2 p=4.1e-06 r=1.000 argmin [1.0, 1.2]
+qwen without claude CV 5.80(B1 7.89) qmin 0.5625(B1 0.5258) calls 1.631 H1 p=0.0013 r=-0.477 H2 p=4.1e-06 r=1.000 argmin [0.8, 1.2]
+qwen without gemini CV 4.32(B1 6.37) qmin 0.5198(B1 0.4866) calls 1.631 H1 p=0.0011 r=-0.483 H2 p=9.1e-06 r=1.000 argmin [0.8, 1.2]
+qwen without mistral CV 5.41(B1 8.09) qmin 0.5747(B1 0.5410) calls 1.631 H1 p=0.0011 r=-0.484 H2 p=6.1e-06 r=1.000 argmin [0.8, 1.2]
+qwen without qwen3_6 CV 4.32(B1 6.37) qmin 0.5198(B1 0.4856) calls 1.631 H1 p=0.0011 r=-0.483 H2 p=9.1e-06 r=1.000 argmin [0.8, 1.2]
+ministral without chatgpt CV 5.17(B1 5.53) qmin 0.5211(B1 0.5145) calls 1.923 H1 p=0.92 r=0.241 H2 p=0.00097 r=0.856 argmin None
+ministral without claude CV 4.88(B1 5.19) qmin 0.5225(B1 0.5155) calls 1.923 H1 p=0.89 r=0.206 H2 p=0.0015 r=0.779 argmin None
+ministral without gemini CV 4.41(B1 4.70) qmin 0.5067(B1 0.5052) calls 1.923 H1 p=0.016 r=-0.358 H2 p=0.061 r=0.385 argmin None
+ministral without mistral CV 5.21(B1 5.64) qmin 0.5206(B1 0.5147) calls 1.923 H1 p=0.94 r=0.262 H2 p=0.00097 r=0.856 argmin None
+ministral without qwen3_6 CV 3.89(B1 4.49) qmin 0.5136(B1 0.5087) calls 1.923 H1 p=0.026 r=-0.326 H2 p=0.061 r=0.385 argmin None
+== S4 작동점 이식
+gemma own CV 1.19(B1 1.26) qmin 0.5533(B1 0.5517) calls 1.535 H1 p=0.0018 r=-0.493 H2 p=0.044 r=0.485 {'accept': 212, 'retry1': 74, 'retry2': 22, 'ensemble': 13, 'escalate_hard': 2, 'escalate': 2}
+gemma transfer CV 1.25(B1 1.26) qmin 0.5533(B1 0.5517) calls 1.123 H1 p=0.019 r=-0.588 H2 p=0.034 r=1.000 {'accept': 286, 'retry1': 36, 'escalate_hard': 2, 'ensemble': 1}
+gemma own argmin {10: [0.8, 1.2], 20: [0.8, 1.2], 50: [0.8, 1.2]}
+ministral own CV 4.41(B1 4.80) qmin 0.5133(B1 0.5101) calls 1.923 H1 p=0.081 r=-0.234 H2 p=0.0085 r=0.581 {'accept': 181, 'retry1': 82, 'ensemble': 50, 'retry2': 7, 'escalate_hard': 3, 'escalate': 2}
+ministral transfer CV 4.48(B1 4.80) qmin 0.5133(B1 0.5101) calls 1.757 H1 p=0.077 r=-0.276 H2 p=0.024 r=0.532 {'accept': 211, 'retry1': 66, 'ensemble': 45, 'escalate_hard': 3}
+ministral own argmin {10: [0.8, 1.2], 20: [0.8, 1.2], 50: [0.8, 1.2]}
+== S5 신호 하나씩 끄기 (Qwen, 작동점)
+full CV 4.59(B1 6.68) qmin 0.5298(B1 0.4985) calls 1.631 H1 p=0.00061 r=-0.511 H2 p=6.1e-06 r=1.000 {'accept': 210, 'retry1': 73, 'ensemble': 25, 'retry2': 14, 'escalate': 2, 'escalate_hard': 1}
+no_Q CV 5.19(B1 6.68) qmin 0.5144(B1 0.4985) calls 1.406 H1 p=0.008 r=-0.467 H2 p=0.00049 r=1.000 {'accept': 254, 'retry1': 46, 'ensemble': 19, 'retry2': 5, 'escalate_hard': 1}
+no_S CV 4.64(B1 6.68) qmin 0.5291(B1 0.4985) calls 1.618 H1 p=0.0012 r=-0.480 H2 p=9.1e-06 r=1.000 {'accept': 211, 'retry1': 73, 'ensemble': 24, 'retry2': 14, 'escalate': 2, 'escalate_hard': 1}
+no_C CV 5.16(B1 6.68) qmin 0.5276(B1 0.4985) calls 1.455 H1 p=0.00033 r=-0.590 H2 p=2e-05 r=1.000 {'accept': 256, 'retry1': 32, 'ensemble': 22, 'retry2': 12, 'escalate': 2, 'escalate_hard': 1}
+no_V(never_ensemble) CV 4.64(B1 6.68) qmin 0.5298(B1 0.4985) calls 1.388 H1 p=0.011 r=-0.360 H2 p=9.1e-06 r=1.000 {'accept': 210, 'retry1': 102, 'retry2': 10, 'escalate': 2, 'escalate_hard': 1}
+V_always(ensemble_after_retry) CV 4.36(B1 6.68) qmin 0.5291(B1 0.4985) calls 2.391 H1 p=1.9e-07 r=-0.781 H2 p=1.3e-05 r=0.894 {'accept': 210, 'ensemble': 112, 'escalate': 2, 'escalate_hard': 1}
+== S6 격자 확장 (Qwen)
+base {"10": {"mS": 0.4, "mV": 1.9, "cost": 1.547692307692308, "loss": 0.009670949089674807, "cv_T": 4.643301471649153, "qmin_T": 0.5291094287046674, "interior": false}, "20": {"mS": 0.6, "mV": 1.9, "cost": 1.56, "loss": 0.00902368521640362, "cv_T": 4.586580146354014, "qmin_T": 0.5297566925779386, "interior": true}, "50": {"mS": 0.6, "mV": 1.9, "cost": 1.56, "loss": 0.00902368521640362, "cv_T": 4.586580146354014, "qmin_T": 0.5297566925779386, "interior": true}, "tau_star_point": {"mS": 0.8, "mV": 1.2, "cost": 1.6307692307692307, "loss": 0.00902368521640362, "J10": 1.721006082933267, "J20": 1.8112429350973032, "J50": 2.081953491589412, "cv_T": 4.586580146354014, "qmin_T": 0.5297566925779386, "H1_p": 0.0006067551021770615, "H2_p": 6.1451611051242046e-06}, "share_points_H1_sig": 1.0, "share_points_H2_sig": 1.0}
+strict {"10": {"mS": 0.4, "mV": 1.9, "cost": 1.633846153846154, "loss": 0.009670949089674807, "cv_T": 4.357352392617551, "qmin_T": 0.5291094287046674, "interior": false}, "20": {"mS": 0.6, "mV": 1.9, "cost": 1.646153846153846, "loss": 0.00902368521640362, "cv_T": 4.280027675299572, "qmin_T": 0.5297566925779386, "interior": true}, "50": {"mS": 0.6, "mV": 1.9, "cost": 1.646153846153846, "loss": 0.00902368521640362, "cv_T": 4.280027675299572, "qmin_T": 0.5297566925779386, "interior": true}, "tau_star_point": {"mS": 0.8, "mV": 1.2, "cost": 1.7046153846153849, "loss": 0.00902368521640362, "J10": 1.794852236779421, "J20": 1.8850890889434573, "J50": 2.155799645435566, "cv_T": 4.280027675299572, "qmin_T": 0.5297566925779386, "H1_p": 1.2367035011356216e-05, "H2_p": 1.8948097207904354e-06}, "share_points_H1_sig": 1.0, "share_points_H2_sig": 1.0}
+saved exp46_results.json

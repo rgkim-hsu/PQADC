@@ -1,0 +1,76 @@
+﻿key,rule,severity,type,component,line,status,message,hash
+AZ58m_VVEMqJBb_RvCYe,shell:S8541,MAJOR,VULNERABILITY,backend/start.sh,8,OPEN,"Omitting ""--only-binary :all:"" can lead to the execution of setup scripts. Make sure it is safe here.",cda9ea1b62e42de8045d1b912e9835dd
+AZ58lIZ26nhd5cS8TbLe,shelldre:S7688,MAJOR,CODE_SMELL,backend/start.sh,12,OPEN,Use '[[' instead of '[' for conditional tests. The '[[' construct is safer and more feature-rich.,6d4adca5b0ac44c285453f0585c10b9e
+AZ58lIZ26nhd5cS8TbLf,shelldre:S7688,MAJOR,CODE_SMELL,backend/start.sh,17,OPEN,Use '[[' instead of '[' for conditional tests. The '[[' construct is safer and more feature-rich.,b2ac459312a26fd881b5bb50c1aeb28c
+AZ58lIa56nhd5cS8TbL-,python:S6711,MAJOR,CODE_SMELL,scripts/create_improved_model.py,105,OPEN,"Use a ""numpy.random.Generator"" here instead of this legacy function.",774e6e6081e0de52a5159e35d5bb56d7
+AZ58lIa56nhd5cS8TbL_,python:S6711,MAJOR,CODE_SMELL,scripts/create_improved_model.py,106,OPEN,"Use a ""numpy.random.Generator"" here instead of this legacy function.",b424671ee50e537a91ed5a6b037607a6
+AZ58lIa56nhd5cS8TbMA,python:S3457,MAJOR,CODE_SMELL,scripts/create_improved_model.py,149,OPEN,Add replacement fields or use a normal string instead of an f-string.,7019cfab270e40965deaba0eaa753e47
+AZ58lIa56nhd5cS8TbMB,python:S6711,MAJOR,CODE_SMELL,scripts/create_improved_model.py,158,OPEN,"Use a ""numpy.random.Generator"" here instead of this legacy function.",1461ef6fc662251e6a14f4887a88dde9
+AaELN7Oe91q9cka3towR,pythonsecurity:S8707,MAJOR,VULNERABILITY,scripts/evaluate.py,21,OPEN,Path Traversal via faulty LLM-supplied CLI arguments in evaluate.load_model_and_labels(),76060ccdd0df12919aaa761cd4afe832
+AaELN7Oe91q9cka3towQ,pythonsecurity:S8707,MAJOR,VULNERABILITY,scripts/evaluate.py,33,OPEN,Path Traversal via faulty LLM-supplied CLI arguments in evaluate.load_model_and_labels(),a929e503dc96a4ce6e288592dcd801fe
+AZ58lIax6nhd5cS8TbL6,python:S6985,CRITICAL,VULNERABILITY,scripts/evaluate.py,50,OPEN,Replace this call with a safe alternative.,a7363dc38ab83acba5ba39c5997062e8
+AaELN7Oe91q9cka3towP,pythonsecurity:S8707,MAJOR,VULNERABILITY,scripts/evaluate.py,161,OPEN,Path Traversal via faulty LLM-supplied CLI arguments in evaluate.calculate_metrics(),4971a1bb8a0906c448499d065b391236
+AZ58lIax6nhd5cS8TbL7,python:S1481,MINOR,CODE_SMELL,scripts/evaluate.py,185,OPEN,"Replace the unused local variable ""fig"" with ""_"".",f36f2642fc4b3a0927419b6b310b50c5
+AaELN7Oe91q9cka3towS,pythonsecurity:S8707,MAJOR,VULNERABILITY,scripts/evaluate.py,250,OPEN,Path Traversal via faulty LLM-supplied CLI arguments in evaluate.main(),e9b87c5d3faaf951a0493ad501f59c60
+AZ58lIax6nhd5cS8TbL8,python:S1481,MINOR,CODE_SMELL,scripts/evaluate.py,278,OPEN,"Replace the unused local variable ""predictions"" with ""_"".",ea33de501b388de6f3decf8288ab5b26
+AZ58lIax6nhd5cS8TbL9,python:S3457,MAJOR,CODE_SMELL,scripts/evaluate.py,286,OPEN,Add replacement fields or use a normal string instead of an f-string.,bf16774e2c29d9e4f824769ecde1f4e0
+AZ58lIbD6nhd5cS8TbMD,python:S3457,MAJOR,CODE_SMELL,scripts/quick_eval.py,105,OPEN,Add replacement fields or use a normal string instead of an f-string.,b3139450751355f667ad4b07969da15a
+AZ58lIaR6nhd5cS8TbLk,typescript:S6759,MINOR,CODE_SMELL,frontend/src/components/Layout.tsx,9,OPEN,Mark the props of the component as read-only.,983297bc2d882ed03748e94e2ab9e8f0
+AZ58lIaI6nhd5cS8TbLi,typescript:S6759,MINOR,CODE_SMELL,frontend/src/components/PredictionCard.tsx,17,OPEN,Mark the props of the component as read-only.,09ed5afceb3430c3a6734991a6fc5d7e
+AZ58lIaI6nhd5cS8TbLj,typescript:S6479,MAJOR,CODE_SMELL,frontend/src/components/PredictionCard.tsx,119,OPEN,Do not use Array index in keys,71b611fb272fa8dc7ef2ada43a598041
+AaELN7LF91q9cka3towO,typescript:S2933,MAJOR,CODE_SMELL,frontend/src/services/api.ts,15,OPEN,Mark this member as `readonly`.,a62a269024169a79b9b9fb8fd523d8cf
+AZ58lIaa6nhd5cS8TbLl,typescript:S7772,MINOR,CODE_SMELL,frontend/vite.config.ts,3,OPEN,Prefer `node:path` over `path`.,4b6e4e765587d1ad118e965d7d21a315
+AZ58lIZK6nhd5cS8TbLG,python:S8572,MAJOR,CODE_SMELL,backend/app/performance.py,103,OPEN,"Use ""logging.exception()"" instead.",b93f6d01bf9d2642ba2020e5d623a3ce
+AZ58lIZK6nhd5cS8TbLH,python:S6903,CRITICAL,CODE_SMELL,backend/app/performance.py,132,OPEN,Don't use `datetime.datetime.utcnow` to create this datetime object.,095c2090325dc520a59daaf078ddeba2
+AZ58lIZK6nhd5cS8TbLI,python:S7503,MINOR,CODE_SMELL,backend/app/performance.py,161,OPEN,Use asynchronous features in this function or remove the `async` keyword.,0acf2fcfbd1d9c15bf736c0b3aae669a
+AZ58lIZK6nhd5cS8TbLK,python:S7503,MINOR,CODE_SMELL,backend/app/performance.py,301,OPEN,Use asynchronous features in this function or remove the `async` keyword.,bb1cdbb28edf92aea5bba583cea2d8c8
+AZ58lIZK6nhd5cS8TbLL,python:S8572,MAJOR,CODE_SMELL,backend/app/performance.py,318,OPEN,"Use ""logging.exception()"" instead.",220acfbefb3285f62552fdcaaac97197
+AZ58lIZK6nhd5cS8TbLM,python:S8572,MAJOR,CODE_SMELL,backend/app/performance.py,331,OPEN,"Use ""logging.exception()"" instead.",220acfbefb3285f62552fdcaaac97197
+AZ58lIZK6nhd5cS8TbLN,python:S7503,MINOR,CODE_SMELL,backend/app/performance.py,396,OPEN,Use asynchronous features in this function or remove the `async` keyword.,80881fda54de73798d1057ac53f8cc48
+AZ58lIZu6nhd5cS8TbLS,python:S8572,MAJOR,CODE_SMELL,backend/app/security.py,144,OPEN,"Use ""logging.exception()"" instead.",8a5f0adc076f698943f4ba75fec447b8
+AZ58lIZu6nhd5cS8TbLT,python:S8572,MAJOR,CODE_SMELL,backend/app/security.py,162,OPEN,"Use ""logging.exception()"" instead.",43e3a8982cb35afd4ea91f76cc859e3c
+AZ58lIZu6nhd5cS8TbLV,python:S6903,CRITICAL,CODE_SMELL,backend/app/security.py,304,OPEN,Don't use `datetime.datetime.utcnow` to create this datetime object.,2c29eb78ccd09dfe0aa49639850061c9
+AZ58lIZu6nhd5cS8TbLW,python:S7503,MINOR,CODE_SMELL,backend/app/security.py,385,OPEN,Use asynchronous features in this function or remove the `async` keyword.,11515915f1ea22dd8cce5232a0a00914
+AZ58lIZu6nhd5cS8TbLX,python:S7503,MINOR,CODE_SMELL,backend/app/security.py,406,OPEN,Use asynchronous features in this function or remove the `async` keyword.,5e7fe71e7ffc6465f6b20f5d3f003e8f
+AZ58lIZu6nhd5cS8TbLY,python:S7503,MINOR,CODE_SMELL,backend/app/security.py,412,OPEN,Use asynchronous features in this function or remove the `async` keyword.,d7d812f4b419ee0c049ab0a1b22c968a
+AZ58lIZu6nhd5cS8TbLZ,python:S8572,MAJOR,CODE_SMELL,backend/app/security.py,422,OPEN,"Use ""logging.exception()"" instead.",a8cdbade33d80e7c876050be61226c24
+AZ58lIZu6nhd5cS8TbLa,python:S7503,MINOR,CODE_SMELL,backend/app/security.py,426,OPEN,Use asynchronous features in this function or remove the `async` keyword.,787b7eae52946085a74e755d14056395
+AZ58lIZu6nhd5cS8TbLb,python:S8572,MAJOR,CODE_SMELL,backend/app/security.py,439,OPEN,"Use ""logging.exception()"" instead.",b02f7ad805ee5f3a3be70924fb3d4047
+AZ58lIZu6nhd5cS8TbLd,python:S7503,MINOR,CODE_SMELL,backend/app/security.py,470,OPEN,Use asynchronous features in this function or remove the `async` keyword.,4fdcc972a730dbe8ac6a619e0e26ce16
+AZ58lIZT6nhd5cS8TbLP,python:S6903,CRITICAL,CODE_SMELL,backend/app/model_service.py,142,OPEN,Don't use `datetime.datetime.utcnow` to create this datetime object.,153a84e05f8cdbdd8910e9844d5f4169
+AaELN66091q9cka3towN,python:S9100,MAJOR,CODE_SMELL,backend/tests/conftest.py,159,OPEN,"Remove this useless ""yield"".",16f10dfd541c23362492b4e513adf0a1
+AZ58lIZd6nhd5cS8TbLQ,python:S8572,MAJOR,CODE_SMELL,backend/app/config_manager.py,116,OPEN,"Use ""logging.exception()"" instead.",e84dcddb4a5ad660a08e9d7f31c14be8
+AZ58lIYU6nhd5cS8TbKi,python:S1192,CRITICAL,CODE_SMELL,backend/app/routers/health.py,16,OPEN,"Define a constant instead of duplicating this literal ""Model service unavailable"" 3 times.",306370f5e8ed7f3a4c335d9b2d512b2a
+AZ58lIYU6nhd5cS8TbKj,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/health.py,16,OPEN,"Document this HTTPException with status code 503 in the ""responses"" parameter.",306370f5e8ed7f3a4c335d9b2d512b2a
+AZ58lIYU6nhd5cS8TbKl,python:S6903,CRITICAL,CODE_SMELL,backend/app/routers/health.py,23,OPEN,Don't use `datetime.datetime.utcnow` to create this datetime object.,7d824c3b9e4cc80e8ff7c7452cdb606e
+AZ58lIYU6nhd5cS8TbKk,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/health.py,29,OPEN,"Document this HTTPException with status code 500 in the ""responses"" parameter.",1c7c604faf570e715588ad19d524c1b0
+AZ58lIYU6nhd5cS8TbKm,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/health.py,37,OPEN,"Document this HTTPException with status code 503 in the ""responses"" parameter.",306370f5e8ed7f3a4c335d9b2d512b2a
+AZ58lIYU6nhd5cS8TbKn,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/health.py,42,OPEN,"Document this HTTPException with status code 500 in the ""responses"" parameter.",b58595ca32781c3ad7b51775465bc4a9
+AZ58lIYU6nhd5cS8TbKo,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/health.py,50,OPEN,"Document this HTTPException with status code 503 in the ""responses"" parameter.",306370f5e8ed7f3a4c335d9b2d512b2a
+AZ58lIYU6nhd5cS8TbKp,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/health.py,98,OPEN,"Document this HTTPException with status code 500 in the ""responses"" parameter.",e3d5cb4bc136a38c335c52f58cc8909e
+AZ58lIYc6nhd5cS8TbKv,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/predict.py,21,OPEN,"Document this HTTPException with status code 413 in the ""responses"" parameter.",59dc3eff6c2f7f90c277d7da1e4515ea
+AZ58lIYc6nhd5cS8TbKw,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/predict.py,29,OPEN,"Document this HTTPException with status code 400 in the ""responses"" parameter.",59dc3eff6c2f7f90c277d7da1e4515ea
+AZ58lIYc6nhd5cS8TbKq,python:S8410,MINOR,CODE_SMELL,backend/app/routers/predict.py,37,OPEN,"Use ""Annotated"" type hints for FastAPI dependency injection",8f5e917b4a432a2206dcf5f141fd26ef
+AZ58lIYc6nhd5cS8TbKr,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/predict.py,45,OPEN,"Document this HTTPException with status code 503 in the ""responses"" parameter.",306370f5e8ed7f3a4c335d9b2d512b2a
+AZ58lIYc6nhd5cS8TbKs,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/predict.py,55,OPEN,"Document this HTTPException with status code 413 in the ""responses"" parameter.",59dc3eff6c2f7f90c277d7da1e4515ea
+AZ58lIYc6nhd5cS8TbKt,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/predict.py,61,OPEN,"Document this HTTPException with status code 400 in the ""responses"" parameter.",54f4f8a25bbb25c79c69165afd24bb86
+AZ58lIYc6nhd5cS8TbKu,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/predict.py,72,OPEN,"Document this HTTPException with status code 500 in the ""responses"" parameter.",9963f00f9a527bfdf4e136b86c9a1220
+AZ58lIYt6nhd5cS8TbK-,python:S3457,MAJOR,CODE_SMELL,backend/app/adapters/onnx_adapter.py,42,OPEN,Add replacement fields or use a normal string instead of an f-string.,e20c0bed670db8ec59fbe07d9b9be7b3
+AZ58lIY26nhd5cS8TbK_,python:S6985,CRITICAL,VULNERABILITY,backend/app/adapters/pytorch_adapter.py,27,OPEN,Replace this call with a safe alternative.,313dd24f51e322d1a57e552b350fa55b
+AZ58lIY26nhd5cS8TbLA,python:S3457,MAJOR,CODE_SMELL,backend/app/adapters/pytorch_adapter.py,34,OPEN,Add replacement fields or use a normal string instead of an f-string.,0c3b50e0fab47916fbecd585587e3724
+AZ58lIYl6nhd5cS8TbKx,python:S3516,BLOCKER,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,19,OPEN,Refactor this method to not always return the same value.,cf0e41558e4ba68520dfa39c4862912d
+AZ58lIYl6nhd5cS8TbKy,python:S8572,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,106,OPEN,"Use ""logging.exception()"" instead.",97e8a3cb85787a26822f1c41a89cef17
+AZ58lIYl6nhd5cS8TbKz,python:S1481,MINOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,151,OPEN,"Remove the unused local variable ""min_val"".",ee0f97594ae8c0eadf2edff8073918bc
+AZ58lIYl6nhd5cS8TbK0,python:S8572,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,171,OPEN,"Use ""logging.exception()"" instead.",fbc0fee8a010cdee051ad47c5418760e
+AZ58lIYl6nhd5cS8TbK1,python:S1481,MINOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,182,OPEN,"Remove the unused local variable ""mean_brightness"".",4e1be2dc0d7153f2689c0c1139acd097
+AZ58lIYl6nhd5cS8TbK3,python:S6711,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,195,OPEN,"Use a ""numpy.random.Generator"" here instead of this legacy function.",bc36e0acab474f4334f5346eaf2b082f
+AZ58lIYl6nhd5cS8TbK7,python:S6711,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,204,OPEN,"Use a ""numpy.random.Generator"" here instead of this legacy function.",d82279d627718cd059485aae35d22961
+AZ58lIYl6nhd5cS8TbK8,python:S8572,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,225,OPEN,"Use ""logging.exception()"" instead.",34ff383c3e57ca2e3a8b4282aaecfb57
+AZ58lIYl6nhd5cS8TbK9,python:S6711,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,228,OPEN,"Use a ""numpy.random.Generator"" here instead of this legacy function.",9ea900a26e763c627fac5722b26f0319
+AZ58lIYl6nhd5cS8TbK4,python:S1871,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,249,OPEN,"Either merge this branch with the identical one on line ""247"" or change one of the implementations.",0fadf8dec546e6729da65e4771fa023d
+AZ58lIYl6nhd5cS8TbK5,python:S1871,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,251,OPEN,"Either merge this branch with the identical one on line ""247"" or change one of the implementations.",0fadf8dec546e6729da65e4771fa023d
+AZ58lIYl6nhd5cS8TbK6,python:S1871,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,253,OPEN,"Either merge this branch with the identical one on line ""247"" or change one of the implementations.",0fadf8dec546e6729da65e4771fa023d
+AZ58lIZA6nhd5cS8TbLC,python:S3457,MAJOR,CODE_SMELL,backend/app/main.py,81,OPEN,Add replacement fields or use a normal string instead of an f-string.,91604b9cf1a4c21b0d008745bf14f563
+AZ58lIZA6nhd5cS8TbLD,python:S3457,MAJOR,CODE_SMELL,backend/app/main.py,82,OPEN,Add replacement fields or use a normal string instead of an f-string.,0a848950cc38107d4905efc87c16144a
+AZ58lIZA6nhd5cS8TbLE,python:S3457,MAJOR,CODE_SMELL,backend/app/main.py,103,OPEN,Add replacement fields or use a normal string instead of an f-string.,fa808517a1a2c4bdb83516f11fb63210
+AZ58lIZA6nhd5cS8TbLF,python:S8572,MAJOR,CODE_SMELL,backend/app/main.py,112,OPEN,"Use ""logging.exception()"" instead.",139315f28f9d68c6072b5f3df8b6aa9e

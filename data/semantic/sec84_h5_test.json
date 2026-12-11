@@ -1,0 +1,6 @@
+{
+ "mean_C_V1": 0.9528,
+ "mean_C_V2": 0.8506,
+ "wilcoxon_p_C2>C1": 1.0,
+ "verdict": "H5 부분(C(V2)≥C(V1)) 미충족"
+}

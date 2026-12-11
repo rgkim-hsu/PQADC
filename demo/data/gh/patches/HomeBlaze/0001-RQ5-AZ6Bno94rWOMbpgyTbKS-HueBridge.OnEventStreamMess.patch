@@ -1,0 +1,289 @@
+From ca58887e37cfa9f2583abc75bec0c5c66e7ad40e Mon Sep 17 00:00:00 2001
+From: Yonggyu Kim <rgkim@hansung.ac.kr>
+Date: Mon, 5 Oct 2026 09:18:22 +0000
+Subject: =?UTF-8?q?RQ5=20AZ6Bno94rWOMbpgyTbKS:=20HueBridge.OnEventStreamMe?=
+ =?UTF-8?q?ssage=20=EA=B8=B0=EA=B8=B0=20=EB=A6=AC=EC=86=8C=EC=8A=A4=20?=
+ =?UTF-8?q?=EC=9C=A0=ED=98=95=EB=B3=84=20=EC=B2=98=EB=A6=AC=20=EB=B6=84?=
+ =?UTF-8?q?=EB=A6=AC=20(A06-ADR004-=EA=B2=B0=EC=A0=95-1)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+ADR 근거: A06-ADR004-결정-1 "각 기기 구현체와 UI 위젯을 별도의 프로젝트나 모듈
+단위로 구조화하여 플러그인 또는 레포지토리 확장 방식을 채택한다"
+
+변경: 이벤트 스트림 처리 메서드 안에 if/else if 로 이어져 있던 기기 리소스
+유형별(button, light, grouped_light, motion, temperature, light_level,
+device_power) 처리 블록을 유형별 private 메서드 7개로 분리하고, 원 메서드는
+유형에 따라 해당 메서드를 호출하는 switch 만 남겼다. 각 블록의 본문은 들여쓰기
+외에 변경하지 않았으며, 비어 있던 scene/else 분기는 동작이 없으므로 제거했다.
+동작은 동일하다.
+
+대상: csharpsquid:S3776 (Cognitive Complexity 58), HueBridge.cs:348
+작성: Claude (LLM 보조 구현, RQ5 개입 실행 변경 2026-10-05), 연구자 검토·승인 후 반영
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CfHWepLrJf693vPFsmeKSS
+---
+ src/HomeBlaze.Philips.Hue/HueBridge.cs | 239 ++++++++++++++-----------
+ 1 file changed, 131 insertions(+), 108 deletions(-)
+
+diff --git a/src/HomeBlaze.Philips.Hue/HueBridge.cs b/src/HomeBlaze.Philips.Hue/HueBridge.cs
+index 3361c40..22690fc 100644
+--- a/src/HomeBlaze.Philips.Hue/HueBridge.cs
++++ b/src/HomeBlaze.Philips.Hue/HueBridge.cs
+@@ -351,120 +351,143 @@ namespace HomeBlaze.Philips.Hue
+             {
+                 foreach (var data in ev.Data)
+                 {
+-                    if (data.Type == "button")
++                    switch (data.Type)
+                     {
+-                        var buttonDevice = Devices
+-                            .OfType<HueButtonDevice>()
+-                            .SingleOrDefault(d => d.ResourceId == data.Owner?.Rid);
+-
+-                        var button = buttonDevice?.Buttons.SingleOrDefault(b => b.ResourceId == data.Id);
+-                        if (button is not null && buttonDevice is not null)
+-                        {
+-                            button.Update(Merge(button.ButtonResource, data), false);
+-                            button.LastUpdated = DateTimeOffset.Now;
+-
+-                            DetectChanges(buttonDevice);
+-                        }
++                        case "button":
++                            OnButtonEvent(data);
++                            break;
++                        case "light":
++                            OnLightEvent(data);
++                            break;
++                        case "grouped_light":
++                            OnGroupedLightEvent(data);
++                            break;
++                        case "motion":
++                            OnMotionEvent(data);
++                            break;
++                        case "temperature":
++                            OnTemperatureEvent(data);
++                            break;
++                        case "light_level":
++                            OnLightLevelEvent(data);
++                            break;
++                        case "device_power":
++                            OnDevicePowerEvent(data);
++                            break;
+                     }
+-                    else if (data.Type == "light")
+-                    {
+-                        var lightDevice = Devices
+-                            .OfType<HueLightbulb>()
+-                            .SingleOrDefault(d => d.ResourceId == data.Owner?.Rid);
+-
+-                        if (lightDevice is not null)
+-                        {
+-                            lightDevice.LightResource = Merge(lightDevice.LightResource, data);
+-                            lightDevice.LastUpdated = DateTimeOffset.Now;
+-                          
+-                            DetectChanges(lightDevice);
+-
+-                            foreach (var room in Rooms.OfType<HueGroup>().Where(r => r.Lights.Contains(lightDevice)))
+-                            {
+-                                DetectChanges(room);
+-                            }
++                }
++            }
++        }
+ 
+-                            foreach (var zone in Zones.OfType<HueGroup>().Where(r => r.Lights.Contains(lightDevice)))
+-                            {
+-                                DetectChanges(zone);
+-                            }
+-                        }
+-                    }
+-                    else if (data.Type == "grouped_light")
+-                    {
+-                        var group = Rooms
+-                            .Union(Zones)
+-                            .OfType<HueGroup>()
+-                            .SingleOrDefault(d => d.GroupedLight?.Id == data.Id);
+-
+-                        if (group is not null && group.GroupedLight is not null)
+-                        {
+-                            group.GroupedLight = Merge(group.GroupedLight, data);
+-                            group.LastUpdated = DateTimeOffset.Now;
+-                            DetectChanges(group);
+-                        }
+-                    }
+-                    else if (data.Type == "motion")
+-                    {
+-                        var motion = Devices
+-                            .OfType<HueMotionDevice>()
+-                            .SingleOrDefault(d => d.MotionResource.Id == data.Id);
+-
+-                        if (motion is not null && motion.MotionResource is not null)
+-                        {
+-                            motion.MotionResource = Merge(motion.MotionResource, data);
+-                            motion.LastUpdated = DateTimeOffset.Now;
+-                            DetectChanges(motion);
+-                        }
+-                    }
+-                    else if (data.Type == "temperature")
+-                    {
+-                        var motion = Devices
+-                            .OfType<HueMotionDevice>()
+-                            .SingleOrDefault(d => d.TemperatureResource?.Id == data.Id);
+-
+-                        if (motion is not null && motion.MotionResource is not null)
+-                        {
+-                            motion.TemperatureResource = Merge(motion.TemperatureResource, data);
+-                            motion.LastUpdated = DateTimeOffset.Now;
+-                            DetectChanges(motion);
+-                        }
+-                    }
+-                    else if (data.Type == "light_level")
+-                    {
+-                        var motion = Devices
+-                           .OfType<HueMotionDevice>()
+-                           .SingleOrDefault(d => d.LightLevelResource?.Id == data.Id);
+-
+-                        if (motion is not null && motion.MotionResource is not null)
+-                        {
+-                            motion.LightLevelResource = Merge(motion.LightLevelResource, data);
+-                            motion.LastUpdated = DateTimeOffset.Now;
+-                            DetectChanges(motion);
+-                        }
+-                    }
+-                    else if (data.Type == "device_power")
+-                    {
+-                        var motion = Devices
+-                            .OfType<HueMotionDevice>()
+-                            .SingleOrDefault(d => d.DevicePowerResource?.Id == data.Id);
+-
+-                        if (motion is not null && motion.MotionResource is not null)
+-                        {
+-                            motion.DevicePowerResource = Merge(motion.DevicePowerResource, data);
+-                            motion.LastUpdated = DateTimeOffset.Now;
+-                            DetectChanges(motion);
+-                        }
+-                    }
+-                    else if (data.Type == "scene")
+-                    {
++        private void OnButtonEvent(EventStreamData data)
++        {
++            var buttonDevice = Devices
++                .OfType<HueButtonDevice>()
++                .SingleOrDefault(d => d.ResourceId == data.Owner?.Rid);
+ 
+-                    }
+-                    else
+-                    {
++            var button = buttonDevice?.Buttons.SingleOrDefault(b => b.ResourceId == data.Id);
++            if (button is not null && buttonDevice is not null)
++            {
++                button.Update(Merge(button.ButtonResource, data), false);
++                button.LastUpdated = DateTimeOffset.Now;
+ 
+-                    }
++                DetectChanges(buttonDevice);
++            }
++        }
++
++        private void OnLightEvent(EventStreamData data)
++        {
++            var lightDevice = Devices
++                .OfType<HueLightbulb>()
++                .SingleOrDefault(d => d.ResourceId == data.Owner?.Rid);
++
++            if (lightDevice is not null)
++            {
++                lightDevice.LightResource = Merge(lightDevice.LightResource, data);
++                lightDevice.LastUpdated = DateTimeOffset.Now;
++              
++                DetectChanges(lightDevice);
++
++                foreach (var room in Rooms.OfType<HueGroup>().Where(r => r.Lights.Contains(lightDevice)))
++                {
++                    DetectChanges(room);
+                 }
++
++                foreach (var zone in Zones.OfType<HueGroup>().Where(r => r.Lights.Contains(lightDevice)))
++                {
++                    DetectChanges(zone);
++                }
++            }
++        }
++
++        private void OnGroupedLightEvent(EventStreamData data)
++        {
++            var group = Rooms
++                .Union(Zones)
++                .OfType<HueGroup>()
++                .SingleOrDefault(d => d.GroupedLight?.Id == data.Id);
++
++            if (group is not null && group.GroupedLight is not null)
++            {
++                group.GroupedLight = Merge(group.GroupedLight, data);
++                group.LastUpdated = DateTimeOffset.Now;
++                DetectChanges(group);
++            }
++        }
++
++        private void OnMotionEvent(EventStreamData data)
++        {
++            var motion = Devices
++                .OfType<HueMotionDevice>()
++                .SingleOrDefault(d => d.MotionResource.Id == data.Id);
++
++            if (motion is not null && motion.MotionResource is not null)
++            {
++                motion.MotionResource = Merge(motion.MotionResource, data);
++                motion.LastUpdated = DateTimeOffset.Now;
++                DetectChanges(motion);
++            }
++        }
++
++        private void OnTemperatureEvent(EventStreamData data)
++        {
++            var motion = Devices
++                .OfType<HueMotionDevice>()
++                .SingleOrDefault(d => d.TemperatureResource?.Id == data.Id);
++
++            if (motion is not null && motion.MotionResource is not null)
++            {
++                motion.TemperatureResource = Merge(motion.TemperatureResource, data);
++                motion.LastUpdated = DateTimeOffset.Now;
++                DetectChanges(motion);
++            }
++        }
++
++        private void OnLightLevelEvent(EventStreamData data)
++        {
++            var motion = Devices
++               .OfType<HueMotionDevice>()
++               .SingleOrDefault(d => d.LightLevelResource?.Id == data.Id);
++
++            if (motion is not null && motion.MotionResource is not null)
++            {
++                motion.LightLevelResource = Merge(motion.LightLevelResource, data);
++                motion.LastUpdated = DateTimeOffset.Now;
++                DetectChanges(motion);
++            }
++        }
++
++        private void OnDevicePowerEvent(EventStreamData data)
++        {
++            var motion = Devices
++                .OfType<HueMotionDevice>()
++                .SingleOrDefault(d => d.DevicePowerResource?.Id == data.Id);
++
++            if (motion is not null && motion.MotionResource is not null)
++            {
++                motion.DevicePowerResource = Merge(motion.DevicePowerResource, data);
++                motion.LastUpdated = DateTimeOffset.Now;
++                DetectChanges(motion);
+             }
+         }
+ 
+-- 
+2.43.0
+

@@ -1,0 +1,7 @@
+﻿프로젝트,표본,rep,파일,Q,S,C,P,hard_violation
+HomeBlaze,전형,4,HomeBlaze_r4_qwen_ADR.md,1.0,0.5,0.8,0.75,False
+HomeBlaze,최악,3,HomeBlaze_r3_qwen_ADR.md,0.9482,0.5,0.5,0.7241,False
+Plant-Disease-Detection,전형,3,Plant-Disease-Detection_r3_qwen_ADR.md,1.0,0.5,1.0,0.75,False
+Plant-Disease-Detection,최악,4,Plant-Disease-Detection_r4_qwen_ADR.md,1.0,0.5,0.0,0.75,False
+Smart-Farm-moxer,전형,5,Smart-Farm-moxer_r5_qwen_ADR.md,0.8916,0.5,1.0,0.6958,False
+Smart-Farm-moxer,최악,2,Smart-Farm-moxer_r2_qwen_ADR.md,0.8969,0.5,0.8,0.6985,False

@@ -1,0 +1,4 @@
+project,main_commit(=2026-07 스냅숏 분석 커밋),rq5_baseline_commit,변경,푸시 시각(UTC),Actions 1차 실행,비고
+HomeBlaze,a1ea7d9fc4db01189368dbb782b44a9247e60b1a,243493da1b809f90709f4653e54c1a381c1df7b9,.github/workflows/sonarcloud.yml 4행 트리거에 'rq5/**' 추가(코드 변경 없음),2026-10-05T07:54,https://github.com/rgkim-hsu/HomeBlaze/actions/runs/37280343497 (실패: Begin SonarCloud analysis),SonarCloud 미도달
+Plant-Disease-Detection,69fa7f414ec548926f42eab8b8201eee8c11802b,45c06fa876d70cf9ec816ea035cbfb56351169e4,.github/workflows/sonarcloud.yml 4행 트리거에 'rq5/**' 추가(코드 변경 없음),2026-10-05T07:54,https://github.com/rgkim-hsu/Plant-Disease-Detection/actions/runs/37280363551 (실패: SonarCloud Scan),SonarCloud 미도달
+Smart-Farm-moxer,bc2ed5449972e509fea73d9d22b1f5de86a74aa1,085e879039c6b5ad6db4e5248b740bfffc34c2c9,.github/workflows/sonarcloud.yml 4행 트리거에 'rq5/**' 추가(코드 변경 없음),2026-10-05T07:54,https://github.com/rgkim-hsu/Smart-Farm-moxer/actions/runs/37280368903 (실패: SonarCloud Scan),SonarCloud 미도달

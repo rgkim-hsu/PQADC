@@ -1,0 +1,45 @@
+{
+  "gemma": {
+    "ollama_model": "gemma4:12b",
+    "parameters": "temperature                    1\ntop_k                          64\ntop_p                          0.95",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "gemma4",
+      "families": [
+        "gemma4"
+      ],
+      "parameter_size": "11.9B",
+      "quantization_level": "Q4_K_M"
+    },
+    "_correction": "2026-11-09: 최종 실험은 gemma4:12b로 수행. 초기 계획 라벨 gemma4:e4b(8.0B)를 정정. 원본은 model_params_원본_e4b라벨_20260706.json"
+  },
+  "qwen": {
+    "ollama_model": "qwen3.5:9b",
+    "parameters": "temperature                    1\ntop_k                          20\ntop_p                          0.95\npresence_penalty               1.5",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+        "qwen35"
+      ],
+      "parameter_size": "9.7B",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "ministral": {
+    "ollama_model": "ministral-3:14b",
+    "parameters": "temperature                    0.15",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "mistral3",
+      "families": [
+        "mistral3"
+      ],
+      "parameter_size": "13.9B",
+      "quantization_level": "Q4_K_M"
+    }
+  }
+}

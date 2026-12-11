@@ -1,0 +1,232 @@
+{
+ "registered_at": "20260906",
+ "D1_rep": 1,
+ "r_max": 2,
+ "quantile": 0.2,
+ "v_mult": 1.5,
+ "tau": {
+  "Q": 0.8964,
+  "S": 0.5,
+  "C": 0.5,
+  "V": 0.0469
+ },
+ "note": "세 팔은 동일 생성 풀 내부에서 배타적으로 선정됨 (7.4.2절)",
+ "arms": [
+  {
+   "project": "HomeBlaze",
+   "tau": {
+    "Q": 0.8964,
+    "S": 0.5,
+    "C": 0.5,
+    "V": 0.0469
+   },
+   "T": {
+    "rep": 1,
+    "path": "accept",
+    "calls": 1,
+    "V": 0.0
+   },
+   "B1_low": {
+    "rep": 3,
+    "rule": "T 제외 후 C 최소 → Q 최소 → rep 최소",
+    "gate_pass": true
+   },
+   "B1_typical": {
+    "rep": 4,
+    "rule": "T·하단 제외 후 고정 시드 무작위",
+    "pool": [
+     2,
+     4,
+     5
+    ],
+    "seed_formula": "sha256('typical|HomeBlaze|20260906')"
+   },
+   "signals": [
+    {
+     "rep": 1,
+     "Q": 1.0,
+     "S": 0.5,
+     "C": 0.6667,
+     "P": 0.75,
+     "hard_violation": false
+    },
+    {
+     "rep": 2,
+     "Q": 1.0,
+     "S": 0.5,
+     "C": 0.75,
+     "P": 0.75,
+     "hard_violation": false
+    },
+    {
+     "rep": 3,
+     "Q": 0.9482,
+     "S": 0.5,
+     "C": 0.5,
+     "P": 0.7241,
+     "hard_violation": false
+    },
+    {
+     "rep": 4,
+     "Q": 1.0,
+     "S": 0.5,
+     "C": 0.8,
+     "P": 0.75,
+     "hard_violation": false
+    },
+    {
+     "rep": 5,
+     "Q": 1.0,
+     "S": 0.5,
+     "C": 0.6667,
+     "P": 0.75,
+     "hard_violation": false
+    }
+   ]
+  },
+  {
+   "project": "Plant-Disease-Detection",
+   "tau": {
+    "Q": 0.8964,
+    "S": 0.5,
+    "C": 0.5,
+    "V": 0.0469
+   },
+   "T": {
+    "rep": 1,
+    "path": "accept",
+    "calls": 1,
+    "V": 0.0
+   },
+   "B1_low": {
+    "rep": 4,
+    "rule": "T 제외 후 C 최소 → Q 최소 → rep 최소",
+    "gate_pass": false
+   },
+   "B1_typical": {
+    "rep": 5,
+    "rule": "T·하단 제외 후 고정 시드 무작위",
+    "pool": [
+     2,
+     3,
+     5
+    ],
+    "seed_formula": "sha256('typical|Plant-Disease-Detection|20260906')"
+   },
+   "signals": [
+    {
+     "rep": 1,
+     "Q": 1.0,
+     "S": 0.5,
+     "C": 0.6667,
+     "P": 0.75,
+     "hard_violation": false
+    },
+    {
+     "rep": 2,
+     "Q": 0.9888,
+     "S": 0.5,
+     "C": 0.5,
+     "P": 0.7444,
+     "hard_violation": false
+    },
+    {
+     "rep": 3,
+     "Q": 1.0,
+     "S": 0.5,
+     "C": 1.0,
+     "P": 0.75,
+     "hard_violation": false
+    },
+    {
+     "rep": 4,
+     "Q": 1.0,
+     "S": 0.5,
+     "C": 0.0,
+     "P": 0.75,
+     "hard_violation": false
+    },
+    {
+     "rep": 5,
+     "Q": 0.8946,
+     "S": 0.5,
+     "C": 0.3333,
+     "P": 0.6973,
+     "hard_violation": false
+    }
+   ]
+  },
+  {
+   "project": "Smart-Farm-moxer",
+   "tau": {
+    "Q": 0.8964,
+    "S": 0.5,
+    "C": 0.5,
+    "V": 0.0469
+   },
+   "T": {
+    "rep": 2,
+    "path": "retry1",
+    "calls": 2,
+    "V": 0.0069
+   },
+   "B1_low": {
+    "rep": 3,
+    "rule": "T 제외 후 C 최소 → Q 최소 → rep 최소",
+    "gate_pass": true
+   },
+   "B1_typical": {
+    "rep": 4,
+    "rule": "T·하단 제외 후 고정 시드 무작위",
+    "pool": [
+     1,
+     4,
+     5
+    ],
+    "seed_formula": "sha256('typical|Smart-Farm-moxer|20260906')"
+   },
+   "signals": [
+    {
+     "rep": 1,
+     "Q": 0.8834,
+     "S": 0.5,
+     "C": 1.0,
+     "P": 0.6917,
+     "hard_violation": false
+    },
+    {
+     "rep": 2,
+     "Q": 0.8969,
+     "S": 0.5,
+     "C": 0.8,
+     "P": 0.6984,
+     "hard_violation": false
+    },
+    {
+     "rep": 3,
+     "Q": 0.9358,
+     "S": 0.5,
+     "C": 0.8333,
+     "P": 0.7179,
+     "hard_violation": false
+    },
+    {
+     "rep": 4,
+     "Q": 1.0,
+     "S": 0.5,
+     "C": 1.0,
+     "P": 0.75,
+     "hard_violation": false
+    },
+    {
+     "rep": 5,
+     "Q": 0.8916,
+     "S": 0.5,
+     "C": 1.0,
+     "P": 0.6958,
+     "hard_violation": false
+    }
+   ]
+  }
+ ]
+}

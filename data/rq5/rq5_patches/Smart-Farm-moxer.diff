@@ -1,0 +1,42 @@
+diff --git a/frontend/src/components/plants/PlantDetails.tsx b/frontend/src/components/plants/PlantDetails.tsx
+index 96a274a..6f917a4 100644
+--- a/frontend/src/components/plants/PlantDetails.tsx
++++ b/frontend/src/components/plants/PlantDetails.tsx
+@@ -27,7 +27,7 @@ interface PlantDetailsProps {
+   plant: Plant;
+   onUpdate?: (plantData: Partial<Plant>) => Promise<void>;
+   onAddMeasurement?: (data: any) => Promise<void>;
+-  onUpdateMeasurement?: (measurement: any) => void;
++  onUpdateMeasurement?: (measurement: any) => Promise<void>;
+   onDeleteMeasurement?: (measurementId: number) => void;
+   onAddDisease?: (data: any) => Promise<void>;
+   onUpdateDisease?: (disease: any) => void;
+@@ -35,12 +35,13 @@ interface PlantDetailsProps {
+ }
+ 
+ const noop = () => {};
++const asyncNoop = async () => {};
+ 
+ const PlantDetails: React.FC<PlantDetailsProps> = ({
+   plant,
+-  onUpdate = noop,
++  onUpdate = asyncNoop,
+   onAddMeasurement,
+-  onUpdateMeasurement = noop,
++  onUpdateMeasurement = asyncNoop,
+   onDeleteMeasurement = noop,
+   onAddDisease,
+   onUpdateDisease = noop,
+diff --git a/frontend/src/components/plants/PlantDetailsModal.tsx b/frontend/src/components/plants/PlantDetailsModal.tsx
+index 95d9ec7..d8f7fa1 100644
+--- a/frontend/src/components/plants/PlantDetailsModal.tsx
++++ b/frontend/src/components/plants/PlantDetailsModal.tsx
+@@ -19,7 +19,7 @@ interface PlantDetailsModalProps {
+   onUpdate?: (updatedPlant: any) => Promise<void>;
+   onDelete?: (plantId: number) => Promise<void>;
+   onAddMeasurement?: (data: any) => Promise<void>;
+-  onUpdateMeasurement?: (measurement: any) => void;
++  onUpdateMeasurement?: (measurement: any) => Promise<void>;
+   onDeleteMeasurement?: (measurementId: number) => void;
+   onAddDisease?: (data: any) => Promise<void>;
+   onUpdateDisease?: (disease: any) => void;

@@ -1,0 +1,98 @@
+﻿key,rule,severity,type,component,line,message,tags
+AZ58m_VVEMqJBb_RvCYe,shell:S8541,MAJOR,VULNERABILITY,backend/start.sh,8,"Omitting ""--only-binary :all:"" can lead to the execution of setup scripts. Make sure it is safe here.",cwe
+AZ58lIZ_6nhd5cS8TbLh,typescript:S125,MAJOR,CODE_SMELL,frontend/src/services/api.ts,61,Remove this commented out code.,unused
+AZ58lIZ26nhd5cS8TbLe,shelldre:S7688,MAJOR,CODE_SMELL,backend/start.sh,12,Use '[[' instead of '[' for conditional tests. The '[[' construct is safer and more feature-rich.,bash;best-practices;scripting;shell
+AZ58lIZ26nhd5cS8TbLf,shelldre:S7688,MAJOR,CODE_SMELL,backend/start.sh,17,Use '[[' instead of '[' for conditional tests. The '[[' construct is safer and more feature-rich.,bash;best-practices;scripting;shell
+AZ58lIa56nhd5cS8TbL-,python:S6711,MAJOR,CODE_SMELL,scripts/create_improved_model.py,105,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIa56nhd5cS8TbL_,python:S6711,MAJOR,CODE_SMELL,scripts/create_improved_model.py,106,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIa56nhd5cS8TbMA,python:S3457,MAJOR,CODE_SMELL,scripts/create_improved_model.py,149,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ58lIa56nhd5cS8TbMB,python:S6711,MAJOR,CODE_SMELL,scripts/create_improved_model.py,158,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIax6nhd5cS8TbL6,python:S6985,CRITICAL,VULNERABILITY,scripts/evaluate.py,50,Replace this call with a safe alternative.,cwe;former-hotspot;machine-learning;pytorch
+AZ58lIax6nhd5cS8TbL7,python:S1481,MINOR,CODE_SMELL,scripts/evaluate.py,185,"Replace the unused local variable ""fig"" with ""_"".",unused
+AZ58lIax6nhd5cS8TbL8,python:S1481,MINOR,CODE_SMELL,scripts/evaluate.py,278,"Replace the unused local variable ""predictions"" with ""_"".",unused
+AZ58lIax6nhd5cS8TbL9,python:S3457,MAJOR,CODE_SMELL,scripts/evaluate.py,286,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ58lIbD6nhd5cS8TbMC,python:S3776,CRITICAL,CODE_SMELL,scripts/quick_eval.py,15,Refactor this function to reduce its Cognitive Complexity from 17 to the 15 allowed.,brain-overload
+AZ58lIbD6nhd5cS8TbMD,python:S3457,MAJOR,CODE_SMELL,scripts/quick_eval.py,102,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ58lIaR6nhd5cS8TbLk,typescript:S6759,MINOR,CODE_SMELL,frontend/src/components/Layout.tsx,9,Mark the props of the component as read-only.,react;type-dependent
+AZ58lIaI6nhd5cS8TbLi,typescript:S6759,MINOR,CODE_SMELL,frontend/src/components/PredictionCard.tsx,17,Mark the props of the component as read-only.,react;type-dependent
+AZ58lIaI6nhd5cS8TbLj,typescript:S6479,MAJOR,CODE_SMELL,frontend/src/components/PredictionCard.tsx,119,Do not use Array index in keys,jsx;performance;react
+AZ58lIZ_6nhd5cS8TbLg,typescript:S2933,MAJOR,CODE_SMELL,frontend/src/services/api.ts,16,Member 'baseUrl' is never reassigned; mark it as `readonly`.,confusing;type-dependent
+AZ58lIaa6nhd5cS8TbLl,typescript:S7772,MINOR,CODE_SMELL,frontend/vite.config.ts,3,Prefer `node:path` over `path`.,convention;import;nodejs
+AZ58lIZK6nhd5cS8TbLG,python:S8572,MAJOR,CODE_SMELL,backend/app/performance.py,103,"Use ""logging.exception()"" instead.",exception;logging
+AZ58lIZK6nhd5cS8TbLH,python:S6903,CRITICAL,CODE_SMELL,backend/app/performance.py,132,Don't use `datetime.datetime.utcnow` to create this datetime object.,datetime;pitfall
+AZ58lIZK6nhd5cS8TbLI,python:S7503,MINOR,CODE_SMELL,backend/app/performance.py,161,Use asynchronous features in this function or remove the `async` keyword.,async
+AZ58lIZK6nhd5cS8TbLJ,python:S3776,CRITICAL,CODE_SMELL,backend/app/performance.py,242,Refactor this function to reduce its Cognitive Complexity from 23 to the 15 allowed.,brain-overload
+AZ58lIZK6nhd5cS8TbLK,python:S7503,MINOR,CODE_SMELL,backend/app/performance.py,287,Use asynchronous features in this function or remove the `async` keyword.,async
+AZ58lIZK6nhd5cS8TbLL,python:S8572,MAJOR,CODE_SMELL,backend/app/performance.py,304,"Use ""logging.exception()"" instead.",exception;logging
+AZ58lIZK6nhd5cS8TbLM,python:S8572,MAJOR,CODE_SMELL,backend/app/performance.py,317,"Use ""logging.exception()"" instead.",exception;logging
+AZ58lIZK6nhd5cS8TbLN,python:S7503,MINOR,CODE_SMELL,backend/app/performance.py,382,Use asynchronous features in this function or remove the `async` keyword.,async
+AZ58lIZu6nhd5cS8TbLS,python:S8572,MAJOR,CODE_SMELL,backend/app/security.py,144,"Use ""logging.exception()"" instead.",exception;logging
+AZ58lIZu6nhd5cS8TbLT,python:S8572,MAJOR,CODE_SMELL,backend/app/security.py,162,"Use ""logging.exception()"" instead.",exception;logging
+AZ58lIZu6nhd5cS8TbLU,python:S3516,BLOCKER,CODE_SMELL,backend/app/security.py,182,Refactor this method to not always return the same value.,confusing;design
+AZ58lIZu6nhd5cS8TbLV,python:S6903,CRITICAL,CODE_SMELL,backend/app/security.py,304,Don't use `datetime.datetime.utcnow` to create this datetime object.,datetime;pitfall
+AZ58lIZu6nhd5cS8TbLW,python:S7503,MINOR,CODE_SMELL,backend/app/security.py,385,Use asynchronous features in this function or remove the `async` keyword.,async
+AZ58lIZu6nhd5cS8TbLX,python:S7503,MINOR,CODE_SMELL,backend/app/security.py,406,Use asynchronous features in this function or remove the `async` keyword.,async
+AZ58lIZu6nhd5cS8TbLY,python:S7503,MINOR,CODE_SMELL,backend/app/security.py,412,Use asynchronous features in this function or remove the `async` keyword.,async
+AZ58lIZu6nhd5cS8TbLZ,python:S8572,MAJOR,CODE_SMELL,backend/app/security.py,422,"Use ""logging.exception()"" instead.",exception;logging
+AZ58lIZu6nhd5cS8TbLa,python:S7503,MINOR,CODE_SMELL,backend/app/security.py,426,Use asynchronous features in this function or remove the `async` keyword.,async
+AZ58lIZu6nhd5cS8TbLb,python:S8572,MAJOR,CODE_SMELL,backend/app/security.py,439,"Use ""logging.exception()"" instead.",exception;logging
+AZ58lIZu6nhd5cS8TbLd,python:S7503,MINOR,CODE_SMELL,backend/app/security.py,470,Use asynchronous features in this function or remove the `async` keyword.,async
+AZ58lIYD6nhd5cS8TbKY,python:S6711,MAJOR,CODE_SMELL,backend/tests/performance/locustfile.py,38,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIYD6nhd5cS8TbKW,python:S1192,CRITICAL,CODE_SMELL,backend/tests/performance/locustfile.py,48,"Define a constant instead of duplicating this literal ""image/jpeg"" 5 times.",design
+AZ58lIYD6nhd5cS8TbKX,python:S1192,CRITICAL,CODE_SMELL,backend/tests/performance/locustfile.py,51,"Define a constant instead of duplicating this literal ""/predict"" 8 times.",design
+AZ58lIYD6nhd5cS8TbKa,python:S6711,MAJOR,CODE_SMELL,backend/tests/performance/locustfile.py,74,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIYD6nhd5cS8TbKb,python:S6711,MAJOR,CODE_SMELL,backend/tests/performance/locustfile.py,108,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIYD6nhd5cS8TbKc,python:S1481,MINOR,CODE_SMELL,backend/tests/performance/locustfile.py,144,"Remove the unused local variable ""response"".",unused
+AZ58lIYD6nhd5cS8TbKd,python:S1481,MINOR,CODE_SMELL,backend/tests/performance/locustfile.py,150,"Remove the unused local variable ""response"".",unused
+AZ58lIYD6nhd5cS8TbKe,python:S1481,MINOR,CODE_SMELL,backend/tests/performance/locustfile.py,157,"Remove the unused local variable ""response"".",unused
+AZ58lIYD6nhd5cS8TbKg,python:S6711,MAJOR,CODE_SMELL,backend/tests/performance/locustfile.py,183,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIV06nhd5cS8TbKM,python:S1244,MAJOR,BUG,backend/tests/test_model_service.py,58,Do not perform equality checks with floating point values.,data-science;numpy;pytorch;suspicious
+AZ58lIZT6nhd5cS8TbLO,python:S3776,CRITICAL,CODE_SMELL,backend/app/model_service.py,59,Refactor this function to reduce its Cognitive Complexity from 21 to the 15 allowed.,brain-overload
+AZ58lIZT6nhd5cS8TbLP,python:S6903,CRITICAL,CODE_SMELL,backend/app/model_service.py,162,Don't use `datetime.datetime.utcnow` to create this datetime object.,datetime;pitfall
+AZ58lIXp6nhd5cS8TbKN,python:S6711,MAJOR,CODE_SMELL,backend/tests/conftest.py,68,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIXp6nhd5cS8TbKO,python:S1186,CRITICAL,CODE_SMELL,backend/tests/conftest.py,145,"Add a nested comment explaining why this method is empty, or complete the implementation.",suspicious
+AZ58lIX56nhd5cS8TbKT,python:S1244,MAJOR,BUG,backend/tests/test_adapters.py,44,Do not perform equality checks with floating point values.,data-science;numpy;pytorch;suspicious
+AZ58lIX66nhd5cS8TbKU,python:S6711,MAJOR,CODE_SMELL,backend/tests/test_adapters.py,93,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIX66nhd5cS8TbKV,pythonbugs:S2259,MAJOR,BUG,backend/tests/test_adapters.py,97,Fix this attribute access on a value that can be 'None'.,cwe
+AZ58lIYM6nhd5cS8TbKh,python:S6711,MAJOR,CODE_SMELL,backend/tests/test_integration.py,156,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIXy6nhd5cS8TbKP,python:S6711,MAJOR,CODE_SMELL,backend/tests/test_models.py,74,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIXy6nhd5cS8TbKQ,python:S6711,MAJOR,CODE_SMELL,backend/tests/test_models.py,88,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIXy6nhd5cS8TbKR,python:S6711,MAJOR,CODE_SMELL,backend/tests/test_models.py,135,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIXy6nhd5cS8TbKS,python:S6711,MAJOR,CODE_SMELL,backend/tests/test_models.py,176,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIZd6nhd5cS8TbLQ,python:S8572,MAJOR,CODE_SMELL,backend/app/config_manager.py,116,"Use ""logging.exception()"" instead.",exception;logging
+AZ58lIYU6nhd5cS8TbKi,python:S1192,CRITICAL,CODE_SMELL,backend/app/routers/health.py,16,"Define a constant instead of duplicating this literal ""Model service unavailable"" 3 times.",design
+AZ58lIYU6nhd5cS8TbKj,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/health.py,16,"Document this HTTPException with status code 503 in the ""responses"" parameter.",documentation;fastapi;openapi
+AZ58lIYU6nhd5cS8TbKl,python:S6903,CRITICAL,CODE_SMELL,backend/app/routers/health.py,23,Don't use `datetime.datetime.utcnow` to create this datetime object.,datetime;pitfall
+AZ58lIYU6nhd5cS8TbKk,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/health.py,29,"Document this HTTPException with status code 500 in the ""responses"" parameter.",documentation;fastapi;openapi
+AZ58lIYU6nhd5cS8TbKm,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/health.py,37,"Document this HTTPException with status code 503 in the ""responses"" parameter.",documentation;fastapi;openapi
+AZ58lIYU6nhd5cS8TbKn,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/health.py,42,"Document this HTTPException with status code 500 in the ""responses"" parameter.",documentation;fastapi;openapi
+AZ58lIYU6nhd5cS8TbKo,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/health.py,50,"Document this HTTPException with status code 503 in the ""responses"" parameter.",documentation;fastapi;openapi
+AZ58lIYU6nhd5cS8TbKp,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/health.py,98,"Document this HTTPException with status code 500 in the ""responses"" parameter.",documentation;fastapi;openapi
+AZ58lIYc6nhd5cS8TbKv,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/predict.py,21,"Document this HTTPException with status code 413 in the ""responses"" parameter.",documentation;fastapi;openapi
+AZ58lIYc6nhd5cS8TbKw,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/predict.py,29,"Document this HTTPException with status code 400 in the ""responses"" parameter.",documentation;fastapi;openapi
+AZ58lIYc6nhd5cS8TbKq,python:S8410,MINOR,CODE_SMELL,backend/app/routers/predict.py,37,"Use ""Annotated"" type hints for FastAPI dependency injection",convention;fastapi;type-hint
+AZ58lIYc6nhd5cS8TbKr,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/predict.py,45,"Document this HTTPException with status code 503 in the ""responses"" parameter.",documentation;fastapi;openapi
+AZ58lIYc6nhd5cS8TbKs,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/predict.py,55,"Document this HTTPException with status code 413 in the ""responses"" parameter.",documentation;fastapi;openapi
+AZ58lIYc6nhd5cS8TbKt,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/predict.py,61,"Document this HTTPException with status code 400 in the ""responses"" parameter.",documentation;fastapi;openapi
+AZ58lIYc6nhd5cS8TbKu,python:S8415,MAJOR,CODE_SMELL,backend/app/routers/predict.py,72,"Document this HTTPException with status code 500 in the ""responses"" parameter.",documentation;fastapi;openapi
+AZ58lIYt6nhd5cS8TbK-,python:S3457,MAJOR,CODE_SMELL,backend/app/adapters/onnx_adapter.py,42,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ58lIY26nhd5cS8TbK_,python:S6985,CRITICAL,VULNERABILITY,backend/app/adapters/pytorch_adapter.py,27,Replace this call with a safe alternative.,cwe;former-hotspot;machine-learning;pytorch
+AZ58lIY26nhd5cS8TbLA,python:S3457,MAJOR,CODE_SMELL,backend/app/adapters/pytorch_adapter.py,34,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ58lIYl6nhd5cS8TbKx,python:S3516,BLOCKER,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,19,Refactor this method to not always return the same value.,confusing;design
+AZ58lIYl6nhd5cS8TbKy,python:S8572,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,106,"Use ""logging.exception()"" instead.",exception;logging
+AZ58lIYl6nhd5cS8TbKz,python:S1481,MINOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,151,"Remove the unused local variable ""min_val"".",unused
+AZ58lIYl6nhd5cS8TbK0,python:S8572,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,171,"Use ""logging.exception()"" instead.",exception;logging
+AZ58lIYl6nhd5cS8TbK2,python:S3776,CRITICAL,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,175,Refactor this function to reduce its Cognitive Complexity from 28 to the 15 allowed.,brain-overload
+AZ58lIYl6nhd5cS8TbK1,python:S1481,MINOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,182,"Remove the unused local variable ""mean_brightness"".",unused
+AZ58lIYl6nhd5cS8TbK3,python:S6711,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,195,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIYl6nhd5cS8TbK4,python:S1871,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,213,"Either merge this branch with the identical one on line ""211"" or change one of the implementations.",design;suspicious
+AZ58lIYl6nhd5cS8TbK5,python:S1871,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,215,"Either merge this branch with the identical one on line ""211"" or change one of the implementations.",design;suspicious
+AZ58lIYl6nhd5cS8TbK6,python:S1871,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,217,"Either merge this branch with the identical one on line ""211"" or change one of the implementations.",design;suspicious
+AZ58lIYl6nhd5cS8TbK7,python:S6711,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,220,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIYl6nhd5cS8TbK8,python:S8572,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,241,"Use ""logging.exception()"" instead.",exception;logging
+AZ58lIYl6nhd5cS8TbK9,python:S6711,MAJOR,CODE_SMELL,backend/app/adapters/tensorflow_adapter.py,244,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ58lIZA6nhd5cS8TbLB,python:S3516,BLOCKER,CODE_SMELL,backend/app/main.py,51,Refactor this method to not always return the same value.,confusing;design
+AZ58lIZA6nhd5cS8TbLC,python:S3457,MAJOR,CODE_SMELL,backend/app/main.py,81,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ58lIZA6nhd5cS8TbLD,python:S3457,MAJOR,CODE_SMELL,backend/app/main.py,82,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ58lIZA6nhd5cS8TbLE,python:S3457,MAJOR,CODE_SMELL,backend/app/main.py,103,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ58lIZA6nhd5cS8TbLF,python:S8572,MAJOR,CODE_SMELL,backend/app/main.py,112,"Use ""logging.exception()"" instead.",exception;logging

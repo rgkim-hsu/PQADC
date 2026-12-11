@@ -1,0 +1,225 @@
+diff --git a/backend/app/adapters/tensorflow_adapter.py b/backend/app/adapters/tensorflow_adapter.py
+index 18ee92d..f183d94 100644
+--- a/backend/app/adapters/tensorflow_adapter.py
++++ b/backend/app/adapters/tensorflow_adapter.py
+@@ -197,24 +197,8 @@ class TensorFlowAdapter(BaseModelAdapter):
+             # Bias predictions based on image characteristics
+             if self.labels:
+                 for i, label in enumerate(self.labels):
+-                    # Boost healthy classes if image looks green and uniform
+-                    if 'healthy' in label.lower() and green_channel > 0.4 and edge_density < 0.5:
+-                        probabilities[i] *= 3.0
+-                    
+-                    # Boost disease classes if image has more red/brown or high edge density
+-                    elif 'healthy' not in label.lower():
+-                        if red_channel > green_channel or edge_density > 0.7:
+-                            probabilities[i] *= 2.0
+-                        
+-                        # Specific disease patterns
+-                        if 'spot' in label.lower() and edge_density > 0.6:
+-                            probabilities[i] *= 1.5
+-                        elif 'blight' in label.lower() and red_channel > 0.3:
+-                            probabilities[i] *= 1.5
+-                        elif 'rust' in label.lower() and (red_channel + blue_channel) > green_channel:
+-                            probabilities[i] *= 1.5
+-                        elif 'scab' in label.lower() and edge_density > 0.8:
+-                            probabilities[i] *= 1.5
++                    self._apply_label_bias(probabilities, i, label, green_channel, red_channel,
++                                           blue_channel, edge_density)
+             
+             # Add some randomness but keep it realistic
+             probabilities += np.random.exponential(0.01, size=num_classes)
+@@ -245,6 +229,29 @@ class TensorFlowAdapter(BaseModelAdapter):
+             mock_prediction = mock_prediction / np.sum(mock_prediction)
+             return mock_prediction.astype(np.float32)
+     
++    @staticmethod
++    def _apply_label_bias(probabilities: np.ndarray, i: int, label: str, green_channel: float,
++                          red_channel: float, blue_channel: float, edge_density: float) -> None:
++        """Bias the probability of one class based on image characteristics."""
++        # Boost healthy classes if image looks green and uniform
++        if 'healthy' in label.lower() and green_channel > 0.4 and edge_density < 0.5:
++            probabilities[i] *= 3.0
++        
++        # Boost disease classes if image has more red/brown or high edge density
++        elif 'healthy' not in label.lower():
++            if red_channel > green_channel or edge_density > 0.7:
++                probabilities[i] *= 2.0
++            
++            # Specific disease patterns
++            if 'spot' in label.lower() and edge_density > 0.6:
++                probabilities[i] *= 1.5
++            elif 'blight' in label.lower() and red_channel > 0.3:
++                probabilities[i] *= 1.5
++            elif 'rust' in label.lower() and (red_channel + blue_channel) > green_channel:
++                probabilities[i] *= 1.5
++            elif 'scab' in label.lower() and edge_density > 0.8:
++                probabilities[i] *= 1.5
++
+     def get_model_info(self) -> dict:
+         """Get model information."""
+         if self.model is None:
+diff --git a/backend/app/model_service.py b/backend/app/model_service.py
+index a17942f..cdee0d1 100644
+--- a/backend/app/model_service.py
++++ b/backend/app/model_service.py
+@@ -91,27 +91,7 @@ class ModelService:
+                 disease_class = self.config.get_class_by_id(label)
+                 print(f"[DEBUG] Disease class for label {label}: {disease_class}")
+                 if disease_class:
+-                    severity_info = self.config.get_severity_for_class(label)
+-                    
+-                    prediction_result = PredictionResult(
+-                        label=label,
+-                        confidence=confidence,
+-                        class_name=disease_class.name,
+-                        plant=disease_class.plant,
+-                        disease=disease_class.disease,
+-                        severity=disease_class.severity,
+-                        severity_level=severity_info.level if severity_info else 0,
+-                        severity_color=severity_info.color if severity_info else "#10B981",
+-                        treatment=TreatmentInfo(
+-                            chemical=disease_class.treatment.chemical,
+-                            cultural=disease_class.treatment.cultural,
+-                            preventive=disease_class.treatment.preventive
+-                        ),
+-                        symptoms=disease_class.symptoms or [],
+-                        causes=disease_class.causes or "",
+-                        urgency=disease_class.urgency or "",
+-                        economic_impact=disease_class.economic_impact or ""
+-                    )
++                    prediction_result = self._build_prediction_result(label, confidence, disease_class)
+                     detailed_predictions.append(prediction_result)
+             
+             # Handle uncertain predictions
+@@ -168,6 +148,30 @@ class ModelService:
+             print(f"Error during prediction: {e}")
+             raise
+     
++    def _build_prediction_result(self, label, confidence, disease_class) -> PredictionResult:
++        """Build the detailed prediction result for one class using the dynamic configuration."""
++        severity_info = self.config.get_severity_for_class(label)
++        
++        return PredictionResult(
++            label=label,
++            confidence=confidence,
++            class_name=disease_class.name,
++            plant=disease_class.plant,
++            disease=disease_class.disease,
++            severity=disease_class.severity,
++            severity_level=severity_info.level if severity_info else 0,
++            severity_color=severity_info.color if severity_info else "#10B981",
++            treatment=TreatmentInfo(
++                chemical=disease_class.treatment.chemical,
++                cultural=disease_class.treatment.cultural,
++                preventive=disease_class.treatment.preventive
++            ),
++            symptoms=disease_class.symptoms or [],
++            causes=disease_class.causes or "",
++            urgency=disease_class.urgency or "",
++            economic_impact=disease_class.economic_impact or ""
++        )
++    
+     def get_model_info(self) -> Dict[str, Any]:
+         """Get information about the loaded model."""
+         if not self.model_loaded:
+diff --git a/backend/app/performance.py b/backend/app/performance.py
+index 1c6a121..fd4bd5f 100644
+--- a/backend/app/performance.py
++++ b/backend/app/performance.py
+@@ -247,17 +247,7 @@ class RequestBatcher:
+             
+             try:
+                 # Collect batch
+-                end_time = time.time() + self.timeout
+-                while len(batch) < self.batch_size and time.time() < end_time:
+-                    try:
+-                        request_data, future = await asyncio.wait_for(
+-                            self.request_queue.get(),
+-                            timeout=max(0.1, end_time - time.time())
+-                        )
+-                        batch.append(request_data)
+-                        futures.append(future)
+-                    except asyncio.TimeoutError:
+-                        break
++                await self._collect_batch(batch, futures)
+                 
+                 if not batch:
+                     continue
+@@ -266,15 +256,39 @@ class RequestBatcher:
+                 results = await self._process_batch(batch)
+                 
+                 # Return results
+-                for future, result in zip(futures, results):
+-                    if not future.done():
+-                        future.set_result(result)
++                self._set_results(futures, results)
+                         
+             except Exception as e:
+                 # Handle errors
+-                for future in futures:
+-                    if not future.done():
+-                        future.set_exception(e)
++                self._set_exception(futures, e)
++    
++    async def _collect_batch(self, batch: List[Any], futures: List[Any]):
++        """Collect requests into the given lists until the batch is full or the timeout expires."""
++        end_time = time.time() + self.timeout
++        while len(batch) < self.batch_size and time.time() < end_time:
++            try:
++                request_data, future = await asyncio.wait_for(
++                    self.request_queue.get(),
++                    timeout=max(0.1, end_time - time.time())
++                )
++                batch.append(request_data)
++                futures.append(future)
++            except asyncio.TimeoutError:
++                break
++    
++    @staticmethod
++    def _set_results(futures: List[Any], results: List[Any]):
++        """Deliver batch results to the waiting futures."""
++        for future, result in zip(futures, results):
++            if not future.done():
++                future.set_result(result)
++    
++    @staticmethod
++    def _set_exception(futures: List[Any], e: Exception):
++        """Propagate a batch failure to the waiting futures."""
++        for future in futures:
++            if not future.done():
++                future.set_exception(e)
+     
+     async def _process_batch(self, batch: List[Any]) -> List[Any]:
+         """Override this method to implement batch processing logic."""
+diff --git a/scripts/quick_eval.py b/scripts/quick_eval.py
+index afe97a6..46b8474 100644
+--- a/scripts/quick_eval.py
++++ b/scripts/quick_eval.py
+@@ -12,6 +12,13 @@ import sys
+ # Add backend to path
+ sys.path.append(os.path.join(os.path.dirname(__file__), '..', 'backend'))
+ 
++def infer_label_from_filename(filename, labels):
++    """Return the first label whose name parts appear in the filename, or None."""
++    for label in labels:
++        if any(part in filename.lower() for part in label.lower().split('_')):
++            return label
++    return None
++
+ def load_test_images(test_dir, labels):
+     """Load and preprocess test images."""
+     images = []
+@@ -29,11 +36,7 @@ def load_test_images(test_dir, labels):
+                 images.append(img_array)
+                 
+                 # Try to infer label from filename
+-                predicted_label = None
+-                for label in labels:
+-                    if any(part in filename.lower() for part in label.lower().split('_')):
+-                        predicted_label = label
+-                        break
++                predicted_label = infer_label_from_filename(filename, labels)
+                 
+                 if predicted_label:
+                     true_labels.append(predicted_label)

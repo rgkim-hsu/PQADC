@@ -1,0 +1,308 @@
+﻿key,rule,severity,type,component,line,message,tags
+AZ5c09SiVJBT9wqPo0fX,python:S1172,MAJOR,CODE_SMELL,tools/simulator.py,168,"Remove the unused function parameter ""dt"".",unused
+AZ5c09SiVJBT9wqPo0fa,python:S3776,CRITICAL,CODE_SMELL,tools/simulator.py,259,Refactor this function to reduce its Cognitive Complexity from 77 to the 15 allowed.,brain-overload
+AZ5c09SiVJBT9wqPo0fc,python:S3358,MAJOR,CODE_SMELL,tools/simulator.py,425,Extract this nested conditional expression into an independent statement.,confusing
+AZ5c09SiVJBT9wqPo0fd,python:S3358,MAJOR,CODE_SMELL,tools/simulator.py,426,Extract this nested conditional expression into an independent statement.,confusing
+AZ5c09SiVJBT9wqPo0ff,python:S3776,CRITICAL,CODE_SMELL,tools/simulator.py,533,Refactor this function to reduce its Cognitive Complexity from 61 to the 15 allowed.,brain-overload
+AZ5c09SiVJBT9wqPo0fe,python:S1481,MINOR,CODE_SMELL,tools/simulator.py,593,"Remove the unused local variable ""ts_iso"".",unused
+AZ5c09SiVJBT9wqPo0fg,python:S6903,CRITICAL,CODE_SMELL,tools/simulator.py,593,Don't use `datetime.datetime.utcnow` to create this datetime object.,datetime;pitfall
+AZ5c09SZVJBT9wqPo0fU,docker:S7031,MINOR,CODE_SMELL,backend/Dockerfile,30,Merge this RUN instruction with the consecutive ones.,
+AZ5c09R-VJBT9wqPo0fP,typescript:S7773,MINOR,CODE_SMELL,backend/src/config/env.ts,36,Prefer `Number.parseInt` over `parseInt`.,convention;es2015
+AZ5c09R-VJBT9wqPo0fQ,typescript:S7773,MINOR,CODE_SMELL,backend/src/config/env.ts,46,Prefer `Number.parseInt` over `parseInt`.,convention;es2015
+AZ5c09SLVJBT9wqPo0fS,typescript:S2486,MINOR,CODE_SMELL,backend/src/hooks/auth.guard.ts,11,Handle this exception or don't catch it at all.,cwe;error-handling;suspicious
+AZ5c09RDVJBT9wqPo0e0,typescript:S4325,MINOR,CODE_SMELL,backend/src/modules/auth/auth.route.ts,74,This assertion is unnecessary since it does not change the type of the expression.,redundant;type-dependent
+AZ5c09RJVJBT9wqPo0e1,typescript:S4325,MINOR,CODE_SMELL,backend/src/modules/config/config.route.ts,117,This assertion is unnecessary since it does not change the type of the expression.,redundant;type-dependent
+AZ5c09RPVJBT9wqPo0e2,typescript:S7773,MINOR,CODE_SMELL,backend/src/modules/system/system.route.ts,169,Prefer `Number.parseInt` over `parseInt`.,convention;es2015
+AZ5c09STVJBT9wqPo0fT,typescript:S7773,MINOR,CODE_SMELL,backend/src/server.ts,6,Prefer `Number.parseInt` over `parseInt`.,convention;es2015
+AZ5c09RyVJBT9wqPo0fH,typescript:S4325,MINOR,CODE_SMELL,backend/src/services/device-status.service.ts,154,This assertion is unnecessary since it does not change the type of the expression.,redundant;type-dependent
+AZ5c09RyVJBT9wqPo0fI,typescript:S4325,MINOR,CODE_SMELL,backend/src/services/device-status.service.ts,158,This assertion is unnecessary since it does not change the type of the expression.,redundant;type-dependent
+AZ5c09RyVJBT9wqPo0fJ,typescript:S4325,MINOR,CODE_SMELL,backend/src/services/device-status.service.ts,178,This assertion is unnecessary since it does not change the type of the expression.,redundant;type-dependent
+AZ5c09RyVJBT9wqPo0fK,typescript:S4325,MINOR,CODE_SMELL,backend/src/services/device-status.service.ts,182,This assertion is unnecessary since it does not change the type of the expression.,redundant;type-dependent
+AZ5c09RXVJBT9wqPo0e3,typescript:S1128,MINOR,CODE_SMELL,backend/src/services/influx-query.service.ts,1,Remove this unused import of 'QueryApi'.,es2015;type-dependent;unused
+AZ5c09RrVJBT9wqPo0fA,typescript:S3776,CRITICAL,CODE_SMELL,backend/src/services/mqtt.service.ts,109,Refactor this function to reduce its Cognitive Complexity from 33 to the 15 allowed.,brain-overload
+AZ5c09RrVJBT9wqPo0fB,typescript:S7735,MINOR,CODE_SMELL,backend/src/services/mqtt.service.ts,142,Unexpected negated condition.,readability
+AZ5c09RrVJBT9wqPo0fC,typescript:S2486,MINOR,CODE_SMELL,backend/src/services/mqtt.service.ts,185,Handle this exception or don't catch it at all.,cwe;error-handling;suspicious
+AZ5c09RrVJBT9wqPo0fD,typescript:S2486,MINOR,CODE_SMELL,backend/src/services/mqtt.service.ts,203,Handle this exception or don't catch it at all.,cwe;error-handling;suspicious
+AZ5c09RrVJBT9wqPo0fE,typescript:S4325,MINOR,CODE_SMELL,backend/src/services/mqtt.service.ts,214,This assertion is unnecessary since it does not change the type of the expression.,redundant;type-dependent
+AZ5c09RrVJBT9wqPo0fF,typescript:S2486,MINOR,CODE_SMELL,backend/src/services/mqtt.service.ts,221,Handle this exception or don't catch it at all.,cwe;error-handling;suspicious
+AZ5c09RrVJBT9wqPo0fG,typescript:S7773,MINOR,CODE_SMELL,backend/src/services/mqtt.service.ts,235,Prefer `Number.parseFloat` over `parseFloat`.,convention;es2015
+AZ5c09R4VJBT9wqPo0fL,typescript:S1128,MINOR,CODE_SMELL,backend/src/services/notification.service.ts,3,Remove this unused import of 'NotificationIntegration'.,es2015;type-dependent;unused
+AZ5c09R4VJBT9wqPo0fM,typescript:S3358,MAJOR,CODE_SMELL,backend/src/services/notification.service.ts,32,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09R4VJBT9wqPo0fN,typescript:S3358,MAJOR,CODE_SMELL,backend/src/services/notification.service.ts,59,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09R4VJBT9wqPo0fO,typescript:S3358,MAJOR,CODE_SMELL,backend/src/services/notification.service.ts,60,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09RjVJBT9wqPo0e5,typescript:S1128,MINOR,CODE_SMELL,backend/src/services/ota.service.ts,1,Remove this unused import of 'fs'.,es2015;type-dependent;unused
+AZ5c09RjVJBT9wqPo0e6,typescript:S7772,MINOR,CODE_SMELL,backend/src/services/ota.service.ts,1,Prefer `node:fs` over `fs`.,convention;import;nodejs
+AZ5c09RjVJBT9wqPo0e7,typescript:S1128,MINOR,CODE_SMELL,backend/src/services/ota.service.ts,2,Remove this unused import of 'crypto'.,es2015;type-dependent;unused
+AZ5c09RjVJBT9wqPo0e8,typescript:S7772,MINOR,CODE_SMELL,backend/src/services/ota.service.ts,2,Prefer `node:crypto` over `crypto`.,convention;import;nodejs
+AZ5c09RjVJBT9wqPo0e-,typescript:S7772,MINOR,CODE_SMELL,backend/src/services/ota.service.ts,3,Prefer `node:path` over `path`.,convention;import;nodejs
+AZ5c09RjVJBT9wqPo0e9,typescript:S1128,MINOR,CODE_SMELL,backend/src/services/ota.service.ts,3,Remove this unused import of 'path'.,es2015;type-dependent;unused
+AZ5c09RdVJBT9wqPo0e4,typescript:S125,MAJOR,CODE_SMELL,backend/src/services/telemetry.service.ts,6,Remove this commented out code.,unused
+AZ5c09SFVJBT9wqPo0fR,typescript:S6861,CRITICAL,CODE_SMELL,backend/src/sockets/socket.ts,3,"Exporting mutable 'let' binding, use 'const' instead.",
+AZ5c09TjVJBT9wqPo0fj,cpp:S125,MAJOR,CODE_SMELL,firmware/include/EnvironmentManager.h,49,Remove the commented out code.,based-on-misra;unused
+AZ5c09TjVJBT9wqPo0fi,cpp:S5421,CRITICAL,CODE_SMELL,firmware/include/EnvironmentManager.h,102,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c09T9VJBT9wqPo0ft,cpp:S5416,MINOR,CODE_SMELL,firmware/include/MQTTManager.h,19,"""using"" should be preferred to ""typedef"" for type aliasing.",cppcoreguidelines;design;since-c++11
+AZ5c09T9VJBT9wqPo0fu,cpp:S125,MAJOR,CODE_SMELL,firmware/include/MQTTManager.h,30,Remove the commented out code.,based-on-misra;unused
+AZ5c09TxVJBT9wqPo0fl,cpp:S5421,CRITICAL,CODE_SMELL,firmware/include/PumpController.h,17,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c09TxVJBT9wqPo0fm,cpp:S5421,CRITICAL,CODE_SMELL,firmware/include/PumpController.h,18,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c09TxVJBT9wqPo0fn,cpp:S1709,CRITICAL,CODE_SMELL,firmware/include/PumpController.h,22,"Add the ""explicit"" keyword to this constructor.",based-on-misra;cppcoreguidelines
+AZ5c09T3VJBT9wqPo0fr,cpp:S125,MAJOR,CODE_SMELL,firmware/include/SensorManager.h,75,Remove the commented out code.,based-on-misra;unused
+AZ5c09T3VJBT9wqPo0fq,cpp:S6226,MINOR,CODE_SMELL,firmware/include/SensorManager.h,106,"Empty class members should be marked as ""[[no_unique_address]]""",performance;since-c++20
+AZ5c09T3VJBT9wqPo0fs,cpp:S125,MAJOR,CODE_SMELL,firmware/include/SensorManager.h,127,Remove the commented out code.,based-on-misra;unused
+AZ5c09T3VJBT9wqPo0fo,cpp:S1103,MINOR,CODE_SMELL,firmware/include/SensorManager.h,130,"Remove the misleading ""//"" characters.",based-on-misra;cert;confusing
+AZ5c09T3VJBT9wqPo0fp,cpp:S1103,MINOR,CODE_SMELL,firmware/include/SensorManager.h,131,"Remove the misleading ""//"" characters.",based-on-misra;cert;confusing
+AZ5c09TqVJBT9wqPo0fk,cpp:S3490,CRITICAL,CODE_SMELL,firmware/include/sensor/IEnvSensor.h,19,"Use ""=default"" instead of the default implementation of this special member functions.",clumsy;cppcoreguidelines;performance;since-c++11
+AZ5c09VDVJBT9wqPo0iN,python:S1313,MINOR,CODE_SMELL,firmware/scripts/generate_keys.py,54,"Make sure using this hardcoded IP address ""8.8.8.8"" is safe here.",bad-practice;former-hotspot
+AZ5c09VDVJBT9wqPo0iO,python:S3457,MAJOR,CODE_SMELL,firmware/scripts/generate_keys.py,68,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ5c09VDVJBT9wqPo0iP,python:S3457,MAJOR,CODE_SMELL,firmware/scripts/generate_keys.py,80,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ5c09VDVJBT9wqPo0iQ,python:S6903,CRITICAL,CODE_SMELL,firmware/scripts/generate_keys.py,107,Don't use `datetime.datetime.utcnow` to create this datetime object.,datetime;pitfall
+AZ5c09VDVJBT9wqPo0iR,python:S6903,CRITICAL,CODE_SMELL,firmware/scripts/generate_keys.py,108,Don't use `datetime.datetime.utcnow` to create this datetime object.,datetime;pitfall
+AZ5c09VDVJBT9wqPo0iS,python:S3457,MAJOR,CODE_SMELL,firmware/scripts/generate_keys.py,129,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ5c09VDVJBT9wqPo0iT,python:S3457,MAJOR,CODE_SMELL,firmware/scripts/generate_keys.py,130,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ5c09VDVJBT9wqPo0iU,python:S3457,MAJOR,CODE_SMELL,firmware/scripts/generate_keys.py,131,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ5c09VDVJBT9wqPo0iV,python:S3457,MAJOR,CODE_SMELL,firmware/scripts/generate_keys.py,132,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ5c09VDVJBT9wqPo0iW,python:S3457,MAJOR,CODE_SMELL,firmware/scripts/generate_keys.py,133,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ5c09VJVJBT9wqPo0iX,python:S1313,MINOR,CODE_SMELL,firmware/scripts/host_ota.py,15,"Make sure using this hardcoded IP address ""8.8.8.8"" is safe here.",bad-practice;former-hotspot
+AZ5c09VJVJBT9wqPo0iY,python:S4423,CRITICAL,VULNERABILITY,firmware/scripts/host_ota.py,44,"Use a stronger protocol, or upgrade to Python 3.10+ which uses secure defaults.",cwe;privacy
+AZ5c09VJVJBT9wqPo0iZ,python:S3457,MAJOR,CODE_SMELL,firmware/scripts/host_ota.py,54,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ5c09UZVJBT9wqPo0gY,cpp:S5421,CRITICAL,CODE_SMELL,firmware/src/EnvironmentManager.cpp,11,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c09UZVJBT9wqPo0gR,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/EnvironmentManager.cpp,18,"Do not use the constructor's initializer list for data member ""_fanOn"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UZVJBT9wqPo0gN,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/EnvironmentManager.cpp,19,"Do not use the constructor's initializer list for data member ""_dosingLocked"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UZVJBT9wqPo0gM,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/EnvironmentManager.cpp,20,"Do not use the constructor's initializer list for data member ""_lastDoseTime"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UZVJBT9wqPo0gW,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/EnvironmentManager.cpp,21,"Do not use the constructor's initializer list for data member ""_phDownActive"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UZVJBT9wqPo0gU,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/EnvironmentManager.cpp,22,"Do not use the constructor's initializer list for data member ""_phUpActive"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UZVJBT9wqPo0gS,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/EnvironmentManager.cpp,23,"Do not use the constructor's initializer list for data member ""_doseStartTime"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UZVJBT9wqPo0gO,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/EnvironmentManager.cpp,24,"Do not use the constructor's initializer list for data member ""_nutrientState"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UZVJBT9wqPo0gP,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/EnvironmentManager.cpp,25,"Do not use the constructor's initializer list for data member ""_nutrientLocked"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UZVJBT9wqPo0gQ,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/EnvironmentManager.cpp,26,"Do not use the constructor's initializer list for data member ""_nutrientStepTime"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UZVJBT9wqPo0gT,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/EnvironmentManager.cpp,27,"Do not use the constructor's initializer list for data member ""_lightOn"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UZVJBT9wqPo0gV,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/EnvironmentManager.cpp,28,"Do not use the constructor's initializer list for data member ""_lightOverrideActive"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UZVJBT9wqPo0gX,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/EnvironmentManager.cpp,29,"Do not use the constructor's initializer list for data member ""_lightOverrideState"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09U1VJBT9wqPo0hz,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/MQTTManager.cpp,14,"Do not use the constructor's initializer list for data member ""lastConnectAttempt"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09U1VJBT9wqPo0h0,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/MQTTManager.cpp,15,"Do not use the constructor's initializer list for data member ""reconnectAttempts"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09U1VJBT9wqPo0iJ,cpp:S125,MAJOR,CODE_SMELL,firmware/src/MQTTManager.cpp,19,Remove the commented out code.,based-on-misra;unused
+AZ5c09U1VJBT9wqPo0h1,cpp:S3628,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,62,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09U1VJBT9wqPo0h3,cpp:S3628,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,97,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09U1VJBT9wqPo0h2,cpp:S3628,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,98,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09U1VJBT9wqPo0h4,cpp:S3628,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,117,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09U1VJBT9wqPo0iA,cpp:S5945,MAJOR,CODE_SMELL,firmware/src/MQTTManager.cpp,203,"Use ""std::string"" instead of a C-style char array.",bad-practice;clumsy;cppcoreguidelines
+AZ5c09U1VJBT9wqPo0h5,cpp:S6494,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,205,"Use ""std::format"" or ""std::format_to_n"" instead of ""snprintf"".",bad-practice;since-c++20
+AZ5c09U1VJBT9wqPo0h6,cpp:S6494,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,208,"Use ""std::format"" or ""std::format_to_n"" instead of ""snprintf"".",bad-practice;since-c++20
+AZ5c09U1VJBT9wqPo0h7,cpp:S6494,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,211,"Use ""std::format"" or ""std::format_to_n"" instead of ""snprintf"".",bad-practice;since-c++20
+AZ5c09U1VJBT9wqPo0h8,cpp:S6494,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,214,"Use ""std::format"" or ""std::format_to_n"" instead of ""snprintf"".",bad-practice;since-c++20
+AZ5c09U1VJBT9wqPo0iB,cpp:S6494,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,218,"Use ""std::format"" or ""std::format_to_n"" instead of ""snprintf"".",bad-practice;since-c++20
+AZ5c09U1VJBT9wqPo0iC,cpp:S6494,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,220,"Use ""std::format"" or ""std::format_to_n"" instead of ""snprintf"".",bad-practice;since-c++20
+AZ5c09U1VJBT9wqPo0iD,cpp:S6494,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,223,"Use ""std::format"" or ""std::format_to_n"" instead of ""snprintf"".",bad-practice;since-c++20
+AZ5c09U1VJBT9wqPo0iE,cpp:S6494,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,226,"Use ""std::format"" or ""std::format_to_n"" instead of ""snprintf"".",bad-practice;since-c++20
+AZ5c09U1VJBT9wqPo0iF,cpp:S6494,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,228,"Use ""std::format"" or ""std::format_to_n"" instead of ""snprintf"".",bad-practice;since-c++20
+AZ5c09U1VJBT9wqPo0h9,cpp:S6494,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,233,"Use ""std::format"" or ""std::format_to_n"" instead of ""snprintf"".",bad-practice;since-c++20
+AZ5c09U1VJBT9wqPo0h-,cpp:S6494,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,236,"Use ""std::format"" or ""std::format_to_n"" instead of ""snprintf"".",bad-practice;since-c++20
+AZ5c09U1VJBT9wqPo0h_,cpp:S6494,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,239,"Use ""std::format"" or ""std::format_to_n"" instead of ""snprintf"".",bad-practice;since-c++20
+AZ5c09U1VJBT9wqPo0hp,cpp:S1874,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,251,'StaticJsonDocument<128>' is deprecated,cert;cwe;obsolete
+AZ5c09U1VJBT9wqPo0hq,cpp:S1874,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,263,'StaticJsonDocument<256>' is deprecated,cert;cwe;obsolete
+AZ5c09U1VJBT9wqPo0hr,cpp:S1874,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,296,'createNestedObject' is deprecated,cert;cwe;obsolete
+AZ5c09U1VJBT9wqPo0hs,cpp:S1874,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,296,'createNestedObject<const char>' is deprecated,cert;cwe;obsolete
+AZ5c09U1VJBT9wqPo0ht,cpp:S1874,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,304,'createNestedObject' is deprecated,cert;cwe;obsolete
+AZ5c09U1VJBT9wqPo0hu,cpp:S1874,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,304,'createNestedObject<const char>' is deprecated,cert;cwe;obsolete
+AZ5c09U1VJBT9wqPo0hv,cpp:S1874,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,309,'createNestedObject' is deprecated,cert;cwe;obsolete
+AZ5c09U1VJBT9wqPo0hw,cpp:S1874,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,309,'createNestedObject<const char>' is deprecated,cert;cwe;obsolete
+AZ5c09U1VJBT9wqPo0hx,cpp:S1874,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,312,'createNestedObject' is deprecated,cert;cwe;obsolete
+AZ5c09U1VJBT9wqPo0hy,cpp:S1874,MINOR,CODE_SMELL,firmware/src/MQTTManager.cpp,312,'createNestedObject<const char>' is deprecated,cert;cwe;obsolete
+AZ5c09U1VJBT9wqPo0iG,cpp:S5945,MAJOR,CODE_SMELL,firmware/src/MQTTManager.cpp,328,"Use ""std::array"" or ""std::vector"" instead of a C-style array.",bad-practice;clumsy;cppcoreguidelines
+AZ5c09U1VJBT9wqPo0iH,cpp:S5945,MAJOR,CODE_SMELL,firmware/src/MQTTManager.cpp,336,"Use ""std::array"" or ""std::vector"" instead of a C-style array.",bad-practice;clumsy;cppcoreguidelines
+AZ5c09U1VJBT9wqPo0iI,cpp:S5945,MAJOR,CODE_SMELL,firmware/src/MQTTManager.cpp,356,"Use ""std::string"" instead of a C-style char array.",bad-practice;clumsy;cppcoreguidelines
+AZ5c09UFVJBT9wqPo0fv,cpp:S5421,CRITICAL,CODE_SMELL,firmware/src/PumpController.cpp,9,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c09UFVJBT9wqPo0fw,cpp:S5421,CRITICAL,CODE_SMELL,firmware/src/PumpController.cpp,10,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c09UFVJBT9wqPo0fx,cpp:S125,MAJOR,CODE_SMELL,firmware/src/PumpController.cpp,175,Remove the commented out code.,based-on-misra;unused
+AZ5c09UFVJBT9wqPo0fy,cpp:S125,MAJOR,CODE_SMELL,firmware/src/PumpController.cpp,189,Remove the commented out code.,based-on-misra;unused
+AZ5c09U9VJBT9wqPo0iL,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/RelayManager.cpp,11,"Do not use the constructor's initializer list for data member ""logicalStateMask"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09U9VJBT9wqPo0iK,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/RelayManager.cpp,12,"Do not assign data members in a constructor. Initialize member ""activeLowMask"" in an initialization list.",cppcoreguidelines;performance
+AZ5c09U9VJBT9wqPo0iM,cpp:S3776,CRITICAL,CODE_SMELL,firmware/src/RelayManager.cpp,37,Refactor this function to reduce its Cognitive Complexity from 54 to the 25 allowed.,brain-overload
+AZ5c09UMVJBT9wqPo0f7,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/SensorManager.cpp,15,"Do not use the constructor's initializer list for data member ""envSensor"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UMVJBT9wqPo0f-,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/SensorManager.cpp,16,"Do not use the constructor's initializer list for data member ""errorCount"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UMVJBT9wqPo0f9,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/SensorManager.cpp,17,"Do not use the constructor's initializer list for data member ""lastReadTime"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UMVJBT9wqPo0f8,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/SensorManager.cpp,18,"Do not use the constructor's initializer list for data member ""sensorsInitialized"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UMVJBT9wqPo0gF,cpp:S125,MAJOR,CODE_SMELL,firmware/src/SensorManager.cpp,40,Remove the commented out code.,based-on-misra;unused
+AZ5c09UMVJBT9wqPo0gG,cpp:S125,MAJOR,CODE_SMELL,firmware/src/SensorManager.cpp,109,Remove the commented out code.,based-on-misra;unused
+AZ5c09UMVJBT9wqPo0gH,cpp:S125,MAJOR,CODE_SMELL,firmware/src/SensorManager.cpp,121,Remove the commented out code.,based-on-misra;unused
+AZ5c09UMVJBT9wqPo0gI,cpp:S125,MAJOR,CODE_SMELL,firmware/src/SensorManager.cpp,177,Remove the commented out code.,based-on-misra;unused
+AZ5c09UMVJBT9wqPo0gJ,cpp:S125,MAJOR,CODE_SMELL,firmware/src/SensorManager.cpp,245,Remove the commented out code.,based-on-misra;unused
+AZ5c09UMVJBT9wqPo0f_,cpp:S1659,MINOR,CODE_SMELL,firmware/src/SensorManager.cpp,288,Define each identifier in a dedicated statement.,based-on-misra;cert;convention
+AZ5c09UMVJBT9wqPo0gB,cpp:S5945,MAJOR,CODE_SMELL,firmware/src/SensorManager.cpp,434,"Use ""std::string"" instead of a C-style char array.",bad-practice;clumsy;cppcoreguidelines
+AZ5c09UMVJBT9wqPo0gC,cpp:S6022,MAJOR,CODE_SMELL,firmware/src/SensorManager.cpp,450,"Use ""std::byte"" for byte-oriented data manipulation.",clumsy;pitfall;since-c++17
+AZ5c09UMVJBT9wqPo0gA,cpp:S3923,MAJOR,BUG,firmware/src/SensorManager.cpp,459,Remove this conditional structure or edit its code blocks so that they're not all the same.,
+AZ5c09UMVJBT9wqPo0gD,cpp:S3518,CRITICAL,BUG,firmware/src/SensorManager.cpp,492,Division by zero,cert;cwe;denial-of-service;symbolic-execution
+AZ5c09UMVJBT9wqPo0gK,cpp:S125,MAJOR,CODE_SMELL,firmware/src/SensorManager.cpp,504,Remove the commented out code.,based-on-misra;unused
+AZ5c09UMVJBT9wqPo0gE,cpp:S125,MAJOR,CODE_SMELL,firmware/src/SensorManager.cpp,597,Remove the commented out code.,based-on-misra;unused
+AZ5c09UMVJBT9wqPo0fz,cpp:S1103,MINOR,CODE_SMELL,firmware/src/SensorManager.cpp,604,"Remove the misleading ""//"" characters.",based-on-misra;cert;confusing
+AZ5c09UMVJBT9wqPo0f0,cpp:S1103,MINOR,CODE_SMELL,firmware/src/SensorManager.cpp,607,"Remove the misleading ""//"" characters.",based-on-misra;cert;confusing
+AZ5c09UMVJBT9wqPo0f1,cpp:S1103,MINOR,CODE_SMELL,firmware/src/SensorManager.cpp,610,"Remove the misleading ""//"" characters.",based-on-misra;cert;confusing
+AZ5c09UMVJBT9wqPo0f2,cpp:S1103,MINOR,CODE_SMELL,firmware/src/SensorManager.cpp,614,"Remove the misleading ""//"" characters.",based-on-misra;cert;confusing
+AZ5c09UMVJBT9wqPo0f3,cpp:S1103,MINOR,CODE_SMELL,firmware/src/SensorManager.cpp,618,"Remove the misleading ""//"" characters.",based-on-misra;cert;confusing
+AZ5c09UMVJBT9wqPo0f4,cpp:S1103,MINOR,CODE_SMELL,firmware/src/SensorManager.cpp,620,"Remove the misleading ""//"" characters.",based-on-misra;cert;confusing
+AZ5c09UMVJBT9wqPo0f5,cpp:S1103,MINOR,CODE_SMELL,firmware/src/SensorManager.cpp,623,"Remove the misleading ""//"" characters.",based-on-misra;cert;confusing
+AZ5c09UMVJBT9wqPo0f6,cpp:S1103,MINOR,CODE_SMELL,firmware/src/SensorManager.cpp,626,"Remove the misleading ""//"" characters.",based-on-misra;cert;confusing
+AZ5c09UgVJBT9wqPo0gb,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/WiFiManager.cpp,10,"Do not use the constructor's initializer list for data member ""lastConnectAttempt"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UgVJBT9wqPo0gd,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/WiFiManager.cpp,11,"Do not use the constructor's initializer list for data member ""reconnectAttempts"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UgVJBT9wqPo0gc,cpp:S3230,MAJOR,CODE_SMELL,firmware/src/WiFiManager.cpp,12,"Do not use the constructor's initializer list for data member ""powerSaveEnabled"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c09UgVJBT9wqPo0gf,cpp:S125,MAJOR,CODE_SMELL,firmware/src/WiFiManager.cpp,17,Remove the commented out code.,based-on-misra;unused
+AZ5c09UgVJBT9wqPo0gg,cpp:S125,MAJOR,CODE_SMELL,firmware/src/WiFiManager.cpp,61,Remove the commented out code.,based-on-misra;unused
+AZ5c09UgVJBT9wqPo0ge,cpp:S125,MAJOR,CODE_SMELL,firmware/src/WiFiManager.cpp,130,Remove the commented out code.,based-on-misra;unused
+AZ5c09UgVJBT9wqPo0gZ,cpp:S1103,MINOR,CODE_SMELL,firmware/src/WiFiManager.cpp,131,"Remove the misleading ""//"" characters.",based-on-misra;cert;confusing
+AZ5c09UgVJBT9wqPo0ga,cpp:S1103,MINOR,CODE_SMELL,firmware/src/WiFiManager.cpp,137,"Remove the misleading ""//"" characters.",based-on-misra;cert;confusing
+AZ5c09UrVJBT9wqPo0gy,cpp:S954,MAJOR,CODE_SMELL,firmware/src/main.cpp,43,Move this #include directive to the top of the file.,confusing;misra-c++2008;misra-c2004;misra-c2012
+AZ5c09UrVJBT9wqPo0gz,cpp:S5421,CRITICAL,CODE_SMELL,firmware/src/main.cpp,64,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c09UrVJBT9wqPo0g0,cpp:S5421,CRITICAL,CODE_SMELL,firmware/src/main.cpp,65,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c09UrVJBT9wqPo0g1,cpp:S5421,CRITICAL,CODE_SMELL,firmware/src/main.cpp,66,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c09UrVJBT9wqPo0g2,cpp:S5421,CRITICAL,CODE_SMELL,firmware/src/main.cpp,69,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c09UrVJBT9wqPo0g3,cpp:S5421,CRITICAL,CODE_SMELL,firmware/src/main.cpp,70,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c09UrVJBT9wqPo0g4,cpp:S5421,CRITICAL,CODE_SMELL,firmware/src/main.cpp,71,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c09UrVJBT9wqPo0g5,cpp:S5421,CRITICAL,CODE_SMELL,firmware/src/main.cpp,72,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c09UrVJBT9wqPo0g6,cpp:S5421,CRITICAL,CODE_SMELL,firmware/src/main.cpp,73,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c09UrVJBT9wqPo0g7,cpp:S5421,CRITICAL,CODE_SMELL,firmware/src/main.cpp,74,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c09UrVJBT9wqPo0hl,cpp:S125,MAJOR,CODE_SMELL,firmware/src/main.cpp,237,Remove the commented out code.,based-on-misra;unused
+AZ5c09UrVJBT9wqPo0g8,cpp:S3776,CRITICAL,CODE_SMELL,firmware/src/main.cpp,254,Refactor this function to reduce its Cognitive Complexity from 34 to the 25 allowed.,brain-overload
+AZ5c09UrVJBT9wqPo0g-,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,330,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0g_,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,333,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0hA,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,340,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0g9,cpp:S134,CRITICAL,CODE_SMELL,firmware/src/main.cpp,344,Refactor this code to not nest more than 3 if|for|do|while|switch statements.,brain-overload
+AZ5c09UrVJBT9wqPo0hm,cpp:S125,MAJOR,CODE_SMELL,firmware/src/main.cpp,351,Remove the commented out code.,based-on-misra;unused
+AZ5c09UrVJBT9wqPo0hB,cpp:S5945,MAJOR,CODE_SMELL,firmware/src/main.cpp,380,"Use ""std::string"" instead of a C-style char array.",bad-practice;clumsy;cppcoreguidelines
+AZ5c09UrVJBT9wqPo0hC,cpp:S5945,MAJOR,CODE_SMELL,firmware/src/main.cpp,390,"Use ""std::string"" instead of a C-style char array.",bad-practice;clumsy;cppcoreguidelines
+AZ5c09UrVJBT9wqPo0hE,cpp:S3776,CRITICAL,CODE_SMELL,firmware/src/main.cpp,412,Refactor this function to reduce its Cognitive Complexity from 147 to the 25 allowed.,brain-overload
+AZ5c09UrVJBT9wqPo0gh,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,420,'StaticJsonDocument<1024>' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0hG,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,435,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0hH,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,443,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0hI,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,498,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0hL,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,560,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0hM,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,576,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0gi,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,606,'StaticJsonDocument<192>' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0gj,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,644,'StaticJsonDocument<256>' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0hN,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,661,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0gk,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,680,'StaticJsonDocument<160>' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0gl,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,702,'StaticJsonDocument<224>' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0hO,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,714,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0hP,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,725,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0hQ,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,729,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0hR,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,733,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0hj,cpp:S125,MAJOR,CODE_SMELL,firmware/src/main.cpp,735,Remove the commented out code.,based-on-misra;unused
+AZ5c09UrVJBT9wqPo0hS,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,741,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0hT,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,745,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0hU,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,749,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0hn,cpp:S125,MAJOR,CODE_SMELL,firmware/src/main.cpp,759,Remove the commented out code.,based-on-misra;unused
+AZ5c09UrVJBT9wqPo0hV,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,771,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0gm,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,794,'StaticJsonDocument<384>' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0gn,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,795,'createNestedObject' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0go,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,795,'createNestedObject<const char>' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0gp,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,796,'createNestedObject' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0gq,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,796,'createNestedObject<const char>' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0gr,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,797,'createNestedObject' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0gs,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,797,'createNestedObject<const char>' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0gt,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,798,'createNestedObject' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0gu,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,798,'createNestedObject<const char>' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0gv,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,799,'createNestedObject' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0gw,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,799,'createNestedObject<const char>' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0ho,cpp:S125,MAJOR,CODE_SMELL,firmware/src/main.cpp,809,Remove the commented out code.,based-on-misra;unused
+AZ5c09UrVJBT9wqPo0hW,cpp:S3628,MINOR,CODE_SMELL,firmware/src/main.cpp,912,Convert this string literal to a raw string literal.,since-c++11
+AZ5c09UrVJBT9wqPo0hX,cpp:S7034,MAJOR,CODE_SMELL,firmware/src/main.cpp,977,"Use ""std::string_view::contains"" instead of ""strstr"".",clumsy;since-c++23
+AZ5c09UrVJBT9wqPo0hY,cpp:S7034,MAJOR,CODE_SMELL,firmware/src/main.cpp,977,"Use ""std::string_view::contains"" instead of ""strstr"".",clumsy;since-c++23
+AZ5c09UrVJBT9wqPo0hZ,cpp:S4962,CRITICAL,CODE_SMELL,firmware/src/main.cpp,977,"Use the ""nullptr"" literal.",bad-practice;cppcoreguidelines;since-c++11
+AZ5c09UrVJBT9wqPo0ha,cpp:S4962,CRITICAL,CODE_SMELL,firmware/src/main.cpp,977,"Use the ""nullptr"" literal.",bad-practice;cppcoreguidelines;since-c++11
+AZ5c09UrVJBT9wqPo0hb,cpp:S3776,CRITICAL,CODE_SMELL,firmware/src/main.cpp,1016,Refactor this function to reduce its Cognitive Complexity from 28 to the 25 allowed.,brain-overload
+AZ5c09UrVJBT9wqPo0hc,cpp:S5827,MAJOR,CODE_SMELL,firmware/src/main.cpp,1027,"Replace the redundant type with ""auto"".",clumsy;cppcoreguidelines;since-c++11
+AZ5c09UrVJBT9wqPo0he,cpp:S5945,MAJOR,CODE_SMELL,firmware/src/main.cpp,1111,"Use ""std::string"" instead of a C-style char array.",bad-practice;clumsy;cppcoreguidelines
+AZ5c09UrVJBT9wqPo0hf,cpp:S5945,MAJOR,CODE_SMELL,firmware/src/main.cpp,1118,"Use ""std::string"" instead of a C-style char array.",bad-practice;clumsy;cppcoreguidelines
+AZ5c09UrVJBT9wqPo0hg,cpp:S6494,MINOR,CODE_SMELL,firmware/src/main.cpp,1120,"Use ""std::format"" or ""std::format_to_n"" instead of ""sprintf"". Use ""std::format_to"" only if buffer size is guaranteed to be sufficient.",bad-practice;since-c++20
+AZ5c09UrVJBT9wqPo0hh,cpp:S6069,CRITICAL,VULNERABILITY,firmware/src/main.cpp,1120,"Make sure use of ""sprintf"" function is safe here or replace it with a call to ""snprintf"".",cert;cwe;former-hotspot
+AZ5c09UrVJBT9wqPo0hk,cpp:S125,MAJOR,CODE_SMELL,firmware/src/main.cpp,1187,Remove the commented out code.,based-on-misra;unused
+AZ5c09UrVJBT9wqPo0gx,cpp:S1874,MINOR,CODE_SMELL,firmware/src/main.cpp,1290,'StaticJsonDocument<256>' is deprecated,cert;cwe;obsolete
+AZ5c09UrVJBT9wqPo0hi,cpp:S5945,MAJOR,CODE_SMELL,firmware/src/main.cpp,1295,"Use ""std::string"" instead of a C-style char array.",bad-practice;clumsy;cppcoreguidelines
+AZ5c09USVJBT9wqPo0gL,cpp:S3490,CRITICAL,CODE_SMELL,firmware/src/sensor/I2CBusManager.cpp,11,"Use ""=default"" instead of the default implementation of this special member functions.",clumsy;cppcoreguidelines;performance;since-c++11
+AZ5c09Q7VJBT9wqPo0ez,Web:S5725,MINOR,VULNERABILITY,frontend/index.html,7,Make sure not using resource integrity feature is safe here.,cwe;former-hotspot
+AZ5c09PGVJBT9wqPo0do,typescript:S6759,MINOR,CODE_SMELL,frontend/src/components/SensorCard.tsx,27,Mark the props of the component as read-only.,react;type-dependent
+AZ5c09PGVJBT9wqPo0dp,typescript:S7773,MINOR,CODE_SMELL,frontend/src/components/SensorCard.tsx,45,Prefer `Number.isNaN` over `isNaN`.,convention;es2015
+AZ5c09PGVJBT9wqPo0dq,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/components/SensorCard.tsx,62,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09O4VJBT9wqPo0dj,typescript:S6848,MAJOR,CODE_SMELL,frontend/src/components/layout/AppLayout.tsx,58,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",accessibility;react
+AZ5c09O4VJBT9wqPo0dk,typescript:S1082,MINOR,BUG,frontend/src/components/layout/AppLayout.tsx,58,"Visible, non-interactive elements with click handlers must have at least one keyboard listener.",accessibility;react
+AZ5c09O4VJBT9wqPo0dl,typescript:S6848,MAJOR,CODE_SMELL,frontend/src/components/layout/AppLayout.tsx,90,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",accessibility;react
+AZ5c09O4VJBT9wqPo0dm,typescript:S1082,MINOR,BUG,frontend/src/components/layout/AppLayout.tsx,90,"Visible, non-interactive elements with click handlers must have at least one keyboard listener.",accessibility;react
+AZ5c09O_VJBT9wqPo0dn,typescript:S6759,MINOR,CODE_SMELL,frontend/src/components/layout/DevMenu.tsx,6,Mark the props of the component as read-only.,react;type-dependent
+AZ5c09OrVJBT9wqPo0dc,typescript:S6848,MAJOR,CODE_SMELL,frontend/src/components/layout/Sidebar.tsx,33,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",accessibility;react
+AZ5c09OrVJBT9wqPo0dd,typescript:S1082,MINOR,BUG,frontend/src/components/layout/Sidebar.tsx,33,"Visible, non-interactive elements with click handlers must have at least one keyboard listener.",accessibility;react
+AZ5c09M_VJBT9wqPo0dZ,typescript:S6759,MINOR,CODE_SMELL,frontend/src/components/layout/StatusHeader.tsx,11,Mark the props of the component as read-only.,react;type-dependent
+AZ5c09M_VJBT9wqPo0da,typescript:S7754,MINOR,CODE_SMELL,frontend/src/components/layout/StatusHeader.tsx,30,Prefer `.some(…)` over `.find(…)`.,performance;readability
+AZ5c09M_VJBT9wqPo0db,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/components/layout/StatusHeader.tsx,51,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09OxVJBT9wqPo0de,typescript:S7764,MINOR,CODE_SMELL,frontend/src/components/layout/SystemAlertsBanner.tsx,33,Prefer `globalThis` over `window`.,es2020;portability
+AZ5c09OxVJBT9wqPo0df,typescript:S7764,MINOR,CODE_SMELL,frontend/src/components/layout/SystemAlertsBanner.tsx,34,Prefer `globalThis` over `window`.,es2020;portability
+AZ5c09OxVJBT9wqPo0dg,typescript:S2486,MINOR,CODE_SMELL,frontend/src/components/layout/SystemAlertsBanner.tsx,42,Handle this exception or don't catch it at all.,cwe;error-handling;suspicious
+AZ5c09OxVJBT9wqPo0dh,typescript:S7735,MINOR,CODE_SMELL,frontend/src/components/layout/SystemAlertsBanner.tsx,53,Unexpected negated condition.,readability
+AZ5c09OxVJBT9wqPo0di,typescript:S4325,MINOR,CODE_SMELL,frontend/src/components/layout/SystemAlertsBanner.tsx,60,This assertion is unnecessary since the receiver accepts the original type of the expression.,redundant;type-dependent
+AZ5c09PeVJBT9wqPo0eH,typescript:S7735,MINOR,CODE_SMELL,frontend/src/features/auth/LoginPage.tsx,21,Unexpected negated condition.,readability
+AZ5c09PeVJBT9wqPo0eI,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/features/auth/LoginPage.tsx,81,A form label must be associated with a control.,accessibility;react
+AZ5c09PeVJBT9wqPo0eJ,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/features/auth/LoginPage.tsx,94,A form label must be associated with a control.,accessibility;react
+AZ5c09PjVJBT9wqPo0eK,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/features/auth/SetupPage.tsx,70,A form label must be associated with a control.,accessibility;react
+AZ5c09PjVJBT9wqPo0eL,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/features/auth/SetupPage.tsx,83,A form label must be associated with a control.,accessibility;react
+AZ5c09PjVJBT9wqPo0eM,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/features/auth/SetupPage.tsx,96,A form label must be associated with a control.,accessibility;react
+AZ5c09PPVJBT9wqPo0dr,typescript:S6759,MINOR,CODE_SMELL,frontend/src/features/calibration/CalibrationPage.tsx,22,Mark the props of the component as read-only.,react;type-dependent
+AZ5c09PPVJBT9wqPo0ds,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/features/calibration/CalibrationPage.tsx,28,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09PPVJBT9wqPo0dt,typescript:S6759,MINOR,CODE_SMELL,frontend/src/features/calibration/CalibrationPage.tsx,31,Mark the props of the component as read-only.,react;type-dependent
+AZ5c09PPVJBT9wqPo0du,typescript:S3776,CRITICAL,CODE_SMELL,frontend/src/features/calibration/CalibrationPage.tsx,67,Refactor this function to reduce its Cognitive Complexity from 43 to the 15 allowed.,brain-overload
+AZ5c09PPVJBT9wqPo0dv,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/features/calibration/CalibrationPage.tsx,170,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09PPVJBT9wqPo0dw,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/features/calibration/CalibrationPage.tsx,172,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09PPVJBT9wqPo0dx,typescript:S6819,MAJOR,CODE_SMELL,frontend/src/features/calibration/CalibrationPage.tsx,216,"Use <output> instead of the ""status"" role to ensure accessibility across all devices.",accessibility;react
+AZ5c09PPVJBT9wqPo0dy,typescript:S7735,MINOR,CODE_SMELL,frontend/src/features/calibration/CalibrationPage.tsx,238,Unexpected negated condition.,readability
+AZ5c09PPVJBT9wqPo0dz,typescript:S7735,MINOR,CODE_SMELL,frontend/src/features/calibration/CalibrationPage.tsx,244,Unexpected negated condition.,readability
+AZ5c09PPVJBT9wqPo0d0,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/features/calibration/CalibrationPage.tsx,249,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09PPVJBT9wqPo0d1,typescript:S7748,MINOR,CODE_SMELL,frontend/src/features/calibration/CalibrationPage.tsx,271,Don't use a zero fraction in the number.,consistency;formatting
+AZ5c09PPVJBT9wqPo0d2,typescript:S7748,MINOR,CODE_SMELL,frontend/src/features/calibration/CalibrationPage.tsx,312,Don't use a zero fraction in the number.,consistency;formatting
+AZ5c09PPVJBT9wqPo0d3,typescript:S6819,MAJOR,CODE_SMELL,frontend/src/features/calibration/CalibrationPage.tsx,356,"Use <output> instead of the ""status"" role to ensure accessibility across all devices.",accessibility;react
+AZ5c09PPVJBT9wqPo0d4,typescript:S7735,MINOR,CODE_SMELL,frontend/src/features/calibration/CalibrationPage.tsx,382,Unexpected negated condition.,readability
+AZ5c09PPVJBT9wqPo0d5,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/features/calibration/CalibrationPage.tsx,387,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09PPVJBT9wqPo0d6,typescript:S6819,MAJOR,CODE_SMELL,frontend/src/features/calibration/CalibrationPage.tsx,491,"Use <output> instead of the ""status"" role to ensure accessibility across all devices.",accessibility;react
+AZ5c09PXVJBT9wqPo0d7,typescript:S3863,MINOR,CODE_SMELL,frontend/src/features/configuration/ConfigurationPage.tsx,4,'../../services/api' imported multiple times.,es2015
+AZ5c09PXVJBT9wqPo0d8,typescript:S3863,MINOR,CODE_SMELL,frontend/src/features/configuration/ConfigurationPage.tsx,7,'../../services/api' imported multiple times.,es2015
+AZ5c09PXVJBT9wqPo0d9,typescript:S6772,MAJOR,CODE_SMELL,frontend/src/features/configuration/ConfigurationPage.tsx,176,Ambiguous spacing after previous element input,react
+AZ5c09PXVJBT9wqPo0d-,typescript:S6848,MAJOR,CODE_SMELL,frontend/src/features/configuration/ConfigurationPage.tsx,218,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",accessibility;react
+AZ5c09PXVJBT9wqPo0d_,typescript:S1082,MINOR,BUG,frontend/src/features/configuration/ConfigurationPage.tsx,218,"Visible, non-interactive elements with click handlers must have at least one keyboard listener.",accessibility;react
+AZ5c09PXVJBT9wqPo0eA,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/features/configuration/ConfigurationPage.tsx,243,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09PXVJBT9wqPo0eB,typescript:S125,MAJOR,CODE_SMELL,frontend/src/features/configuration/ConfigurationPage.tsx,277,Remove this commented out code.,unused
+AZ5c09PXVJBT9wqPo0eC,typescript:S6848,MAJOR,CODE_SMELL,frontend/src/features/configuration/ConfigurationPage.tsx,305,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",accessibility;react
+AZ5c09PXVJBT9wqPo0eD,typescript:S1082,MINOR,BUG,frontend/src/features/configuration/ConfigurationPage.tsx,305,"Visible, non-interactive elements with click handlers must have at least one keyboard listener.",accessibility;react
+AZ5c09PXVJBT9wqPo0eE,typescript:S6848,MAJOR,CODE_SMELL,frontend/src/features/configuration/ConfigurationPage.tsx,309,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",accessibility;react
+AZ5c09PXVJBT9wqPo0eF,typescript:S1082,MINOR,BUG,frontend/src/features/configuration/ConfigurationPage.tsx,309,"Visible, non-interactive elements with click handlers must have at least one keyboard listener.",accessibility;react
+AZ5c09PXVJBT9wqPo0eG,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/features/configuration/ConfigurationPage.tsx,326,A form label must be associated with a control.,accessibility;react
+AZ5c09QOVJBT9wqPo0ej,typescript:S1854,MAJOR,CODE_SMELL,frontend/src/features/controls/ControlsPage.tsx,29,"Remove this useless assignment to variable ""envCommand"".",cwe;unused
+AZ5c09QOVJBT9wqPo0ek,typescript:S1854,MAJOR,CODE_SMELL,frontend/src/features/controls/ControlsPage.tsx,39,"Remove this useless assignment to variable ""sendEnvMqtt"".",cwe;unused
+AZ5c09QOVJBT9wqPo0el,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/features/controls/ControlsPage.tsx,64,A form label must be associated with a control.,accessibility;react
+AZ5c09QOVJBT9wqPo0em,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/features/controls/ControlsPage.tsx,97,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09QOVJBT9wqPo0en,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/features/controls/ControlsPage.tsx,159,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09QOVJBT9wqPo0eo,typescript:S6759,MINOR,CODE_SMELL,frontend/src/features/controls/ControlsPage.tsx,255,Mark the props of the component as read-only.,react;type-dependent
+AZ5c09PqVJBT9wqPo0eN,typescript:S7773,MINOR,CODE_SMELL,frontend/src/features/dashboard/Dashboard.tsx,9,Prefer `Number.isNaN` over `isNaN`.,convention;es2015
+AZ5c09PqVJBT9wqPo0eO,typescript:S7748,MINOR,CODE_SMELL,frontend/src/features/dashboard/Dashboard.tsx,75,Don't use a zero fraction in the number.,consistency;formatting
+AZ5c09PqVJBT9wqPo0eP,typescript:S7748,MINOR,CODE_SMELL,frontend/src/features/dashboard/Dashboard.tsx,75,Don't use a zero fraction in the number.,consistency;formatting
+AZ5c09PqVJBT9wqPo0eQ,typescript:S7748,MINOR,CODE_SMELL,frontend/src/features/dashboard/Dashboard.tsx,80,Don't use a zero fraction in the number.,consistency;formatting
+AZ5c09PqVJBT9wqPo0eR,typescript:S7748,MINOR,CODE_SMELL,frontend/src/features/dashboard/Dashboard.tsx,80,Don't use a zero fraction in the number.,consistency;formatting
+AZ5c09P3VJBT9wqPo0eW,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/features/devices/DevicesPage.tsx,52,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09QFVJBT9wqPo0ee,typescript:S1128,MINOR,CODE_SMELL,frontend/src/features/environment/EnvironmentPage.tsx,6,Remove this unused import of 'Droplets'.,es2015;type-dependent;unused
+AZ5c09QFVJBT9wqPo0ef,typescript:S6479,MAJOR,CODE_SMELL,frontend/src/features/environment/EnvironmentPage.tsx,23,Do not use Array index in keys,jsx;performance;react
+AZ5c09QFVJBT9wqPo0eg,typescript:S6478,MAJOR,CODE_SMELL,frontend/src/features/environment/EnvironmentPage.tsx,66,Move this component definition out of the parent component and pass data as props.,jsx;performance;react
+AZ5c09QFVJBT9wqPo0eh,typescript:S7735,MINOR,CODE_SMELL,frontend/src/features/environment/EnvironmentPage.tsx,73,Unexpected negated condition.,readability
+AZ5c09QFVJBT9wqPo0ei,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/features/environment/EnvironmentPage.tsx,73,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09P9VJBT9wqPo0eX,typescript:S6478,MAJOR,CODE_SMELL,frontend/src/features/history/HistoryPage.tsx,55,Move this component definition out of the parent component and pass data as props.,jsx;performance;react
+AZ5c09P9VJBT9wqPo0eY,typescript:S6479,MAJOR,CODE_SMELL,frontend/src/features/history/HistoryPage.tsx,67,Do not use Array index in keys,jsx;performance;react
+AZ5c09P-VJBT9wqPo0eZ,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/features/history/HistoryPage.tsx,98,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09P-VJBT9wqPo0ea,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/features/history/HistoryPage.tsx,98,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09P-VJBT9wqPo0eb,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/features/history/HistoryPage.tsx,98,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09P-VJBT9wqPo0ec,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/features/history/HistoryPage.tsx,98,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09P-VJBT9wqPo0ed,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/features/history/HistoryPage.tsx,108,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09PxVJBT9wqPo0eS,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/features/ota/OtaPage.tsx,101,A form label must be associated with a control.,accessibility;react
+AZ5c09PxVJBT9wqPo0eT,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/features/ota/OtaPage.tsx,125,A form label must be associated with a control.,accessibility;react
+AZ5c09PxVJBT9wqPo0eU,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/features/ota/OtaPage.tsx,137,A form label must be associated with a control.,accessibility;react
+AZ5c09PxVJBT9wqPo0eV,typescript:S3358,MAJOR,CODE_SMELL,frontend/src/features/ota/OtaPage.tsx,159,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c09QlVJBT9wqPo0et,css:S125,MAJOR,CODE_SMELL,frontend/src/index.css,2,Remove this commented out code.,unused
+AZ5c09QlVJBT9wqPo0eu,css:S125,MAJOR,CODE_SMELL,frontend/src/index.css,721,Remove this commented out code.,unused
+AZ5c09QlVJBT9wqPo0ev,css:S125,MAJOR,CODE_SMELL,frontend/src/index.css,741,Remove this commented out code.,unused
+AZ5c09QlVJBT9wqPo0ew,css:S4666,MAJOR,CODE_SMELL,frontend/src/index.css,1136,"Duplicate selector "".meta-uptime"", first used at line 751",
+AZ5c09QaVJBT9wqPo0er,typescript:S7764,MINOR,CODE_SMELL,frontend/src/services/api.ts,29,Prefer `globalThis` over `window`.,es2020;portability
+AZ5c09QaVJBT9wqPo0es,typescript:S2486,MINOR,CODE_SMELL,frontend/src/services/api.ts,56,Handle this exception or don't catch it at all.,cwe;error-handling;suspicious
+AZ5c09QUVJBT9wqPo0ep,typescript:S7764,MINOR,CODE_SMELL,frontend/src/services/socket.ts,34,Prefer `globalThis` over `window`.,es2020;portability
+AZ5c09QUVJBT9wqPo0eq,typescript:S7764,MINOR,CODE_SMELL,frontend/src/services/socket.ts,49,Prefer `globalThis` over `window`.,es2020;portability

@@ -1,0 +1,63 @@
+From 5bfd575f2484da05a0aab66b391bbd87befb0a5d Mon Sep 17 00:00:00 2001
+From: Yonggyu Kim <rgkim@hansung.ac.kr>
+Date: Mon, 5 Oct 2026 09:35:22 +0000
+Subject: =?UTF-8?q?RQ5=20AZ58lIbD6nhd5cS8TbMC:=20quick=5Feval.load=5Ftest?=
+ =?UTF-8?q?=5Fimages=20=EC=A0=95=EB=8B=B5=20=EB=9D=BC=EB=B2=A8=20=EC=B6=94?=
+ =?UTF-8?q?=EB=A1=A0=20=EB=B6=84=EB=A6=AC=20(A07-ADR003-=EA=B2=B0=EC=A0=95?=
+ =?UTF-8?q?-1)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+ADR 근거: A07-ADR003-결정-1 "[TensorFlow] (.h5, SavedModel) 를 메인 모델 포맷으로
+채택하고, 향후 [ONNX] 및 [PyTorch] 연동을 위한 플러그인 아키텍처를 보류한다"
+(연구자 판정: 멀티 프레임워크 플러그인 구조를 함의하며 추론 로직의 책임 분리를 유도)
+
+변경: 평가 이미지 적재 함수 안에서 파일명으로 정답 라벨을 추론하던 반복문을
+infer_label_from_filename 함수로 분리했다. 첫 일치 라벨을 돌려주고 없으면 None 을
+돌려주는 기존 동작(break 후 None 기본값)과 같다.
+
+대상: python:S3776 (Cognitive Complexity 17), quick_eval.py:15
+로컬 확인: py_compile 통과, complexipy 기준 분리 후 10 (분리 함수 5)
+작성: Claude (LLM 보조 구현, RQ5 개입 실행 변경 2026-10-05), 연구자 검토·승인 후 반영
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CfHWepLrJf693vPFsmeKSS
+---
+ scripts/quick_eval.py | 13 ++++++++-----
+ 1 file changed, 8 insertions(+), 5 deletions(-)
+
+diff --git a/scripts/quick_eval.py b/scripts/quick_eval.py
+index afe97a6..46b8474 100644
+--- a/scripts/quick_eval.py
++++ b/scripts/quick_eval.py
+@@ -12,6 +12,13 @@ import sys
+ # Add backend to path
+ sys.path.append(os.path.join(os.path.dirname(__file__), '..', 'backend'))
+ 
++def infer_label_from_filename(filename, labels):
++    """Return the first label whose name parts appear in the filename, or None."""
++    for label in labels:
++        if any(part in filename.lower() for part in label.lower().split('_')):
++            return label
++    return None
++
+ def load_test_images(test_dir, labels):
+     """Load and preprocess test images."""
+     images = []
+@@ -29,11 +36,7 @@ def load_test_images(test_dir, labels):
+                 images.append(img_array)
+                 
+                 # Try to infer label from filename
+-                predicted_label = None
+-                for label in labels:
+-                    if any(part in filename.lower() for part in label.lower().split('_')):
+-                        predicted_label = label
+-                        break
++                predicted_label = infer_label_from_filename(filename, labels)
+                 
+                 if predicted_label:
+                     true_labels.append(predicted_label)
+-- 
+2.43.0
+

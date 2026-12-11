@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>의사결정 통제형 SQA 데모</title>
+<link rel="stylesheet" href="/static/app.css">
+<link rel="stylesheet" href="/static/flow.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="title">의사결정 통제형 SQA <span class="sub">구현 데모</span></div>
+    <div class="caption">소규모 개발 조직을 위한 오픈소스 LLM 기반 의사결정 통제형 소프트웨어 품질 보증 체계</div>
+  </div>
+  <div class="status" id="status">
+    <span class="chip" id="st-host">호스트 확인 중</span>
+    <span class="chip" id="st-gpu">GPU</span>
+    <span class="chip" id="st-ollama">Ollama</span>
+    <span class="chip" id="st-net">외부 연결</span>
+    <span class="chip" id="st-engine">엔진</span>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button role="tab" data-tab="0" class="on"><b>1</b> 파이프라인 실행</button>
+  <button role="tab" data-tab="4"><b>2</b> GitHub 폐쇄 루프</button>
+  <span class="tabsep" title="실험 근거 (논문 기록값 재계산)">참조</span>
+  <button role="tab" data-tab="1" class="ref"><b>참조1</b> 평가 의존성</button>
+  <button role="tab" data-tab="2" class="ref"><b>참조2</b> 통제 콘솔</button>
+  <button role="tab" data-tab="3" class="ref"><b>참조3</b> 정적 분석 정렬</button>
+  <span class="spacer"></span>
+  <span class="hint">단축키 1·2 (실행) · 3·4·5 (참조) · 논문 수치와 다른 값은 '데모 실측' 라벨로 구분</span>
+</nav>
+
+<!-- ───────────── 탭 0 ───────────── -->
+<section class="tab on" id="tab0">
+  <div class="lead">
+    <h2>문서 1건이 운영 파이프라인 7단계를 끝까지 통과하는가</h2>
+    <span class="ref">그림 5-2 · 제5장 제1·2절</span>
+  </div>
+  <div class="flow" id="t0-flow" data-pfx="t0">
+    <aside class="rail">
+      <div class="railtitle">진행 단계</div>
+      <ol class="stepper" id="t0-steps"></ol>
+      <div class="metrics" id="t0-metrics"></div>
+      <button class="mini flowall" type="button">모두 펼치기</button>
+    </aside>
+    <div class="flowmain">
+    <section class="card stage prep open" id="t0-s0" data-n="0">
+      <header class="stagehead"><span class="snum">준비</span><h3>입력 문서와 실행 조건 <small>문서, 생성 모델, 실행 방식을 정하고 실행한다</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+  <div class="controls">
+    <label>입력 문서
+      <select id="t0-doc"></select>
+    </label>
+    <button id="t0-new" title="원 시스템(2_CODE)의 PDF→이미지·텍스트 추출→개념도 분류 파이프라인으로 새 문서를 넣는다">+ 새 PDF 입력</button>
+    <button id="t0-adrnew" title="이미 만들어진 ADR(어떤 LLM·사람이 작성했든)을 생성 없이 관문으로 검증한다">+ ADR 파일 검증</button>
+    <label id="t0-model-l"><span id="t0-model-lt">기본 생성 모델 M_default</span>
+      <select id="t0-model"><option value="qwen">Qwen (주 분석)</option><option value="gemma">Gemma</option><option value="ministral">Ministral</option></select>
+    </label>
+    <label id="t0-k-l">회전 k (D₁ = 반복 k)
+      <select id="t0-k"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+    </label>
+    <label id="t0-basis-l" hidden>판정 기준
+      <select id="t0-basis"><option value="raw">원문 그대로 (논문 계측기 · 형식 포함)</option><option value="norm">형식 정규화본 (내용 중심)</option></select>
+    </label>
+    <div class="seg" id="t0-mode">
+      <button data-mode="live" class="on" title="Ollama 로 실제 생성">LIVE 생성</button>
+      <button data-mode="pool" title="생성 단계만 실험 풀 기록에서 읽고 나머지는 실시간 계산">실험 풀 재생</button>
+    </div>
+    <button class="primary" id="t0-run">실행</button>
+    <button id="t0-stop" disabled>중단</button>
+    <label class="grow">저장된 실행 기록
+      <select id="t0-runs"><option value="">— 선택하면 기록을 재생 —</option></select>
+    </label>
+  </div>
+  <div class="modenote" id="t0-modenote"></div>
+  <div class="card" id="t0-adrbox" hidden>
+    <div class="trace-head"><h3>ADR 문서 검증 <small>생성 없이, 이미 만들어진 ADR 1건의 의사결정 기록을 같은 관문(신호·규칙·검토)으로 판정 — 코드 대조는 탭 2</small></h3>
+      <div class="controls tight"><button id="t0-adr-close" class="mini">닫기</button></div></div>
+    <div class="controls">
+      <label>ADR 파일 (.md·.txt) <input type="file" id="t0-adrfile" accept=".md,.markdown,.txt"></label>
+      <label class="grow">출처 (선택 · 기록용) <input type="text" id="t0-adrorigin" placeholder="예: GPT-5 생성 / Claude 생성 / 팀 회의 합의본"></label>
+      <button class="primary" id="t0-adrup">올리기</button>
+    </div>
+    <div class="small">형식은 자유입니다(논문 템플릿 · Nygard · MADR · 굵은 라벨). 다만 계측기 Q(5요소)·S 는 논문 템플릿을 전제하므로, 다른 형식은 기존 절을 템플릿 표 행으로 <b>옮기기만</b> 한 ‘형식 정규화본’을 함께 계측해 형식 미준수와 내용 미달을 나눠 보여 줍니다(내용은 만들어 넣지 않음).
+      τ 는 위 ‘τ 작동점 계열’의 논문 τ* 를 외삽 적용하고, V(불안정성)는 단일 문서에 정의되지 않아 쓰지 않습니다.</div>
+    <div id="t0-adrlog" class="small"></div>
+    <div id="t0-adrlist"></div>
+  </div>
+  <div class="card" id="t0-intake" hidden>
+    <div class="trace-head"><h3>새 PDF 입력 <small>원 시스템 2_CODE 입력 파이프라인 그대로 — PDF → 이미지·텍스트 추출 → 개념도 분류 → 개념도 선택</small></h3>
+      <div class="controls tight"><button id="t0-intake-close" class="mini">닫기</button></div></div>
+    <div class="controls" id="t0-intake-ctl">
+      <label>PDF 파일 <input type="file" id="t0-pdf" accept="application/pdf"></label>
+      <label class="chk"><span>분류</span><span class="row"><input type="checkbox" id="t0-cls" checked> ConvNeXt + 비전 LLM 개념도 분류 (이미지당 수십 초)</span></label>
+      <label class="chk"><span>추출 방식</span><span class="row"><input type="checkbox" id="t0-scan"> 스캔 PDF (페이지 렌더링·윤곽 검출)</span></label>
+      <button class="primary" id="t0-ingest">추출·분류 시작</button>
+      <button id="t0-ingest-stop" disabled>중단</button>
+    </div>
+    <div class="small" id="t0-intake-st"></div>
+    <div id="t0-intake-log" class="small"></div>
+    <div id="t0-intake-imgs" class="thumbs"></div>
+  </div>
+
+      </div>
+    </section>
+    <section class="card stage" id="t0-s1" data-n="1">
+      <header class="stagehead"><span class="snum">1</span><h3>입력 수집 <small>설계 문서와 시스템 개념도</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+        <div id="t0-input" class="muted">실행하면 입력 문서와 개념도가 표시됩니다.</div>
+      </div>
+    </section>
+    <section class="card stage" id="t0-s2" data-n="2">
+      <header class="stagehead"><span class="snum">2</span><h3>컨텍스트 구성 <small>벡터 검색과 BM25 검색으로 프롬프트를 만든다</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+        <div id="t0-ctxbox" class="muted">실행하면 검색 컨텍스트가 표시됩니다.</div>
+      </div>
+    </section>
+    <div class="loopgroup"><div class="looplabel">통제 루프 <small>신호가 미달하면 3단계와 4단계를 상한 안에서 반복한다</small><span class="loopcnt" id="t0-loop"></span></div>
+    <section class="card stage" id="t0-s3" data-n="3">
+      <header class="stagehead"><span class="snum">3</span><h3>후보 생성 <small>로컬 LLM이 ADR 후보를 만든다</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+      <div class="genbar"><div class="ctabs" id="t0-ctabs"></div>
+        <div class="genctl"><div class="seg mini genview"><button data-v="md" class="on" title="마크다운 렌더링">MD 보기</button><button data-v="raw" title="모델 출력 원문">원문</button></div><button class="mini genbig" title="출력 영역 크게/작게">크게 ⤢</button></div></div>
+      <div class="gen md" id="t0-gen"></div>
+      <div class="genmeta" id="t0-genmeta"></div>
+      </div>
+    </section>
+    <section class="card stage" id="t0-s4" data-n="4">
+      <header class="stagehead"><span class="snum">4</span><h3 id="t0-sig-h">신호 계측·분기 <small>4단계 · PQADC</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+        <div id="t0-signals" class="muted">후보가 생성될 때마다 Q·S·C·hard 와 수용 조건 Acc(D)를 계산합니다.</div>
+        <ol class="declog" id="t0-declog"></ol>
+      </div>
+    </section>
+    </div>
+    <section class="card stage" id="t0-s5" data-n="5">
+      <header class="stagehead"><span class="snum">5</span><h3>의미 검증 <small>규칙 세트 v1.0</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+        <div id="t0-sem" class="muted">채택 후보에 적용된 규칙과 위반 근거가 표시됩니다.</div>
+      </div>
+    </section>
+    <section class="card stage" id="t0-s6" data-n="6">
+      <header class="stagehead"><span class="snum">6</span><h3>검토 큐 <small>사람이 승인하거나 반려한다</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+        <div id="t0-queue" class="muted">분기 결과가 검토 큐로 들어오면 승인/반려할 수 있습니다.</div>
+      </div>
+    </section>
+    <section class="card stage" id="t0-s7" data-n="7">
+      <header class="stagehead"><span class="snum">7</span><h3>확정 <small>채택된 ADR과 판정 기록을 저장한다</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+        <div id="t0-saved" class="muted">검토가 끝나면 저장 위치와 파일이 표시됩니다.</div>
+      </div>
+    </section>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── 탭 1 ───────────── -->
+<section class="tab" id="tab1">
+  <div class="lead">
+    <h2>같은 산출물이라도 평가 기준(레퍼런스)을 바꾸면 모델 순위가 바뀐다</h2>
+    <span class="ref">표 3-2 · 제3장 제2절</span>
+  </div>
+  <div class="controls">
+    <label>문서 <select id="t1-doc"></select></label>
+    <span class="muted" id="t1-docnote"></span>
+  </div>
+  <div class="grid2 r12">
+    <div class="card">
+      <h3>레퍼런스별 모델 점수 <small id="t1-sub">점 = 반복 5회, 굵은 점·선 = 평균</small></h3>
+      <div id="t1-chart"></div>
+      <div class="legend" id="t1-legend"></div>
+      <p class="src" id="t1-src">자료: RQ2 생성 풀(65문서 × 3모델 × 5반복)을 레퍼런스 5종으로 채점한 Overall Score (3_RESULT/rq2_scores)</p>
+    </div>
+    <div class="card">
+      <h3>점수 분산의 출처 <small>논문 기록값 · 표 3-2</small></h3>
+      <div id="t1-eta"></div>
+      <div id="t1-ranks"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── 탭 2 ───────────── -->
+<section class="tab" id="tab2">
+  <div class="lead">
+    <h2>통제는 채택 결과를 바꾸고, 작동점은 ±20%에서 흔들리지 않는다</h2>
+    <span class="ref">표 4-3 · 그림 4-3 · 제3장 제4절 3항 · 제4장 제2절</span>
+  </div>
+  <div class="grid-console">
+    <div class="card">
+      <h3>임계값 <small>±20% 격자 (논문 민감도 분석 범위)</small></h3>
+      <label>기본 생성 모델 M_default
+        <select id="t2-model"><option value="qwen">Qwen (주 분석)</option><option value="gemma">Gemma</option><option value="ministral">Ministral</option></select>
+      </label>
+      <div class="slider"><span>τ_S 배율</span><input type="range" id="t2-ms" min="0.8" max="1.2" step="0.05" value="0.8"><output id="t2-ms-o"></output></div>
+      <div class="slider"><span>τ_V 배율</span><input type="range" id="t2-mv" min="0.8" max="1.2" step="0.05" value="1.2"><output id="t2-mv-o"></output></div>
+      <label>비용–품질 교환율 λ
+        <select id="t2-lam"><option>10</option><option selected>20</option><option>50</option></select>
+      </label>
+      <button id="t2-reset">τ* 작동점으로 (τ_S −20%, τ_V +20%)</button>
+      <div id="t2-tau" class="taubox"></div>
+    </div>
+    <div class="card">
+      <h3>경로 분포 <small>325회 재생 (65문서 × 회전 5)</small></h3>
+      <div id="t2-paths"></div>
+      <h3 class="mt">구성 비교 <small>B1 무통제 · B2 전수 앙상블 · T PQADC</small></h3>
+      <div id="t2-table"></div>
+    </div>
+    <div class="card">
+      <h3>비용–품질손실 평면 <small>τ_S × τ_V 9격자</small></h3>
+      <div id="t2-plane"></div>
+      <div id="t2-planenote" class="small"></div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>문서별 CV 분포 <small>점 = 문서 65건, 세로선 = 중앙값</small></h3>
+    <div id="t2-strip"></div>
+  </div>
+  <div class="card">
+    <div class="trace-head">
+      <h3>결정 궤적 <small>채택된 후보와 기각된 후보를 함께 보여 준다</small></h3>
+      <div class="controls tight">
+        <div class="seg" id="t2-pool"><button data-pool="rq5" class="on">RQ5 풀 (사례 연구)</button><button data-pool="rq2">RQ2 풀</button><button data-pool="run" title="탭 1 에서 LIVE 로 실행한 기록 (신규 PDF 포함)">탭 1 실행</button></div>
+        <select id="t2-tdoc"></select>
+        <select id="t2-tk" title="회전 k"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+      </div>
+    </div>
+    <div id="t2-trace"></div>
+  </div>
+</section>
+
+<!-- ───────────── 탭 3 ───────────── -->
+<section class="tab" id="tab3">
+  <div class="lead">
+    <h2>ADR 결정은 정적 분석 규칙·이슈와 어디까지 대응하는가 — 여기까지 되고 여기부터는 안 된다</h2>
+    <span class="ref">제5장 제4~8절 · 제6장 제3절 · 한계 진단</span>
+    <span class="small">B+C = SonarCloud 심각도 BLOCKER+CRITICAL 이슈 수 (논문 표 5-9 주와 같은 정의)</span>
+  </div>
+  <div class="grid2 r12">
+    <div class="card">
+      <h3>ADR–정적 분석 정렬 <small>ADR 50항목 · 프로젝트 10개 · 2026-07 스냅숏</small></h3>
+      <div id="t3-tiles" class="tiles"></div>
+      <div id="t3-projects"></div>
+    </div>
+    <div class="card">
+      <h3>사슬 뷰 <small>ADR 항목 → 후보 규칙 → Sonar 이슈 → 컴포넌트 중첩</small></h3>
+      <div id="t3-chain" class="muted">왼쪽에서 ADR 항목을 고르세요. IM 항목은 굵게 표시됩니다.</div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>신호 진단과 한계 <small>숨기지 않는다</small></h3>
+    <div id="t3-diag" class="diag"></div>
+  </div>
+</section>
+
+<!-- ───────────── 탭 4 ───────────── -->
+<section class="tab" id="tab4">
+  <div class="lead">
+    <h2>GitHub 저장소에서 ADR을 만들고, 판정한 처방이 SonarCloud에서 코드 개선으로 확인되는가</h2>
+    <span class="ref">제5장 제9절 · 표 5-16·5-17·5-18 · 부록 7</span>
+    <span class="small">B+C = SonarCloud 심각도 BLOCKER+CRITICAL 이슈 수 (논문 표 5-9 주와 같은 정의)</span>
+  </div>
+  <div class="flow" id="t4-flow" data-pfx="t4">
+    <aside class="rail">
+      <div class="railtitle">진행 단계</div>
+      <ol class="stepper" id="t4-steps"></ol>
+      <button class="mini flowall" type="button">모두 펼치기</button>
+    </aside>
+    <div class="flowmain">
+    <section class="card stage prep open" id="t4-sA" data-n="-1">
+      <header class="stagehead"><span class="snum">개요</span><h3>실험 기록 요약과 프로젝트 연계표 <small>RQ5 결과와 RQ3 샘플 10개의 G1~G7 진행</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+  <div class="card" id="t4-summary">
+    <h3>RQ5 기록 결과 요약 <small>통제 적용 구성(T)이 ADR 근거로 수행한 최소 수정 · 사전 등록 대상 · 아래에서 프로젝트별 과정을 재생하고 라이브로 재현한다</small></h3>
+    <div id="t4-loop"></div>
+  </div>
+  <div class="card" id="t4-linkage">
+    <h3>프로젝트 연계표 <small>RQ3 샘플 10개 × G1~G7 · 실험 기록 기준 · 행을 누르면 아래에서 그 프로젝트의 과정을 재생한다</small></h3>
+    <div id="t4-link"></div>
+  </div>
+  <div class="projcards" id="t4-cards"></div>
+      </div>
+    </section>
+    <section class="card stage prep open" id="t4-s0" data-n="0">
+      <header class="stagehead"><span class="snum">준비</span><h3>프로젝트와 실행 조건 <small>프로젝트, 생성 방식, 코드 개선 방식을 정하고 실행한다</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+  <div class="controls">
+    <label>프로젝트 (RQ3 샘플 10개 · RQ5 사례 3개)
+      <select id="t4-proj"></select>
+    </label>
+    <div class="seg" id="t4-mode">
+      <button data-mode="live" title="GitHub README로 지금 생성 (Ollama)">LIVE 생성</button>
+      <button data-mode="pool" class="on" title="생성 단계만 RQ5 생성 풀 기록을 읽음">실험 기록 재생</button>
+    </div>
+    <label class="chk" id="t4-adrsrc-wrap" hidden><span>ADR 출처 (새 저장소)</span>
+      <span class="seg" id="t4-adrsrc"><button data-src="gen" class="on" title="README 로 ADR 을 생성해 통제·선택(모드 A)">README 생성</button><button data-src="input" title="합의된 ADR 파일을 입력 — 생성·통제 분기 없이 정렬·처방·개입(모드 B)">입력 ADR</button></span></label>
+    <label class="chk"><span>온라인 확인</span><span class="row"><input type="checkbox" id="t4-online" checked> GitHub·SonarCloud 공개 API</span></label>
+    <label class="chk"><span>코드 개선 (G6·G7)</span>
+      <span class="seg" id="t4-fix"><button data-fix="record" class="on" title="실험 커밋·분석 이력을 조회">기록 확인</button><button data-fix="live" title="데모 저장소에 실제 푸시 → SonarCloud 재분석">라이브 실행</button></span></label>
+    <button class="primary" id="t4-run">실행</button>
+    <button id="t4-stop" disabled>중단</button>
+    <label class="grow">저장된 실행 기록
+      <select id="t4-runs"><option value="">— 선택하면 기록을 재생 —</option></select>
+    </label>
+  </div>
+  <div class="modenote" id="t4-modenote"></div>
+  <div class="card livebox" id="t4-live" hidden>
+    <div class="trace-head"><h3>라이브 준비 상태 <small>시연 전용 저장소 · SonarCloud 별도 프로젝트 · 논문 근거 저장소는 건드리지 않음</small></h3>
+      <div class="controls tight"><button id="t4-live-check" class="mini">상태 확인</button><button id="t4-live-restore" class="mini" disabled>원상 복구</button></div></div>
+    <div id="t4-live-steps" class="small" style="margin:0"></div>
+  </div>
+
+  <div class="card" id="t4-newbox">
+    <div class="trace-head"><h3>새 저장소 등록 <small>GitHub 주소 → 수집·시연용 사본(포크)·SonarCloud CI 분석 등록 → G1~G7 · 합의된 ADR 파일이 있으면 입력 ADR 로 적정성 검증 (데모 실측 · 논문 수치와 무관)</small></h3>
+      <div class="controls tight"><button id="t4-new-toggle" class="mini">펼치기</button></div></div>
+    <div id="t4-newpanel" hidden>
+      <div class="controls">
+        <label class="grow">GitHub 저장소 주소 <input type="text" id="t4-new-url" placeholder="https://github.com/owner/repo"></label>
+        <label class="chk"><span>SonarCloud</span><span class="row"><input type="checkbox" id="t4-new-setup" checked> 포크·분석 자동 등록</span></label>
+        <button class="primary" id="t4-new-add">등록</button>
+        <button id="t4-new-stop" disabled>중단</button>
+      </div>
+      <div class="small" id="t4-new-st"></div>
+      <div id="t4-new-log" class="small declog-box"></div>
+      <div id="t4-new-list"></div>
+      <input type="file" id="t4-adr-file" accept=".md,.markdown,.txt" hidden>
+    </div>
+  </div>
+      </div>
+    </section>
+    <section class="card stage" id="t4-s1" data-n="1">
+      <header class="stagehead"><span class="snum">G1</span><h3>GitHub 수집 <small>README를 받아 실험 입력과 대조한다</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+        <div id="t4-repo" class="muted">실행하면 GitHub에서 README를 받아 실험 입력(2026-07 수집본)과 대조합니다.</div>
+      </div>
+    </section>
+    <div class="loopgroup"><div class="looplabel">통제 루프 <small>신호가 미달하면 G2와 G3을 상한 안에서 반복한다</small></div>
+    <section class="card stage" id="t4-s2" data-n="2">
+      <header class="stagehead"><span class="snum">G2</span><h3>ADR 생성 <small>RQ5 생성 스크립트의 프롬프트·seed 그대로</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+      <div class="genbar"><div class="ctabs" id="t4-ctabs"></div>
+        <div class="genctl"><div class="seg mini genview"><button data-v="md" class="on" title="마크다운 렌더링">MD 보기</button><button data-v="raw" title="모델 출력 원문">원문</button></div><button class="mini genbig" title="출력 영역 크게/작게">크게 ⤢</button></div></div>
+      <div class="gen md" id="t4-gen"></div>
+      <div class="genmeta" id="t4-genmeta"></div>
+      </div>
+    </section>
+    <section class="card stage" id="t4-s3" data-n="3">
+      <header class="stagehead"><span class="snum">G3</span><h3>신호 계측·분기 <small>PQADC · RQ5 임계값</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+        <div id="t4-signals" class="muted">후보마다 Q·S·C·hard 와 Acc(D)를 계산합니다 (W_ref 849, D₁ = 반복 1).</div>
+        <ol class="declog" id="t4-declog"></ol>
+      </div>
+    </section>
+    </div>
+    <section class="card stage" id="t4-s4" data-n="4">
+      <header class="stagehead"><span class="snum">G4</span><h3>의미 검증 <small>규칙 세트 v1.0</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+        <div id="t4-sem" class="muted">채택 ADR에 적용된 규칙과 근거가 표시됩니다.</div>
+      </div>
+    </section>
+    <section class="card stage" id="t4-s5" data-n="5">
+      <header class="stagehead"><span class="snum">G5</span><h3>정렬·처방 판정 <small>RQ3a 매핑 → 사전 등록 이슈 → 블라인드 판정 P0~P3</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+        <div id="t4-align" class="muted">채택 ADR이 정해지면 대상 이슈와 연구자 판정, 개입 근거 문장을 대조합니다.</div>
+        <div id="t4-queue"></div>
+      </div>
+    </section>
+    <section class="card stage" id="t4-s6" data-n="6">
+      <header class="stagehead"><span class="snum">G6</span><h3>GitHub 코드 개선 <small>처방 근거 커밋 (사전 등록 issue key · ADR 결정 문장 인용)</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+        <div id="t4-commits" class="muted">처방 승인 후 개입 커밋을 GitHub에서 확인합니다.</div>
+      </div>
+    </section>
+    <section class="card stage" id="t4-s7" data-n="7">
+      <header class="stagehead"><span class="snum">G7</span><h3>SonarCloud 확인 <small>기준선 → 개입 → 되돌림 분석 이력 · 이슈 상태</small></h3><span class="ssum"></span><span class="stog" aria-hidden="true"></span></header>
+      <div class="stagebody">
+        <div id="t4-sonar" class="muted">개입 전후 분석에서 대상 이슈와 BLOCKER·CRITICAL 이 어떻게 바뀌었는지 확인합니다.</div>
+        <div class="small" id="t4-netlog"></div>
+      </div>
+    </section>
+    </div>
+  </div>
+</section>
+
+<div id="tip" class="tip" hidden></div>
+<script src="/static/app.js"></script>
+<script src="/static/flow.js"></script>
+</body>
+</html>

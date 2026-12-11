@@ -1,0 +1,16 @@
+﻿file,C,hard_violation,n_applicable,n_valid,violated_ids
+HomeBlaze_r1_qwen_ADR.md,0.6667,False,3,2,E02
+HomeBlaze_r2_qwen_ADR.md,0.75,False,4,3,E02
+HomeBlaze_r3_qwen_ADR.md,0.5,False,6,3,E05;E06;R03
+HomeBlaze_r4_qwen_ADR.md,0.8,False,5,4,R01
+HomeBlaze_r5_qwen_ADR.md,0.6667,False,3,2,E02
+Plant-Disease-Detection_r1_qwen_ADR.md,0.6667,False,3,2,E06
+Plant-Disease-Detection_r2_qwen_ADR.md,0.5,False,2,1,E02
+Plant-Disease-Detection_r3_qwen_ADR.md,1.0,False,2,2,
+Plant-Disease-Detection_r4_qwen_ADR.md,0.0,False,2,0,E02;E06
+Plant-Disease-Detection_r5_qwen_ADR.md,0.3333,False,3,1,E02;E06
+Smart-Farm-moxer_r1_qwen_ADR.md,1.0,False,4,4,
+Smart-Farm-moxer_r2_qwen_ADR.md,0.8,False,5,4,E06
+Smart-Farm-moxer_r3_qwen_ADR.md,0.8333,False,6,5,E03
+Smart-Farm-moxer_r4_qwen_ADR.md,1.0,False,3,3,
+Smart-Farm-moxer_r5_qwen_ADR.md,1.0,False,3,3,

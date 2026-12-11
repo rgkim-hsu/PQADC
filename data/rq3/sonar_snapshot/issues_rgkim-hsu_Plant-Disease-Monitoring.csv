@@ -1,0 +1,14 @@
+﻿key,rule,severity,type,component,line,message,tags
+AZ571crBDJcDccZn5JbG,python:S8572,MAJOR,CODE_SMELL,backend/app.py,67,"Use ""logging.exception()"" instead.",exception;logging
+AZ571crBDJcDccZn5JbF,python:S5122,MAJOR,VULNERABILITY,backend/app.py,9,Make sure this permissive CORS policy is safe here.,cwe;django;flask;former-hotspot
+AZ571cq1DJcDccZn5Ja6,javascript:S6754,MINOR,CODE_SMELL,frontend/src/components/FileUploader.jsx,7,useState call is not destructured into value + setter pair,react
+AZ571cq1DJcDccZn5Ja7,javascript:S7764,MINOR,CODE_SMELL,frontend/src/components/FileUploader.jsx,32,Prefer `globalThis` over `window`.,es2020;portability
+AZ571cq1DJcDccZn5Ja8,javascript:S7762,MAJOR,CODE_SMELL,frontend/src/components/FileUploader.jsx,33,Prefer `childNode.remove()` over `parentNode.removeChild(childNode)`.,dom;javascript;modernize
+AZ571cq1DJcDccZn5Ja-,javascript:S1082,MINOR,BUG,frontend/src/components/FileUploader.jsx,79,"Visible, non-interactive elements with click handlers must have at least one keyboard listener.",accessibility;react
+AZ571cq1DJcDccZn5Ja9,javascript:S6848,MAJOR,CODE_SMELL,frontend/src/components/FileUploader.jsx,79,"Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",accessibility;react
+AZ571cq1DJcDccZn5Ja_,javascript:S6847,MAJOR,CODE_SMELL,frontend/src/components/FileUploader.jsx,83,Non-interactive elements should not be assigned mouse or keyboard event listeners.,accessibility;react
+AZ571cq1DJcDccZn5JbA,javascript:S1082,MINOR,BUG,frontend/src/components/FileUploader.jsx,83,"Visible, non-interactive elements with click handlers must have at least one keyboard listener.",accessibility;react
+AZ571cq1DJcDccZn5JbB,javascript:S6847,MAJOR,CODE_SMELL,frontend/src/components/FileUploader.jsx,85,Non-interactive elements should not be assigned mouse or keyboard event listeners.,accessibility;react
+AZ571cq1DJcDccZn5JbC,javascript:S1082,MINOR,BUG,frontend/src/components/FileUploader.jsx,85,"Visible, non-interactive elements with click handlers must have at least one keyboard listener.",accessibility;react
+AZ571cnmDJcDccZn5Ja5,javascript:S7732,MINOR,CODE_SMELL,frontend/src/reportWebVitals.js,2,Avoid using `instanceof` for type checking as it can lead to unreliable results.,cross-browser
+AZ571cq7DJcDccZn5JbD,python:S1192,CRITICAL,CODE_SMELL,backend/preprocess/add_image_label_to_csv.py,6,Define a constant instead of duplicating this literal 'Disease Type' 5 times.,design

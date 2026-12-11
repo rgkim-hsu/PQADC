@@ -1,0 +1,473 @@
+{
+ "_note": "논문 현행 기준본(박사학위논문(초안)_분량감축_20261009) 표에서 옮긴 값. 화면의 '논문 기록값' 배지와 tests/test_thesis_numbers.py 대조 기준으로만 쓴다. 수치 변경 금지. 2026-11-18 정정: 표 4-6 hard 잔존율 V0 0.92→0.62, 평균 C 0.953/0.851→0.951/0.853(파일 대응 오류), 준거 타당도 ρ 0.429→0.335와 게이트 채택률 76.2/88.9→76.5/84.6(평정 패킷 대응 오류, 프로토콜 정의 재계산). 논문 20261118(13차) 기준.",
+ "table_3_1": {
+  "caption": "표 3-2 RQ1 실증 결과 요약 (문서 65건 × 레퍼런스 5종 × 모델 3종, 975개 평가쌍)",
+  "icc_single": 0.446,
+  "icc_k": 0.801,
+  "weight_spearman": "0.987~1.000",
+  "eta2_reference": 0.282,
+  "eta2_model": 0.246,
+  "eta2_interaction": 0.082,
+  "friedman_chi2": 92.215,
+  "kendall_w": 0.709,
+  "family_bias_raw": 0.053,
+  "family_bias_residual": "+0.007~+0.028",
+  "r2_two_signal": 0.673,
+  "r2_two_signal_loocv": 0.604,
+  "r2_ref_free": 0.76,
+  "r2_ref_free_loocv": 0.688
+ },
+ "table_4_6": {
+  "caption": "표 4-3 구성별 분산·최악 사례·비용 비교 (M_default=Qwen 주 분석, τ* 작동점)",
+  "mean_q": {
+   "B1": 0.5542,
+   "B2": 0.5573,
+   "T": 0.5592
+  },
+  "cv_pct": {
+   "B1": 6.68,
+   "B2": 2.59,
+   "T": 4.59
+  },
+  "q10": {
+   "B1": 0.484,
+   "B2": 0.532,
+   "T": 0.5
+  },
+  "q_min": {
+   "B1": 0.4985,
+   "B2": 0.5388,
+   "T": 0.5298
+  },
+  "calls": {
+   "B1": 1.0,
+   "B2": 3.0,
+   "T": 1.63
+  },
+  "rates_pct": {
+   "retry": 26.8,
+   "ensemble": 7.7,
+   "escalate": 0.92,
+   "accept": 64.6
+  },
+  "path_counts": {
+   "accept": 210,
+   "retry": 87,
+   "retry1": 73,
+   "retry2": 14,
+   "ensemble": 25,
+   "escalate": 3
+  },
+  "total_calls": 530,
+  "tau_star": {
+   "qwen": {
+    "tau_S": 0.78,
+    "tau_V": 0.07
+   },
+   "gemma": {
+    "tau_S": 0.8,
+    "tau_V": 0.02
+   },
+   "ministral": {
+    "tau_S": 0.76,
+    "tau_V": 0.037
+   }
+  },
+  "gemma_calls": 1.54,
+  "knee": {
+   "mult_S": 0.8,
+   "mult_V": 1.2,
+   "lambdas": [
+    10,
+    20,
+    50
+   ]
+  },
+  "grid_spearman": 1.0,
+  "cost_saving_pct": 45.7
+ },
+ "table_5_4": {
+  "caption": "표 4-6 의미 검증 구성별 결과 (산출물 975건, 규칙 세트 v1.0)",
+  "violations_per_output": {
+   "V0": 0.91,
+   "V1": 0.11,
+   "V2": 0.91
+  },
+  "hard_residual_pct": {
+   "V0": 0.62,
+   "V1": 0,
+   "V2": 0
+  },
+  "mean_C": {
+   "V1": 0.951,
+   "V2": 0.853
+  },
+  "false_positive_pct": {
+   "V2": 64.0
+  }
+ },
+ "table_6_6": {
+  "caption": "표 5-7 ADR 매핑 결과 요약 (N=50 ADR 항목)",
+  "DM": 0,
+  "IM": 9,
+  "AO": 41,
+  "SO": 39,
+  "precision_pct": 18.0,
+  "gap_pct": 82.0
+ },
+ "table_6_7": {
+  "caption": "표 5-8 커버리지 분모 민감도 (2026-07 스냅숏)",
+  "all": {
+   "num": 51,
+   "den": 7438,
+   "pct": 0.69
+  },
+  "BC": {
+   "num": 32,
+   "den": 790,
+   "pct": 4.05
+  },
+  "BCM": {
+   "num": 48,
+   "den": 3971,
+   "pct": 1.21
+  }
+ },
+ "table_6_8": {
+  "caption": "표 5-9 프로젝트별 ADR 정렬 구성과 이슈 밀도",
+  "rows": [
+   {
+    "project": "Farmbot-Web-App",
+    "lang": "TS",
+    "IM": 0,
+    "AO": 5,
+    "kloc": 214.0,
+    "issues": 2861,
+    "per_kloc": 13.4,
+    "bc": 285,
+    "bc_per_kloc": 1.33
+   },
+   {
+    "project": "HomeBlaze",
+    "lang": "C#",
+    "IM": 2,
+    "AO": 3,
+    "kloc": 34.3,
+    "issues": 1088,
+    "per_kloc": 31.7,
+    "bc": 90,
+    "bc_per_kloc": 2.62
+   },
+   {
+    "project": "Hydro0x01",
+    "lang": "C++·TS",
+    "IM": 0,
+    "AO": 5,
+    "kloc": 9.9,
+    "issues": 307,
+    "per_kloc": 30.9,
+    "bc": 36,
+    "bc_per_kloc": 3.62
+   },
+   {
+    "project": "IOT-Smart_Farming",
+    "lang": "Java",
+    "IM": 0,
+    "AO": 5,
+    "kloc": 26.4,
+    "issues": 2344,
+    "per_kloc": 88.7,
+    "bc": 262,
+    "bc_per_kloc": 9.92
+   },
+   {
+    "project": "Plant-Disease-Detection",
+    "lang": "Python",
+    "IM": 1,
+    "AO": 4,
+    "kloc": 3.9,
+    "issues": 97,
+    "per_kloc": 24.7,
+    "bc": 17,
+    "bc_per_kloc": 4.33
+   },
+   {
+    "project": "Smart-Farm-moxer",
+    "lang": "TS·Python",
+    "IM": 3,
+    "AO": 2,
+    "kloc": 4.2,
+    "issues": 43,
+    "per_kloc": 10.2,
+    "bc": 7,
+    "bc_per_kloc": 1.67
+   },
+   {
+    "project": "Smart-Greenhouse-Monitoring-System",
+    "lang": "JS·CSS",
+    "IM": 1,
+    "AO": 4,
+    "kloc": 24.2,
+    "issues": 483,
+    "per_kloc": 20.0,
+    "bc": 49,
+    "bc_per_kloc": 2.03
+   },
+   {
+    "project": "Smart-IoT-Planting-System",
+    "lang": "Python",
+    "IM": 0,
+    "AO": 5,
+    "kloc": 1.1,
+    "issues": 74,
+    "per_kloc": 67.2,
+    "bc": 15,
+    "bc_per_kloc": 13.61
+   },
+   {
+    "project": "Smart_Farming",
+    "lang": "TS·C++",
+    "IM": 0,
+    "AO": 5,
+    "kloc": 6.0,
+    "issues": 119,
+    "per_kloc": 19.9,
+    "bc": 29,
+    "bc_per_kloc": 4.85
+   },
+   {
+    "project": "smartsilo",
+    "lang": "JS·HTML",
+    "IM": 2,
+    "AO": 3,
+    "kloc": 1.8,
+    "issues": 22,
+    "per_kloc": 12.0,
+    "bc": 0,
+    "bc_per_kloc": 0.0
+   }
+  ],
+  "total": {
+   "IM": 9,
+   "AO": 41,
+   "kloc": 325.9,
+   "issues": 7438,
+   "per_kloc": 22.8,
+   "bc": 790,
+   "bc_per_kloc": 2.42
+  }
+ },
+ "table_6_9": {
+  "caption": "표 5-10 컴포넌트 수준 연쇄 추적 결과 (IM 9개 항목, 모듈 디렉터리 단위)",
+  "rows": [
+   {
+    "project": "HomeBlaze",
+    "adr": "ADR-002",
+    "A": 21,
+    "B": 7,
+    "inter": 5,
+    "jaccard": 0.217
+   },
+   {
+    "project": "HomeBlaze",
+    "adr": "ADR-003",
+    "A": 19,
+    "B": 7,
+    "inter": 5,
+    "jaccard": 0.238
+   },
+   {
+    "project": "Plant-Disease-Detection",
+    "adr": "ADR-005",
+    "A": 4,
+    "B": 2,
+    "inter": 2,
+    "jaccard": 0.5
+   },
+   {
+    "project": "Smart-Farm-moxer",
+    "adr": "ADR-003",
+    "A": 3,
+    "B": 1,
+    "inter": 1,
+    "jaccard": 0.333
+   },
+   {
+    "project": "Smart-Farm-moxer",
+    "adr": "ADR-004",
+    "A": 3,
+    "B": 1,
+    "inter": 0,
+    "jaccard": 0.0
+   },
+   {
+    "project": "Smart-Farm-moxer",
+    "adr": "ADR-005",
+    "A": 3,
+    "B": 1,
+    "inter": 0,
+    "jaccard": 0.0
+   },
+   {
+    "project": "Smart-Greenhouse-Monitoring-System",
+    "adr": "ADR-005",
+    "A": 4,
+    "B": 3,
+    "inter": 1,
+    "jaccard": 0.167
+   },
+   {
+    "project": "smartsilo",
+    "adr": "ADR-002",
+    "A": 2,
+    "B": 0,
+    "inter": 0,
+    "jaccard": 0.0
+   },
+   {
+    "project": "smartsilo",
+    "adr": "ADR-005",
+    "A": 2,
+    "B": 0,
+    "inter": 0,
+    "jaccard": 0.0
+   }
+  ],
+  "summary": {
+   "mean_A": 6.8,
+   "established": 5,
+   "mean_jaccard": 0.162
+  }
+ },
+ "table_7_5": {
+  "caption": "표 5-16 통제 적용 구성 사례별 before/after 비교 (개입 대상 12건)",
+  "judged": 32,
+  "intervened": 12,
+  "not_intervened": 20,
+  "resolved": 11,
+  "resolve_pct": 91.7,
+  "new_inflow": {
+   "in": 0,
+   "out": 0
+  }
+ },
+ "table_7_6": {
+  "caption": "표 5-17 대상 컴포넌트 Issues/KLOC 전후 및 Quality Gate 변화",
+  "rows": [
+   {
+    "project": "HomeBlaze",
+    "components": 3,
+    "before": 35.9,
+    "after": 33.44,
+    "qg_before": "OK",
+    "qg_after": "ERROR"
+   },
+   {
+    "project": "Plant-Disease-Detection",
+    "components": 3,
+    "before": 26.58,
+    "after": 24.46,
+    "qg_before": "ERROR",
+    "qg_after": "ERROR"
+   },
+   {
+    "project": "Smart-Farm-moxer",
+    "components": 1,
+    "before": 15.17,
+    "after": 12.31,
+    "qg_before": "ERROR",
+    "qg_after": "ERROR"
+   }
+  ]
+ },
+ "rq5_thresholds": {
+  "tau_Q": 0.8964,
+  "tau_S": 0.5,
+  "tau_C": 0.5,
+  "tau_V": 0.0469,
+  "W_ref": 849,
+  "paths": {
+   "accept": 2,
+   "retry": 1
+  },
+  "mean_calls": 1.33
+ },
+ "limits": {
+  "llm_mapping_kappa": 0.031,
+  "llm_mapping_agreement_pct": 26.0,
+  "q_proxy_spearman": 0.335,
+  "gate_adopt_pass_pct": 76.5,
+  "gate_adopt_fail_pct": 84.6,
+  "S_saturation_pct": 81.5,
+  "Q_saturation_pct": 44.7,
+  "P_saturation_pct": 35.4,
+  "P_vs_q_spearman": 0.037
+ },
+ "env": {
+  "hardware": "Windows 10 Pro(10.0.19045), AMD64 3.7GHz, 32GB RAM, NVIDIA GeForce RTX 2080 Ti(11GB)",
+  "models": {
+   "gemma": "gemma4:12b",
+   "qwen": "qwen3.5:9b",
+   "ministral": "ministral-3:14b"
+  }
+ },
+ "rq5_loop": {
+  "caption": "제5장 제9절 3항 · 부록 7 RQ5 개입 실행 기록",
+  "project_bc": {
+   "HomeBlaze": [
+    90,
+    86
+   ],
+   "Plant-Disease-Detection": [
+    12,
+    8
+   ],
+   "Smart-Farm-moxer": [
+    7,
+    4
+   ]
+  },
+  "baseline": {
+   "HomeBlaze": "243493d",
+   "Plant-Disease-Detection": "45c06fa",
+   "Smart-Farm-moxer": "085e879"
+  },
+  "intervention": {
+   "HomeBlaze": "30c4385",
+   "Plant-Disease-Detection": "bbff390",
+   "Smart-Farm-moxer": "c1e27ef"
+  },
+  "revert": {
+   "HomeBlaze": "b6ed908",
+   "Plant-Disease-Detection": "9a75670",
+   "Smart-Farm-moxer": "6a2dcbc"
+  },
+  "commits": 10,
+  "targets": 11,
+  "table_7_7": {
+   "T": {
+    "P0": 28,
+    "P1": 25,
+    "P2": 25,
+    "P3": 0
+   },
+   "B1-하단": {
+    "P0": 26,
+    "P1": 27,
+    "P2": 26,
+    "P3": 1
+   },
+   "B1-전형": {
+    "P0": 29,
+    "P1": 26,
+    "P2": 25,
+    "P3": 1
+   }
+  },
+  "t_arm": {
+   "HomeBlaze": "A06",
+   "Plant-Disease-Detection": "A07",
+   "Smart-Farm-moxer": "A09"
+  }
+ }
+}

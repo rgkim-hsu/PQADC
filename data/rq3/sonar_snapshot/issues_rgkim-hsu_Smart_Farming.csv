@@ -1,0 +1,120 @@
+﻿key,rule,severity,type,component,line,message,tags
+AZ5dT9zINZwKksNFMmxZ,shell:S6505,MAJOR,VULNERABILITY,iot-backend/check-imports.sh,6,"Omitting ""--ignore-scripts"" can lead to the execution of shell scripts. Make sure it is safe here.",cwe;former-hotspot
+AZ5c0uhNkyB13zfFiJ4p,cpp:S107,MAJOR,CODE_SMELL,iot-devices/src/display/OLEDDisplay.cpp,97,"This function has 8 parameters, which is greater than the 7 authorized.",brain-overload
+AZ5c0uhkkyB13zfFiJ45,cpp:S5421,CRITICAL,CODE_SMELL,iot-devices/src/main.cpp,26,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c0ugXkyB13zfFiJ4Y,cpp:S1709,CRITICAL,CODE_SMELL,iot-devices/include/actuators/ModemRelay.h,12,"Add the ""explicit"" keyword to this constructor.",based-on-misra;cppcoreguidelines
+AZ5c0uh3kyB13zfFiJ5D,cpp:S3230,MAJOR,CODE_SMELL,iot-devices/src/actuators/ModemRelay.cpp,3,"Do not use the constructor's initializer list for data member ""isActive"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c0uhYkyB13zfFiJ40,cpp:S3776,CRITICAL,CODE_SMELL,iot-devices/src/network/MQTTClient.cpp,219,Refactor this function to reduce its Cognitive Complexity from 26 to the 25 allowed.,brain-overload
+AZ5c0ufzkyB13zfFiJ4T,cpp:S1709,CRITICAL,CODE_SMELL,iot-devices/include/sensors/SoilTemperatureSensor.h,21,"Add the ""explicit"" keyword to this constructor.",based-on-misra;cppcoreguidelines
+AZ5c0ug7kyB13zfFiJ4g,cpp:S3230,MAJOR,CODE_SMELL,iot-devices/src/sensors/SoilTemperatureSensor.cpp,8,"Do not assign data members in a constructor. Initialize member ""temperature"" in an initialization list.",cppcoreguidelines;performance
+AZ5c0ug7kyB13zfFiJ4h,cpp:S3230,MAJOR,CODE_SMELL,iot-devices/src/sensors/SoilTemperatureSensor.cpp,9,"Do not assign data members in a constructor. Initialize member ""dataValid"" in an initialization list.",cppcoreguidelines;performance
+AZ5c0ug7kyB13zfFiJ4i,cpp:S3230,MAJOR,CODE_SMELL,iot-devices/src/sensors/SoilTemperatureSensor.cpp,10,"Do not assign data members in a constructor. Initialize member ""lastReadTime"" in an initialization list.",cppcoreguidelines;performance
+AZ5c0uczkyB13zfFiJ3p,typescript:S7735,MINOR,CODE_SMELL,iot-dashboard/src/components/StatsCard.tsx,102,Unexpected negated condition.,readability
+AZ5c0uczkyB13zfFiJ3q,typescript:S7735,MINOR,CODE_SMELL,iot-dashboard/src/components/StatsCard.tsx,108,Unexpected negated condition.,readability
+AZ5c0uZVkyB13zfFiJ3O,typescript:S7735,MINOR,CODE_SMELL,iot-dashboard/src/hooks/useSensorData.ts,28,Unexpected negated condition.,readability
+AZ5c0uc6kyB13zfFiJ3s,typescript:S6772,MAJOR,CODE_SMELL,iot-dashboard/src/components/HealthStrip.tsx,57,Ambiguous spacing after previous element span,react
+AZ5c0udkkyB13zfFiJ3z,typescript:S6479,MAJOR,CODE_SMELL,iot-dashboard/src/components/RelayLogCard.tsx,51,Do not use Array index in keys,jsx;performance;react
+AZ5c0uczkyB13zfFiJ3o,typescript:S6479,MAJOR,CODE_SMELL,iot-dashboard/src/components/StatsCard.tsx,88,Do not use Array index in keys,jsx;performance;react
+AZ5c0ubhkyB13zfFiJ3U,typescript:S6759,MINOR,CODE_SMELL,iot-dashboard/src/components/theme-provider.tsx,28,Mark the props of the component as read-only.,react;type-dependent
+AZ5c0ubhkyB13zfFiJ3V,typescript:S6754,MINOR,CODE_SMELL,iot-dashboard/src/components/theme-provider.tsx,33,useState call is not destructured into value + setter pair,react
+AZ5c0ubhkyB13zfFiJ3W,typescript:S7764,MINOR,CODE_SMELL,iot-dashboard/src/components/theme-provider.tsx,41,Prefer `globalThis` over `window`.,es2020;portability
+AZ5c0ubhkyB13zfFiJ3X,typescript:S6582,MAJOR,CODE_SMELL,iot-dashboard/src/components/theme-provider.tsx,41,"Prefer using an optional chain expression instead, as it's more concise and easier to read.",type-dependent
+AZ5c0ubhkyB13zfFiJ3Y,typescript:S7764,MINOR,CODE_SMELL,iot-dashboard/src/components/theme-provider.tsx,42,Prefer `globalThis` over `window`.,es2020;portability
+AZ5c0ubhkyB13zfFiJ3Z,typescript:S4325,MINOR,CODE_SMELL,iot-dashboard/src/components/theme-provider.tsx,45,This assertion is unnecessary since it does not change the type of the expression.,redundant;type-dependent
+AZ5c0ubhkyB13zfFiJ3a,typescript:S3358,MAJOR,CODE_SMELL,iot-dashboard/src/components/theme-provider.tsx,46,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c0ubhkyB13zfFiJ3b,typescript:S7764,MINOR,CODE_SMELL,iot-dashboard/src/components/theme-provider.tsx,53,Prefer `globalThis` over `window`.,es2020;portability
+AZ5c0ubhkyB13zfFiJ3c,typescript:S7764,MINOR,CODE_SMELL,iot-dashboard/src/components/theme-provider.tsx,54,Prefer `globalThis` over `window`.,es2020;portability
+AZ5c0uepkyB13zfFiJ4B,typescript:S7785,MAJOR,CODE_SMELL,iot-backend/src/mqtt-worker.ts,20,Prefer top-level await over an async function `main` call.,async;es2022;esm-only;modernize
+AZ5c0uhkkyB13zfFiJ49,cpp:S5421,CRITICAL,CODE_SMELL,iot-devices/src/main.cpp,35,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c0uhYkyB13zfFiJ4v,cpp:S5421,CRITICAL,CODE_SMELL,iot-devices/src/network/MQTTClient.cpp,13,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c0ubSkyB13zfFiJ3Q,typescript:S3863,MINOR,CODE_SMELL,iot-dashboard/src/app/page.tsx,25,'lucide-react' imported multiple times.,es2015
+AZ5c0uc6kyB13zfFiJ3r,typescript:S6478,MAJOR,CODE_SMELL,iot-dashboard/src/components/HealthStrip.tsx,20,Move this component definition out of the parent component and pass data as props.,jsx;performance;react
+AZ5c0udDkyB13zfFiJ3t,typescript:S3863,MINOR,CODE_SMELL,iot-dashboard/src/components/RelayControl.tsx,18,'@/lib/api' imported multiple times.,es2015
+AZ5c0udDkyB13zfFiJ3u,typescript:S3863,MINOR,CODE_SMELL,iot-dashboard/src/components/RelayControl.tsx,20,'@/lib/api' imported multiple times.,es2015
+AZ5c0ubxkyB13zfFiJ3k,typescript:S7755,MINOR,CODE_SMELL,iot-dashboard/src/components/TimeSeriesChart.tsx,32,Prefer `.at(…)` over `[….length - index]`.,es2022;performance;readability;type-dependent
+AZ5c0ubxkyB13zfFiJ3l,typescript:S7755,MINOR,CODE_SMELL,iot-dashboard/src/components/TimeSeriesChart.tsx,34,Prefer `.at(…)` over `[….length - index]`.,es2022;performance;readability;type-dependent
+AZ5c0ueCkyB13zfFiJ33,typescript:S4325,MINOR,CODE_SMELL,iot-backend/src/utils/responseHandler.ts,25,This assertion is unnecessary since it does not change the type of the expression.,redundant;type-dependent
+AZ5c0ueCkyB13zfFiJ34,typescript:S4325,MINOR,CODE_SMELL,iot-backend/src/utils/responseHandler.ts,27,This assertion is unnecessary since it does not change the type of the expression.,redundant;type-dependent
+AZ5c0udckyB13zfFiJ3x,typescript:S6759,MINOR,CODE_SMELL,iot-dashboard/src/components/IndividualTimeSeriesChart.tsx,25,Mark the props of the component as read-only.,react;type-dependent
+AZ5c0udSkyB13zfFiJ3w,typescript:S6759,MINOR,CODE_SMELL,iot-dashboard/src/components/ScatterChart.tsx,36,Mark the props of the component as read-only.,react;type-dependent
+AZ5c0ubxkyB13zfFiJ3j,typescript:S6759,MINOR,CODE_SMELL,iot-dashboard/src/components/TimeSeriesChart.tsx,26,Mark the props of the component as read-only.,react;type-dependent
+AZ5c0udtkyB13zfFiJ30,typescript:S7744,MINOR,CODE_SMELL,iot-dashboard/src/lib/api.ts,73,The empty object is useless.,spread-operator;unnecessary
+AZ5c0ubZkyB13zfFiJ3T,typescript:S6759,MINOR,CODE_SMELL,iot-dashboard/src/app/providers.tsx,11,Mark the props of the component as read-only.,react;type-dependent
+AZ5c0ubokyB13zfFiJ3d,typescript:S7781,MINOR,CODE_SMELL,iot-dashboard/src/components/ui/chart.tsx,50,Prefer `String#replaceAll()` over `String#replace()`.,es2021;readability
+AZ5c0ubokyB13zfFiJ3e,typescript:S6481,MAJOR,CODE_SMELL,iot-dashboard/src/components/ui/chart.tsx,53,The object passed as the value prop to the Context provider changes every render. To fix this consider wrapping it in a useMemo hook.,jsx;performance;react
+AZ5c0ubokyB13zfFiJ3f,typescript:S7735,MINOR,CODE_SMELL,iot-dashboard/src/components/ui/chart.tsx,180,Unexpected negated condition.,readability
+AZ5c0ubokyB13zfFiJ3g,typescript:S4325,MINOR,CODE_SMELL,iot-dashboard/src/components/ui/chart.tsx,330,This assertion is unnecessary since the receiver accepts the original type of the expression.,redundant;type-dependent
+AZ5c0ubokyB13zfFiJ3h,typescript:S4325,MINOR,CODE_SMELL,iot-dashboard/src/components/ui/chart.tsx,336,This assertion is unnecessary since the receiver accepts the original type of the expression.,redundant;type-dependent
+AZ5c0ubokyB13zfFiJ3i,typescript:S4325,MINOR,CODE_SMELL,iot-dashboard/src/components/ui/chart.tsx,343,This assertion is unnecessary since it does not change the type of the expression.,redundant;type-dependent
+AZ5c0uhYkyB13zfFiJ4s,cpp:S5421,CRITICAL,CODE_SMELL,iot-devices/src/network/MQTTClient.cpp,10,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c0uhYkyB13zfFiJ4t,cpp:S5421,CRITICAL,CODE_SMELL,iot-devices/src/network/MQTTClient.cpp,11,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c0uhYkyB13zfFiJ4u,cpp:S5421,CRITICAL,CODE_SMELL,iot-devices/src/network/MQTTClient.cpp,12,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c0uhkkyB13zfFiJ46,cpp:S5421,CRITICAL,CODE_SMELL,iot-devices/src/main.cpp,32,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c0uhkkyB13zfFiJ47,cpp:S5421,CRITICAL,CODE_SMELL,iot-devices/src/main.cpp,33,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c0uhkkyB13zfFiJ48,cpp:S5421,CRITICAL,CODE_SMELL,iot-devices/src/main.cpp,34,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c0uhYkyB13zfFiJ4w,cpp:S107,MAJOR,CODE_SMELL,iot-devices/src/network/MQTTClient.cpp,15,"This function has 9 parameters, which is greater than the 7 authorized.",brain-overload
+AZ5c0uhYkyB13zfFiJ4q,cpp:S3230,MAJOR,CODE_SMELL,iot-devices/src/network/MQTTClient.cpp,20,"Do not use the constructor's initializer list for data member ""lastReconnectAttempt"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c0uhYkyB13zfFiJ4r,cpp:S3230,MAJOR,CODE_SMELL,iot-devices/src/network/MQTTClient.cpp,20,"Do not use the constructor's initializer list for data member ""isConnectedFlag"". Use the in-class initializer instead.",cppcoreguidelines;performance
+AZ5c0uhYkyB13zfFiJ4x,cpp:S1912,BLOCKER,CODE_SMELL,iot-devices/src/network/MQTTClient.cpp,132,"Replace this call to the non reentrant function ""ctime"" by a call to ""ctime_r"".",multi-threading
+AZ5c0uhYkyB13zfFiJ4y,cpp:S1911,MAJOR,CODE_SMELL,iot-devices/src/network/MQTTClient.cpp,132,"Remove use of this obsolete ""ctime"" function. Replace it by a call to ""strftime"".",cert;obsolete
+AZ5c0uhYkyB13zfFiJ4z,cpp:S6229,MAJOR,CODE_SMELL,iot-devices/src/network/MQTTClient.cpp,132,"Replace this use of ""ctime"" with equivalent code using ""std::chrono"".",confusing;since-c++20
+AZ5c0uezkyB13zfFiJ4C,typescript:S3776,CRITICAL,CODE_SMELL,iot-backend/src/routes/mqtt.routes.ts,38,Refactor this function to reduce its Cognitive Complexity from 28 to the 15 allowed.,brain-overload
+AZ5c0uezkyB13zfFiJ4D,typescript:S7735,MINOR,CODE_SMELL,iot-backend/src/routes/mqtt.routes.ts,63,Unexpected negated condition.,readability
+AZ5c0ufIkyB13zfFiJ4F,typescript:S7735,MINOR,CODE_SMELL,iot-backend/src/services/mqtt.listener.ts,65,Unexpected negated condition.,readability
+AZ5c0ufJkyB13zfFiJ4G,typescript:S3776,CRITICAL,CODE_SMELL,iot-backend/src/services/mqtt.listener.ts,78,Refactor this function to reduce its Cognitive Complexity from 26 to the 15 allowed.,brain-overload
+AZ5c0ufJkyB13zfFiJ4H,typescript:S3358,MAJOR,CODE_SMELL,iot-backend/src/services/mqtt.listener.ts,96,Extract this nested ternary operation into an independent statement.,confusing
+AZ5c0ufJkyB13zfFiJ4I,typescript:S7735,MINOR,CODE_SMELL,iot-backend/src/services/mqtt.listener.ts,157,Unexpected negated condition.,readability
+AZ5c0ueLkyB13zfFiJ35,typescript:S4325,MINOR,CODE_SMELL,iot-backend/src/repositories/relayLog.repository.ts,149,This assertion is unnecessary since the receiver accepts the original type of the expression.,redundant;type-dependent
+AZ5c0ufTkyB13zfFiJ4K,typescript:S4325,MINOR,CODE_SMELL,iot-backend/src/services/relayLog.service.ts,247,This assertion is unnecessary since the receiver accepts the original type of the expression.,redundant;type-dependent
+AZ5c0ufTkyB13zfFiJ4L,typescript:S4325,MINOR,CODE_SMELL,iot-backend/src/services/relayLog.service.ts,248,This assertion is unnecessary since the receiver accepts the original type of the expression.,redundant;type-dependent
+AZ5c0ufTkyB13zfFiJ4M,typescript:S4325,MINOR,CODE_SMELL,iot-backend/src/services/relayLog.service.ts,258,This assertion is unnecessary since the receiver accepts the original type of the expression.,redundant;type-dependent
+AZ5c0ugHkyB13zfFiJ4W,cpp:S1709,CRITICAL,CODE_SMELL,iot-devices/include/sensors/SoilMoistureSensor.h,14,"Add the ""explicit"" keyword to this constructor.",based-on-misra;cppcoreguidelines
+AZ5c0ufdkyB13zfFiJ4N,typescript:S7770,MINOR,CODE_SMELL,iot-backend/src/schemas/relayLog.schema.ts,9,arrow function is equivalent to `BigInt`. Use `BigInt` directly.,performance;unnecessary
+AZ5c0ubSkyB13zfFiJ3P,typescript:S3863,MINOR,CODE_SMELL,iot-dashboard/src/app/page.tsx,9,'lucide-react' imported multiple times.,es2015
+AZ5c0ubSkyB13zfFiJ3R,typescript:S4325,MINOR,CODE_SMELL,iot-dashboard/src/app/page.tsx,269,This assertion is unnecessary since the receiver accepts the original type of the expression.,redundant;type-dependent
+AZ5c0ubSkyB13zfFiJ3S,typescript:S6959,MAJOR,BUG,iot-dashboard/src/app/page.tsx,273,"Add an initial value to this ""reduce()"" call.",type-dependent
+AZ5c0udLkyB13zfFiJ3v,typescript:S6759,MINOR,CODE_SMELL,iot-dashboard/src/components/WaterLevelStatusCard.tsx,11,Mark the props of the component as read-only.,react;type-dependent
+AZ5c0uhNkyB13zfFiJ4n,cpp:S1659,MINOR,CODE_SMELL,iot-devices/src/display/OLEDDisplay.cpp,21,Define each identifier in a dedicated statement.,based-on-misra;cert;convention
+AZ5c0ugPkyB13zfFiJ4X,cpp:S1709,CRITICAL,CODE_SMELL,iot-devices/include/actuators/RelayController.h,14,"Add the ""explicit"" keyword to this constructor.",based-on-misra;cppcoreguidelines
+AZ5c0ugAkyB13zfFiJ4V,cpp:S1709,CRITICAL,CODE_SMELL,iot-devices/include/sensors/RainSensor.h,12,"Add the ""explicit"" keyword to this constructor.",based-on-misra;cppcoreguidelines
+AZ5c0uf5kyB13zfFiJ4U,cpp:S1709,CRITICAL,CODE_SMELL,iot-devices/include/sensors/WaterLevelSensor.h,14,"Add the ""explicit"" keyword to this constructor.",based-on-misra;cppcoreguidelines
+AZ5c0uhtkyB13zfFiJ5B,cpp:S3230,MAJOR,CODE_SMELL,iot-devices/src/actuators/RelayController.cpp,4,"Do not assign data members in a constructor. Initialize member ""isActive"" in an initialization list.",cppcoreguidelines;performance
+AZ5c0uhtkyB13zfFiJ5C,cpp:S3230,MAJOR,CODE_SMELL,iot-devices/src/actuators/RelayController.cpp,5,"Do not assign data members in a constructor. Initialize member ""lastState"" in an initialization list.",cppcoreguidelines;performance
+AZ5c0uhNkyB13zfFiJ4m,cpp:S5025,CRITICAL,CODE_SMELL,iot-devices/src/display/OLEDDisplay.cpp,9,"Rewrite the code so that you no longer need this ""delete"".",bad-practice;cppcoreguidelines;since-c++11
+AZ5c0uhNkyB13zfFiJ4o,cpp:S5025,CRITICAL,CODE_SMELL,iot-devices/src/display/OLEDDisplay.cpp,76,"Rewrite the code so that you no longer need this ""delete"".",bad-practice;cppcoreguidelines;since-c++11
+AZ5c0uhkkyB13zfFiJ41,cpp:S5421,CRITICAL,CODE_SMELL,iot-devices/src/main.cpp,21,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c0uhkkyB13zfFiJ42,cpp:S5421,CRITICAL,CODE_SMELL,iot-devices/src/main.cpp,23,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c0uhkkyB13zfFiJ43,cpp:S5421,CRITICAL,CODE_SMELL,iot-devices/src/main.cpp,24,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c0uhkkyB13zfFiJ44,cpp:S5421,CRITICAL,CODE_SMELL,iot-devices/src/main.cpp,25,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c0uhkkyB13zfFiJ5A,cpp:S5421,CRITICAL,CODE_SMELL,iot-devices/src/main.cpp,39,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c0ugykyB13zfFiJ4d,cpp:S3230,MAJOR,CODE_SMELL,iot-devices/src/sensors/DHT11Sensor.cpp,5,"Do not assign data members in a constructor. Initialize member ""temperature"" in an initialization list.",cppcoreguidelines;performance
+AZ5c0ugykyB13zfFiJ4e,cpp:S3230,MAJOR,CODE_SMELL,iot-devices/src/sensors/DHT11Sensor.cpp,6,"Do not assign data members in a constructor. Initialize member ""humidity"" in an initialization list.",cppcoreguidelines;performance
+AZ5c0ugykyB13zfFiJ4f,cpp:S3230,MAJOR,CODE_SMELL,iot-devices/src/sensors/DHT11Sensor.cpp,7,"Do not assign data members in a constructor. Initialize member ""dataValid"" in an initialization list.",cppcoreguidelines;performance
+AZ5c0ugpkyB13zfFiJ4c,cpp:S3230,MAJOR,CODE_SMELL,iot-devices/src/sensors/RainSensor.cpp,4,"Do not assign data members in a constructor. Initialize member ""rainDetected"" in an initialization list.",cppcoreguidelines;performance
+AZ5c0uhEkyB13zfFiJ4j,cpp:S3230,MAJOR,CODE_SMELL,iot-devices/src/sensors/SoilMoistureSensor.cpp,5,"Do not assign data members in a constructor. Initialize member ""rawValue"" in an initialization list.",cppcoreguidelines;performance
+AZ5c0uhEkyB13zfFiJ4k,cpp:S3230,MAJOR,CODE_SMELL,iot-devices/src/sensors/SoilMoistureSensor.cpp,6,"Do not assign data members in a constructor. Initialize member ""percentage"" in an initialization list.",cppcoreguidelines;performance
+AZ5c0uhEkyB13zfFiJ4l,cpp:S1117,MAJOR,CODE_SMELL,iot-devices/src/sensors/SoilMoistureSensor.cpp,23,"Declaration shadows a field ""rawValue"" in the outer scope.",based-on-misra;cert;pitfall;suspicious
+AZ5c0uggkyB13zfFiJ4Z,cpp:S3230,MAJOR,CODE_SMELL,iot-devices/src/sensors/WaterLevelSensor.cpp,5,"Do not assign data members in a constructor. Initialize member ""rawValue"" in an initialization list.",cppcoreguidelines;performance
+AZ5c0uggkyB13zfFiJ4a,cpp:S3230,MAJOR,CODE_SMELL,iot-devices/src/sensors/WaterLevelSensor.cpp,6,"Do not assign data members in a constructor. Initialize member ""status"" in an initialization list.",cppcoreguidelines;performance
+AZ5c0uggkyB13zfFiJ4b,cpp:S1117,MAJOR,CODE_SMELL,iot-devices/src/sensors/WaterLevelSensor.cpp,23,"Declaration shadows a field ""rawValue"" in the outer scope.",based-on-misra;cert;pitfall;suspicious
+AZ5c0ufrkyB13zfFiJ4S,shelldre:S7688,MAJOR,CODE_SMELL,iot-backend/check-imports.sh,8,Use '[[' instead of '[' for conditional tests. The '[[' construct is safer and more feature-rich.,bash;best-practices;scripting;shell
+AZ5c0ueWkyB13zfFiJ36,typescript:S2933,MAJOR,CODE_SMELL,iot-backend/src/controllers/relayLog.controller.ts,11,Member 'relayLogService' is never reassigned; mark it as `readonly`.,confusing;type-dependent
+AZ5c0ueWkyB13zfFiJ37,typescript:S7773,MINOR,CODE_SMELL,iot-backend/src/controllers/relayLog.controller.ts,90,Prefer `Number.parseInt` over `parseInt`.,convention;es2015
+AZ5c0ueWkyB13zfFiJ38,typescript:S7773,MINOR,CODE_SMELL,iot-backend/src/controllers/relayLog.controller.ts,174,Prefer `Number.parseInt` over `parseInt`.,convention;es2015
+AZ5c0ueWkyB13zfFiJ39,typescript:S7773,MINOR,CODE_SMELL,iot-backend/src/controllers/relayLog.controller.ts,199,Prefer `Number.parseInt` over `parseInt`.,convention;es2015
+AZ5c0uefkyB13zfFiJ3-,typescript:S2933,MAJOR,CODE_SMELL,iot-backend/src/controllers/sensorData.controller.ts,11,Member 'sensorDataService' is never reassigned; mark it as `readonly`.,confusing;type-dependent
+AZ5c0uefkyB13zfFiJ3_,typescript:S7773,MINOR,CODE_SMELL,iot-backend/src/controllers/sensorData.controller.ts,106,Prefer `Number.parseInt` over `parseInt`.,convention;es2015
+AZ5c0uefkyB13zfFiJ4A,typescript:S7773,MINOR,CODE_SMELL,iot-backend/src/controllers/sensorData.controller.ts,131,Prefer `Number.parseInt` over `parseInt`.,convention;es2015
+AZ5c0ufkkyB13zfFiJ4O,typescript:S6861,CRITICAL,CODE_SMELL,iot-backend/src/database/connection.ts,3,"Exporting mutable 'let' binding, use 'const' instead.",
+AZ5c0ufkkyB13zfFiJ4P,typescript:S7764,MINOR,CODE_SMELL,iot-backend/src/database/connection.ts,13,Prefer `globalThis` over `global`.,es2020;portability
+AZ5c0ufkkyB13zfFiJ4Q,typescript:S7764,MINOR,CODE_SMELL,iot-backend/src/database/connection.ts,14,Prefer `globalThis` over `global`.,es2020;portability
+AZ5c0ufkkyB13zfFiJ4R,typescript:S7764,MINOR,CODE_SMELL,iot-backend/src/database/connection.ts,18,Prefer `globalThis` over `global`.,es2020;portability
+AZ5c0ufTkyB13zfFiJ4J,typescript:S2933,MAJOR,CODE_SMELL,iot-backend/src/services/relayLog.service.ts,9,Member 'relayLogRepository' is never reassigned; mark it as `readonly`.,confusing;type-dependent
+AZ5c0ue-kyB13zfFiJ4E,typescript:S2933,MAJOR,CODE_SMELL,iot-backend/src/services/sensorData.service.ts,9,Member 'sensorDataRepository' is never reassigned; mark it as `readonly`.,confusing;type-dependent
+AZ5c0ub4kyB13zfFiJ3m,typescript:S6759,MINOR,CODE_SMELL,iot-dashboard/src/components/RainStatusCard.tsx,11,Mark the props of the component as read-only.,react;type-dependent
+AZ5c0udkkyB13zfFiJ3y,typescript:S7723,MINOR,CODE_SMELL,iot-dashboard/src/components/RelayLogCard.tsx,50,Use `new Array()` instead of `Array()`.,convention
+AZ5c0ud3kyB13zfFiJ31,javascript:S7772,MINOR,CODE_SMELL,iot-dashboard/eslint.config.mjs,1,Prefer `node:path` over `path`.,convention;import;nodejs
+AZ5c0ud3kyB13zfFiJ32,javascript:S7772,MINOR,CODE_SMELL,iot-dashboard/eslint.config.mjs,2,Prefer `node:url` over `url`.,convention;import;nodejs
+AZ5c0uczkyB13zfFiJ3n,typescript:S6759,MINOR,CODE_SMELL,iot-dashboard/src/components/StatsCard.tsx,9,Mark the props of the component as read-only.,react;type-dependent
+AZ5c0uhkkyB13zfFiJ4-,cpp:S5421,CRITICAL,CODE_SMELL,iot-devices/src/main.cpp,36,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall
+AZ5c0uhkkyB13zfFiJ4_,cpp:S5421,CRITICAL,CODE_SMELL,iot-devices/src/main.cpp,37,Global variables should be const.,bad-practice;cppcoreguidelines;pitfall

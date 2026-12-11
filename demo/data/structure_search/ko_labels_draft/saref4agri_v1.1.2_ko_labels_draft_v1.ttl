@@ -1,0 +1,104 @@
+# SAREF4AGRI V1.1.2 한국어 라벨 계층 (초안 v1, 2026-11-23). ETSI 공식 번역이 아니며 원본 파일은 수정하지 않는다.
+# 채택 기준: 국내 표준 문서(TTA, KS, SPS) 73종 가운데 2종 이상에 출현하는 표현. 첫 라벨이 대표 라벨이다.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix saref: <https://saref.etsi.org/core/> .
+@prefix s4agri: <https://saref.etsi.org/saref4agri/> .
+@prefix ssn: <http://www.w3.org/ns/ssn/> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+
+saref:Sensor rdfs:label "센서"@ko ;
+    skos:altLabel "감지기"@ko .
+saref:Actuator rdfs:label "구동기"@ko ;
+    skos:altLabel "액추에이터"@ko ;
+    skos:altLabel "작동기"@ko .
+saref:Device rdfs:label "장치"@ko ;
+    skos:altLabel "디바이스"@ko ;
+    skos:altLabel "기기"@ko ;
+    skos:altLabel "장비"@ko .
+saref:Property rdfs:label "속성"@ko .
+saref:Temperature rdfs:label "온도"@ko .
+saref:Humidity rdfs:label "습도"@ko .
+saref:Measurement rdfs:label "측정값"@ko ;
+    skos:altLabel "측정 데이터"@ko .
+saref:Command rdfs:label "명령"@ko ;
+    skos:altLabel "제어 명령"@ko .
+saref:State rdfs:label "상태"@ko ;
+    skos:altLabel "동작 상태"@ko .
+saref:Function rdfs:label "기능"@ko .
+saref:Task rdfs:label "작업"@ko .
+saref:UnitOfMeasure rdfs:label "측정 단위"@ko ;
+    skos:altLabel "단위"@ko .
+saref:Time rdfs:label "시간"@ko .
+ssn:System rdfs:label "시스템"@ko .
+sosa:Platform rdfs:label "플랫폼"@ko .
+s4agri:Platform rdfs:label "플랫폼"@ko .
+s4agri:Deployment rdfs:label "배치"@ko ;
+    skos:altLabel "설치"@ko .
+s4agri:Farm rdfs:label "농장"@ko ;
+    skos:altLabel "스마트팜"@ko ;
+    skos:altLabel "농가"@ko .
+s4agri:FarmHolding rdfs:label "농업 경영체"@ko .
+s4agri:Farmer rdfs:label "농업인"@ko ;
+    skos:altLabel "농장주"@ko .
+s4agri:Parcel rdfs:label "포장"@ko .
+s4agri:Crop rdfs:label "작물"@ko ;
+    skos:altLabel "재배 작물"@ko .
+s4agri:Soil rdfs:label "토양"@ko ;
+    skos:altLabel "배지"@ko .
+s4agri:Animal rdfs:label "가축"@ko ;
+    skos:altLabel "동물"@ko .
+s4agri:AnimalGroup rdfs:label "돈군"@ko .
+s4agri:Building rdfs:label "건물"@ko ;
+    skos:altLabel "온실"@ko ;
+    skos:altLabel "축사"@ko ;
+    skos:altLabel "시설"@ko .
+s4agri:BuildingSpace rdfs:label "구역"@ko .
+s4agri:Pluviometer rdfs:label "강우 센서"@ko ;
+    skos:altLabel "강우량 센서"@ko .
+s4agri:SoilTensiometer rdfs:label "토양 수분 센서"@ko ;
+    skos:altLabel "수분장력 센서"@ko .
+s4agri:Thermometer rdfs:label "온도계"@ko ;
+    skos:altLabel "온도 센서"@ko .
+s4agri:WeatherStation rdfs:label "기상대"@ko ;
+    skos:altLabel "외부 기상대"@ko ;
+    skos:altLabel "기상 센서"@ko .
+s4agri:WeightSensor rdfs:label "무게 센서"@ko ;
+    skos:altLabel "로드셀"@ko .
+s4agri:WateringSystem rdfs:label "관수 시스템"@ko ;
+    skos:altLabel "관수 장치"@ko ;
+    skos:altLabel "관수"@ko ;
+    skos:altLabel "관개"@ko ;
+    skos:altLabel "양액 공급"@ko .
+s4agri:WateringValve rdfs:label "관수 밸브"@ko ;
+    skos:altLabel "전자 밸브"@ko ;
+    skos:altLabel "밸브"@ko ;
+    skos:altLabel "솔레노이드 밸브"@ko .
+s4agri:WateringGun rdfs:label "스프링클러"@ko .
+s4agri:Yield rdfs:label "수확량"@ko ;
+    skos:altLabel "생산량"@ko .
+s4agri:Intake rdfs:label "섭취량"@ko ;
+    skos:altLabel "사료 섭취량"@ko ;
+    skos:altLabel "음수량"@ko .
+s4agri:ID rdfs:label "식별자"@ko ;
+    skos:altLabel "개체 식별"@ko .
+s4agri:AirTemperature rdfs:label "기온"@ko ;
+    skos:altLabel "대기 온도"@ko ;
+    skos:altLabel "내부 온도"@ko .
+s4agri:SoilTemperature rdfs:label "지온"@ko ;
+    skos:altLabel "토양 온도"@ko .
+s4agri:AmbientHumidity rdfs:label "상대 습도"@ko .
+s4agri:SoilMoisture rdfs:label "토양 수분"@ko ;
+    skos:altLabel "토양 함수율"@ko ;
+    skos:altLabel "함수율"@ko .
+s4agri:Precipitation rdfs:label "강수량"@ko ;
+    skos:altLabel "강우량"@ko .
+s4agri:IrrigationWater rdfs:label "관개수"@ko ;
+    skos:altLabel "관수량"@ko ;
+    skos:altLabel "용수"@ko .
+s4agri:PlantGrowthStage rdfs:label "생육 단계"@ko .
+saref:measuresProperty rdfs:label "측정"@ko .
+saref:controlsProperty rdfs:label "제어"@ko .
+s4agri:contains rdfs:label "포함"@ko .
+ssn:hasSubSystem rdfs:label "하위 시스템"@ko .
+sosa:hosts rdfs:label "탑재"@ko .

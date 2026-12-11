@@ -1,0 +1,23 @@
+﻿key,rule,severity,type,component,line,message,tags
+AZ5c10slkyB13zfFiSm3,Web:AvoidCommentedOutCodeCheck,MAJOR,CODE_SMELL,desktop_app/src/web_contents/components/Chart.vue,13,Remove this commented out code.,unused
+AZ5c10s0kyB13zfFiSm8,javascript:S7772,MINOR,CODE_SMELL,desktop_app/src/electron-entrypoint.js,5,Prefer `node:path` over `path`.,convention;import;nodejs
+AZ5c10tDkyB13zfFiSm_,javascript:S7772,MINOR,CODE_SMELL,desktop_app/src/background/core.js,1,Prefer `node:fs` over `fs`.,convention;import;nodejs
+AZ5c10tDkyB13zfFiSnA,javascript:S7772,MINOR,CODE_SMELL,desktop_app/src/background/core.js,3,Prefer `node:child_process` over `child_process`.,convention;import;nodejs
+AZ5c10s8kyB13zfFiSm-,javascript:S7772,MINOR,CODE_SMELL,desktop_app/src/background/project-paths.js,2,Prefer `node:path` over `path`.,convention;import;nodejs
+AZ5c10slkyB13zfFiSm6,css:S4656,MAJOR,BUG,desktop_app/src/web_contents/components/Chart.vue,192,"Duplicate property ""color""",
+AZ5c10slkyB13zfFiSm4,css:S125,MAJOR,CODE_SMELL,desktop_app/src/web_contents/components/Chart.vue,195,Remove this commented out code.,unused
+AZ5c10tVkyB13zfFiSnE,javascript:S7772,MINOR,CODE_SMELL,server/src/server.js,5,Prefer `node:fs` over `fs`.,convention;import;nodejs
+AZ5c10tVkyB13zfFiSnF,javascript:S7772,MINOR,CODE_SMELL,server/src/server.js,6,Prefer `node:path` over `path`.,convention;import;nodejs
+AZ5c10tVkyB13zfFiSnG,javascript:S7772,MINOR,CODE_SMELL,server/src/server.js,7,Prefer `node:child_process` over `child_process`.,convention;import;nodejs
+AZ5c10tVkyB13zfFiSnH,javascript:S7721,MAJOR,CODE_SMELL,server/src/server.js,87,Move function 'getFileName' to the outer scope.,javascript;optimization;performance
+AZ5c10tVkyB13zfFiSnI,javascript:S7721,MAJOR,CODE_SMELL,server/src/server.js,92,Move function 'getTextToSave' to the outer scope.,javascript;optimization;performance
+AZ5c10tVkyB13zfFiSnD,javascript:S5689,MINOR,VULNERABILITY,server/src/server.js,3,This framework implicitly discloses version information by default. Make sure it is safe here.,cwe;express.js;former-hotspot
+AZ5c10qKkyB13zfFiSmy,javascript:S125,MAJOR,CODE_SMELL,desktop_app/src/web_contents/App.vue,82,Remove this commented out code.,unused
+AZ5c10tMkyB13zfFiSnC,javascript:S7727,MAJOR,BUG,server/src/board.js,73,Do not pass function `sumTemps` directly to `.reduce(…)`.,array;callback;iterator;javascript;type-dependent
+AZ5c10s0kyB13zfFiSm9,javascript:S125,MAJOR,CODE_SMELL,desktop_app/src/electron-entrypoint.js,45,Remove this commented out code.,unused
+AZ5c10slkyB13zfFiSm5,css:S4656,MAJOR,BUG,desktop_app/src/web_contents/components/Chart.vue,158,"Duplicate property ""display""",
+AZ5c10sckyB13zfFiSm1,Web:S6853,MAJOR,CODE_SMELL,desktop_app/src/web_contents/components/Forms.vue,49,A form label must be associated with a control and have accessible text.,accessibility
+AZ5c10sckyB13zfFiSm2,Web:S6853,MAJOR,CODE_SMELL,desktop_app/src/web_contents/components/Forms.vue,119,A form label must be associated with a control and have accessible text.,accessibility
+AZ5c10sTkyB13zfFiSm0,Web:ImgWithoutAltCheck,MINOR,CODE_SMELL,desktop_app/src/web_contents/components/MainContent.vue,9,"Add an ""alt"" attribute to this image.",accessibility;wcag2-a
+AZ5c10stkyB13zfFiSm7,css:S125,MAJOR,CODE_SMELL,desktop_app/src/web_contents/components/SideNav.vue,87,Remove this commented out code.,unused
+AZ5c10sKkyB13zfFiSmz,javascript:S7757,MINOR,CODE_SMELL,desktop_app/src/web_contents/utils/stopwatch.js,6,Prefer class field declaration over `this` assignment in constructor for static values.,convention;es2022

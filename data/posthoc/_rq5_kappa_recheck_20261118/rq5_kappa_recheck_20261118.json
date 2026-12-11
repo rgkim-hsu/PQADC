@@ -1,0 +1,67 @@
+{
+ "n_pairs": 96,
+ "n_complete_pairs": 92,
+ "n_judgments": 284,
+ "incomplete_pairs": [
+  [
+   "A07",
+   1,
+   [
+    "M1",
+    "M3"
+   ]
+  ],
+  [
+   "A07",
+   2,
+   [
+    "M1",
+    "M3"
+   ]
+  ],
+  [
+   "A07",
+   3,
+   [
+    "M1",
+    "M3"
+   ]
+  ],
+  [
+   "A07",
+   4,
+   [
+    "M1",
+    "M3"
+   ]
+  ]
+ ],
+ "P0": {
+  "kappa_92_complete_pairs": 0.0184,
+  "kappa_original_method_96": -0.0224,
+  "unanimous_96": 0.6875,
+  "unanimous_92": 0.6739,
+  "yes_count": 35
+ },
+ "P1": {
+  "kappa_92_complete_pairs": -0.0575,
+  "kappa_original_method_96": -0.1122,
+  "unanimous_96": 0.8438,
+  "unanimous_92": 0.837,
+  "yes_count": 15
+ },
+ "P2": {
+  "kappa_92_complete_pairs": -0.0426,
+  "kappa_original_method_96": -0.1003,
+  "unanimous_96": 0.8438,
+  "unanimous_92": 0.837,
+  "yes_count": 7
+ },
+ "P3": {
+  "kappa_92_complete_pairs": -0.0575,
+  "kappa_original_method_96": -0.1122,
+  "unanimous_96": 0.8438,
+  "unanimous_92": 0.837,
+  "yes_count": 0
+ }
+}

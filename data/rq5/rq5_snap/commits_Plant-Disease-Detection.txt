@@ -1,0 +1,12 @@
+@@bbff390	RQ5 AZ58lIbD6nhd5cS8TbMC: quick_eval.load_test_images 정답 라벨 추론 분리 (A07-ADR003-결정-1)
+
+scripts/quick_eval.py
+@@af05ba2	RQ5 AZ58lIZT6nhd5cS8TbLO: ModelService.predict 클래스별 결과 구성 분리 (A07-ADR003-결정-1)
+
+backend/app/model_service.py
+@@2bd0874	RQ5 AZ58lIZK6nhd5cS8TbLJ: RequestBatcher._process_batches 수집·결과 전달·오류 전파 분리 (A07-ADR003-결정-1)
+
+backend/app/performance.py
+@@7e76e80	RQ5 AZ58lIYl6nhd5cS8TbK2: TensorFlowAdapter._generate_smart_prediction 클래스별 가중 규칙 분리 (A07-ADR003-결정-1)
+
+backend/app/adapters/tensorflow_adapter.py

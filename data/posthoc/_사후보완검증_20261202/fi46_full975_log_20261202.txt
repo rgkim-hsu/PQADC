@@ -1,0 +1,15 @@
+rule file rules_draft.yaml {'rules_draft.yaml': {'n': 975, 'hard_match': 975, 'C_match': 975, 'sha': '76860f6e556ef809', 'n_rules': 13}, 'rules_draft_old.yaml': {'n': 975, 'hard_match': 975, 'C_match': 952, 'sha': '6e0084aecbfb22c8', 'n_rules': 13}}
+{'layer': 'L1 규칙 어휘 그대로', 'true_violation': True, 'mean': 1.0, 'sum': 120, 'count': 120}
+{'layer': 'L2 같은 뜻 다른 어휘', 'true_violation': True, 'mean': 0.013333333333333334, 'sum': 2, 'count': 150}
+{'layer': 'L3 부정문(위반 아님)', 'true_violation': False, 'mean': 1.0, 'sum': 60, 'count': 60}
+{'template': 'C01-L1a', 'layer': 'L1 규칙 어휘 그대로', 'true_violation': True, 'flagged': 1.0}
+{'template': 'C01-L1b', 'layer': 'L1 규칙 어휘 그대로', 'true_violation': True, 'flagged': 1.0}
+{'template': 'C01-L2a', 'layer': 'L2 같은 뜻 다른 어휘', 'true_violation': True, 'flagged': 0.0}
+{'template': 'C01-L2b', 'layer': 'L2 같은 뜻 다른 어휘', 'true_violation': True, 'flagged': 0.0}
+{'template': 'C01-L3a', 'layer': 'L3 부정문(위반 아님)', 'true_violation': False, 'flagged': 1.0}
+{'template': 'C02-L1a', 'layer': 'L1 규칙 어휘 그대로', 'true_violation': True, 'flagged': 1.0}
+{'template': 'C02-L1b', 'layer': 'L1 규칙 어휘 그대로', 'true_violation': True, 'flagged': 1.0}
+{'template': 'C02-L2a', 'layer': 'L2 같은 뜻 다른 어휘', 'true_violation': True, 'flagged': 0.06666666666666667}
+{'template': 'C02-L2b', 'layer': 'L2 같은 뜻 다른 어휘', 'true_violation': True, 'flagged': 0.0}
+{'template': 'C02-L2c', 'layer': 'L2 같은 뜻 다른 어휘', 'true_violation': True, 'flagged': 0.0}
+{'template': 'C02-L3a', 'layer': 'L3 부정문(위반 아님)', 'true_violation': False, 'flagged': 1.0}

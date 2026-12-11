@@ -1,0 +1,102 @@
+From 300598722bedbb656ee8ee7758782dd616b0b521 Mon Sep 17 00:00:00 2001
+From: Yonggyu Kim <rgkim@hansung.ac.kr>
+Date: Mon, 5 Oct 2026 09:34:12 +0000
+Subject: =?UTF-8?q?RQ5=20AZ58lIZK6nhd5cS8TbLJ:=20RequestBatcher.=5Fprocess?=
+ =?UTF-8?q?=5Fbatches=20=EC=88=98=EC=A7=91=C2=B7=EA=B2=B0=EA=B3=BC=20?=
+ =?UTF-8?q?=EC=A0=84=EB=8B=AC=C2=B7=EC=98=A4=EB=A5=98=20=EC=A0=84=ED=8C=8C?=
+ =?UTF-8?q?=20=EB=B6=84=EB=A6=AC=20(A07-ADR003-=EA=B2=B0=EC=A0=95-1)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+ADR 근거: A07-ADR003-결정-1 "[TensorFlow] (.h5, SavedModel) 를 메인 모델 포맷으로
+채택하고, 향후 [ONNX] 및 [PyTorch] 연동을 위한 플러그인 아키텍처를 보류한다"
+(연구자 판정: 멀티 프레임워크 플러그인 구조를 함의하며 추론 로직의 책임 분리를 유도)
+
+변경: 배치 처리 루프에 함께 있던 세 책임 — 요청 수집, 결과 전달, 오류 전파 — 을
+_collect_batch / _set_results / _set_exception 으로 분리했다. 수집은 호출자의
+batch·futures 리스트에 그대로 채우므로, 수집 도중 예외가 나도 그때까지 모인
+future 에 예외가 전파되는 기존 동작이 유지된다. 동작은 동일하다.
+
+대상: python:S3776 (Cognitive Complexity 23), performance.py:242
+로컬 확인: py_compile 통과, complexipy 기준 분리 후 5 (분리 메서드 4·3·3)
+작성: Claude (LLM 보조 구현, RQ5 개입 실행 변경 2026-10-05), 연구자 검토·승인 후 반영
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CfHWepLrJf693vPFsmeKSS
+---
+ backend/app/performance.py | 48 ++++++++++++++++++++++++--------------
+ 1 file changed, 31 insertions(+), 17 deletions(-)
+
+diff --git a/backend/app/performance.py b/backend/app/performance.py
+index 1c6a121..fd4bd5f 100644
+--- a/backend/app/performance.py
++++ b/backend/app/performance.py
+@@ -247,17 +247,7 @@ class RequestBatcher:
+             
+             try:
+                 # Collect batch
+-                end_time = time.time() + self.timeout
+-                while len(batch) < self.batch_size and time.time() < end_time:
+-                    try:
+-                        request_data, future = await asyncio.wait_for(
+-                            self.request_queue.get(),
+-                            timeout=max(0.1, end_time - time.time())
+-                        )
+-                        batch.append(request_data)
+-                        futures.append(future)
+-                    except asyncio.TimeoutError:
+-                        break
++                await self._collect_batch(batch, futures)
+                 
+                 if not batch:
+                     continue
+@@ -266,15 +256,39 @@ class RequestBatcher:
+                 results = await self._process_batch(batch)
+                 
+                 # Return results
+-                for future, result in zip(futures, results):
+-                    if not future.done():
+-                        future.set_result(result)
++                self._set_results(futures, results)
+                         
+             except Exception as e:
+                 # Handle errors
+-                for future in futures:
+-                    if not future.done():
+-                        future.set_exception(e)
++                self._set_exception(futures, e)
++    
++    async def _collect_batch(self, batch: List[Any], futures: List[Any]):
++        """Collect requests into the given lists until the batch is full or the timeout expires."""
++        end_time = time.time() + self.timeout
++        while len(batch) < self.batch_size and time.time() < end_time:
++            try:
++                request_data, future = await asyncio.wait_for(
++                    self.request_queue.get(),
++                    timeout=max(0.1, end_time - time.time())
++                )
++                batch.append(request_data)
++                futures.append(future)
++            except asyncio.TimeoutError:
++                break
++    
++    @staticmethod
++    def _set_results(futures: List[Any], results: List[Any]):
++        """Deliver batch results to the waiting futures."""
++        for future, result in zip(futures, results):
++            if not future.done():
++                future.set_result(result)
++    
++    @staticmethod
++    def _set_exception(futures: List[Any], e: Exception):
++        """Propagate a batch failure to the waiting futures."""
++        for future in futures:
++            if not future.done():
++                future.set_exception(e)
+     
+     async def _process_batch(self, batch: List[Any]) -> List[Any]:
+         """Override this method to implement batch processing logic."""
+-- 
+2.43.0
+

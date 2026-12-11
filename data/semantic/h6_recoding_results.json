@@ -1,0 +1,16 @@
+{
+ "raters": [
+  "R1_작성완료_nova",
+  "R2_완료_gzdz",
+  "R3_작성완료_rgkim"
+ ],
+ "pairwise_kappa": {
+  "R1_작성완료_nova-R2_완료_gzdz": 0.481,
+  "R1_작성완료_nova-R3_작성완료_rgkim": 0.425,
+  "R2_완료_gzdz-R3_작성완료_rgkim": 0.079
+ },
+ "fleiss_kappa": 0.329,
+ "majority_fp_rate": 0.64,
+ "irr_usable": false,
+ "H6_verdict": "IRR 부족으로 확정 불가"
+}

@@ -1,0 +1,243 @@
+From 754ed2f41047cbce4e0947cd6ec02a887731a3fc Mon Sep 17 00:00:00 2001
+From: Yonggyu Kim <rgkim@hansung.ac.kr>
+Date: Mon, 5 Oct 2026 09:21:36 +0000
+Subject: =?UTF-8?q?RQ5=20AZ6Bno94rWOMbpgyTbKU:=20HueBridge.PollAsync=20?=
+ =?UTF-8?q?=EA=B8=B0=EA=B8=B0=20=EC=9C=A0=ED=98=95=EB=B3=84=20=EC=83=9D?=
+ =?UTF-8?q?=EC=84=B1=C2=B7=EA=B0=B1=EC=8B=A0=20=EC=B2=98=EB=A6=AC=20?=
+ =?UTF-8?q?=EB=B6=84=EB=A6=AC=20(A06-ADR004-=EA=B2=B0=EC=A0=95-1)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+ADR 근거: A06-ADR004-결정-1 "각 기기 구현체와 UI 위젯을 별도의 프로젝트나 모듈
+단위로 구조화하여 플러그인 또는 레포지토리 확장 방식을 채택한다"
+
+변경: 폴링 메서드 안의 CreateOrUpdate 에 람다로 들어 있던 기기 유형별(전구,
+모션 센서, 버튼, 일반 기기) 갱신·생성 로직을 UpdateDevice / CreateDevice
+메서드로 분리하고, 두 메서드가 쓰는 조회 결과 7종은 HueDeviceResources 레코드로
+묶어 넘긴다. 분기 조건과 호출은 그대로이며 '<응답>.Data' 참조만
+'resources.<항목>' 으로 바뀌었다. 동작은 동일하다.
+
+대상: csharpsquid:S3776 (Cognitive Complexity 52), HueBridge.cs:107
+작성: Claude (LLM 보조 구현, RQ5 개입 실행 변경 2026-10-05), 연구자 검토·승인 후 반영
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CfHWepLrJf693vPFsmeKSS
+---
+ src/HomeBlaze.Philips.Hue/HueBridge.cs | 189 ++++++++++++++-----------
+ 1 file changed, 103 insertions(+), 86 deletions(-)
+
+diff --git a/src/HomeBlaze.Philips.Hue/HueBridge.cs b/src/HomeBlaze.Philips.Hue/HueBridge.cs
+index 22690fc..ede0774 100644
+--- a/src/HomeBlaze.Philips.Hue/HueBridge.cs
++++ b/src/HomeBlaze.Philips.Hue/HueBridge.cs
+@@ -175,96 +175,16 @@ namespace HomeBlaze.Philips.Hue
+                     var temperatures = await _client.GetTemperaturesAsync();
+                     var lightLevels = await _client.GetLightLevelsAsync();
+ 
++                    var resources = new HueDeviceResources(
++                        zigbeeConnectivities.Data, devicePowers.Data, lights.Data, motions.Data,
++                        buttons.Data, temperatures.Data, lightLevels.Data);
++
+                     var allDevices = devices
+                         .Data
+                         .CreateOrUpdate(Devices,
+                             (a, b) => a.Id == b.ResourceId,
+-                            (a, device) =>
+-                            {
+-                                var services = device.Services?.Select(s => s.Rid).ToArray() ?? Array.Empty<Guid>();
+-                                var zigbeeConnectivity = zigbeeConnectivities.Data.SingleOrDefault(s => services.Contains(s.Id));
+-                                var devicePower = devicePowers.Data.SingleOrDefault(s => services.Contains(s.Id));
+-
+-                                var lightService = device.Services?.SingleOrDefault(s => s.Rtype == "light");
+-                                if (lightService is not null)
+-                                {
+-                                    var light = lights.Data.SingleOrDefault(l => l.Id == lightService.Rid);
+-                                    if (light is not null)
+-                                    {
+-                                        ((HueLightbulb)a).Update(device, zigbeeConnectivity, light);
+-                                        return;
+-                                    }
+-                                }
+-
+-                                var motionService = device.Services?.SingleOrDefault(s => s.Rtype == "motion");
+-                                if (motionService is not null)
+-                                {
+-                                    var motion = motions.Data.SingleOrDefault(l => l.Id == motionService.Rid);
+-                                    if (motion is not null && a is HueMotionDevice motionDevice)
+-                                    {
+-                                        var temperature = temperatures.Data.SingleOrDefault(s => services.Contains(s.Id));
+-                                        var lightLevel = lightLevels.Data.SingleOrDefault(s => services.Contains(s.Id));
+-                                        ((HueMotionDevice)a).Update(device, zigbeeConnectivity, devicePower, temperature, lightLevel, motion);
+-                                        return;
+-                                    }
+-                                }
+-
+-                                var buttonsService = device.Services?
+-                                   .Where(s => s.Rtype == "button")
+-                                   .Select(s => buttons.Data.SingleOrDefault(b => b.Id == s.Rid))
+-                                   .Where(s => s is not null)
+-                                   .ToArray();
+-
+-                                if (buttonsService is not null && buttonsService.Any())
+-                                {
+-                                    ((HueButtonDevice)a).Update(device, zigbeeConnectivity, devicePower, buttonsService!);
+-                                    return;
+-                                }
+-
+-                                a.Update(device, zigbeeConnectivity);
+-                            },
+-                            device =>
+-                            {
+-                                var services = device.Services?.Select(s => s.Rid).ToArray() ?? Array.Empty<Guid>();
+-                                var zigbeeConnectivity = zigbeeConnectivities.Data.SingleOrDefault(s => services.Contains(s.Id));
+-                                var devicePower = devicePowers.Data.SingleOrDefault(s => services.Contains(s.Id));
+-
+-                                var lightService = device.Services?.SingleOrDefault(s => s.Rtype == "light");
+-                                if (lightService is not null)
+-                                {
+-                                    var light = lights.Data.SingleOrDefault(l => l.Id == lightService.Rid);
+-                                    if (light is not null)
+-                                    {
+-                                        return new HueLightbulb(device, zigbeeConnectivity, light, this);
+-                                    }
+-                                }
+-
+-                                var motionService = device.Services?.SingleOrDefault(s => s.Rtype == "motion");
+-                                if (motionService is not null)
+-                                {
+-                                    var motion = motions.Data.SingleOrDefault(l => l.Id == motionService.Rid);
+-                                    if (motion is not null)
+-                                    {
+-                                        var temperature = temperatures.Data.SingleOrDefault(s => services.Contains(s.Id));
+-                                        var lightLevel = lightLevels.Data.SingleOrDefault(s => services.Contains(s.Id));
+-
+-                                        return new HueMotionDevice(device, zigbeeConnectivity, devicePower, temperature, lightLevel, motion, this);
+-                                    }
+-                                }
+-
+-                                var buttonsService = device.Services?
+-                                   .Where(s => s.Rtype == "button")
+-                                   .Select(s => buttons.Data.SingleOrDefault(b => b.Id == s.Rid))
+-                                   .Where(s => s is not null)
+-                                   .ToArray();
+-
+-                                if (buttonsService is not null && buttonsService.Any())
+-                                {
+-                                    return new HueButtonDevice(device, zigbeeConnectivity, devicePower, buttonsService!, this);
+-                                }
+-
+-                                return new HueDevice(device, zigbeeConnectivity, this);
+-                            })
++                            (a, device) => UpdateDevice(a, device, resources),
++                            device => CreateDevice(device, resources))
+                         .OrderBy(c => c.Title)
+                         .ToArray();
+ 
+@@ -345,6 +265,103 @@ namespace HomeBlaze.Philips.Hue
+             }
+         }
+ 
++        private sealed record HueDeviceResources(
++            List<HueApi.Models.ZigbeeConnectivity> ZigbeeConnectivities,
++            List<HueApi.Models.DevicePower> DevicePowers,
++            List<HueApi.Models.Light> Lights,
++            List<HueApi.Models.Sensors.MotionResource> Motions,
++            List<HueApi.Models.ButtonResource> Buttons,
++            List<HueApi.Models.Sensors.TemperatureResource> Temperatures,
++            List<HueApi.Models.Sensors.LightLevel> LightLevels);
++
++        private static void UpdateDevice(HueDevice a, HueApi.Models.Device device, HueDeviceResources resources)
++        {
++            var services = device.Services?.Select(s => s.Rid).ToArray() ?? Array.Empty<Guid>();
++            var zigbeeConnectivity = resources.ZigbeeConnectivities.SingleOrDefault(s => services.Contains(s.Id));
++            var devicePower = resources.DevicePowers.SingleOrDefault(s => services.Contains(s.Id));
++
++            var lightService = device.Services?.SingleOrDefault(s => s.Rtype == "light");
++            if (lightService is not null)
++            {
++                var light = resources.Lights.SingleOrDefault(l => l.Id == lightService.Rid);
++                if (light is not null)
++                {
++                    ((HueLightbulb)a).Update(device, zigbeeConnectivity, light);
++                    return;
++                }
++            }
++
++            var motionService = device.Services?.SingleOrDefault(s => s.Rtype == "motion");
++            if (motionService is not null)
++            {
++                var motion = resources.Motions.SingleOrDefault(l => l.Id == motionService.Rid);
++                if (motion is not null && a is HueMotionDevice motionDevice)
++                {
++                    var temperature = resources.Temperatures.SingleOrDefault(s => services.Contains(s.Id));
++                    var lightLevel = resources.LightLevels.SingleOrDefault(s => services.Contains(s.Id));
++                    ((HueMotionDevice)a).Update(device, zigbeeConnectivity, devicePower, temperature, lightLevel, motion);
++                    return;
++                }
++            }
++
++            var buttonsService = device.Services?
++               .Where(s => s.Rtype == "button")
++               .Select(s => resources.Buttons.SingleOrDefault(b => b.Id == s.Rid))
++               .Where(s => s is not null)
++               .ToArray();
++
++            if (buttonsService is not null && buttonsService.Any())
++            {
++                ((HueButtonDevice)a).Update(device, zigbeeConnectivity, devicePower, buttonsService!);
++                return;
++            }
++
++            a.Update(device, zigbeeConnectivity);
++        }
++
++        private HueDevice CreateDevice(HueApi.Models.Device device, HueDeviceResources resources)
++        {
++            var services = device.Services?.Select(s => s.Rid).ToArray() ?? Array.Empty<Guid>();
++            var zigbeeConnectivity = resources.ZigbeeConnectivities.SingleOrDefault(s => services.Contains(s.Id));
++            var devicePower = resources.DevicePowers.SingleOrDefault(s => services.Contains(s.Id));
++
++            var lightService = device.Services?.SingleOrDefault(s => s.Rtype == "light");
++            if (lightService is not null)
++            {
++                var light = resources.Lights.SingleOrDefault(l => l.Id == lightService.Rid);
++                if (light is not null)
++                {
++                    return new HueLightbulb(device, zigbeeConnectivity, light, this);
++                }
++            }
++
++            var motionService = device.Services?.SingleOrDefault(s => s.Rtype == "motion");
++            if (motionService is not null)
++            {
++                var motion = resources.Motions.SingleOrDefault(l => l.Id == motionService.Rid);
++                if (motion is not null)
++                {
++                    var temperature = resources.Temperatures.SingleOrDefault(s => services.Contains(s.Id));
++                    var lightLevel = resources.LightLevels.SingleOrDefault(s => services.Contains(s.Id));
++
++                    return new HueMotionDevice(device, zigbeeConnectivity, devicePower, temperature, lightLevel, motion, this);
++                }
++            }
++
++            var buttonsService = device.Services?
++               .Where(s => s.Rtype == "button")
++               .Select(s => resources.Buttons.SingleOrDefault(b => b.Id == s.Rid))
++               .Where(s => s is not null)
++               .ToArray();
++
++            if (buttonsService is not null && buttonsService.Any())
++            {
++                return new HueButtonDevice(device, zigbeeConnectivity, devicePower, buttonsService!, this);
++            }
++
++            return new HueDevice(device, zigbeeConnectivity, this);
++        }
++
+         private void OnEventStreamMessage(string bridgeIp, List<EventStreamResponse> events)
+         {
+             foreach (var ev in events)
+-- 
+2.43.0
+

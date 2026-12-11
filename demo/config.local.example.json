@@ -1,0 +1,16 @@
+{
+ "botare_root": "D:\\Drives\\rgApexAI\\Bot@re-view",
+ "ollama_url": "http://127.0.0.1:11434",
+ "models": {
+  "gemma": "gemma4:12b",
+  "qwen": "qwen3.5:9b",
+  "ministral": "ministral-3:14b"
+ },
+ "port": 8765,
+ "use_rag": true,
+ "hf_offline": true,
+ "num_predict": null,
+ "pool_stream_cps": 900,
+ "github_token": null,
+ "sonar_token": null
+}

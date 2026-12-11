@@ -1,0 +1,13 @@
+﻿project,ncloc,files,langs,note
+rgkim-hsu_Farmbot-Web-App,214022,2567,css=10796;docker=20;js=1750;py=158;ruby=27229;ts=173113;web=525;yaml=431,
+rgkim-hsu_HomeBlaze,34304,685,cs=34039;docker=15;js=6;web=80;xml=6;yaml=158,
+rgkim-hsu_Hydro0x01,9940,91,c=591;cpp=2423;css=922;docker=42;js=22;py=782;ts=5060;web=18;yaml=80,
+rgkim-hsu_IOT-Smart_Farming,26416,209,java=22375;py=87;xml=3954,
+rgkim-hsu_Plant-Disease-Detection,3927,43,css=37;js=59;py=2878;shell=15;ts=905;web=14;yaml=19,
+rgkim-hsu_Plant-Disease-Monitoring,549,18,css=127;js=136;py=247;web=20;yaml=19,
+rgkim-hsu_SADRA,3104,6,py=3104,
+rgkim-hsu_Smart_Farming,5977,75,c=250;cpp=915;css=117;js=25;plsql=27;shell=9;ts=4551;yaml=83,
+rgkim-hsu_Smart-Farm-moxer,4201,86,css=44;js=89;py=784;ts=3252;web=13;yaml=19,
+rgkim-hsu_Smart-Greenhouse-Monitoring-System,24166,108,css=12992;js=10658;plsql=76;py=377;web=40;yaml=23,
+rgkim-hsu_Smart-IoT-Planting-System,1102,65,plsql=22;py=984;shell=71;yaml=25,
+rgkim-hsu_smartsilo,1826,25,js=1749;objc=31;web=25;yaml=21,

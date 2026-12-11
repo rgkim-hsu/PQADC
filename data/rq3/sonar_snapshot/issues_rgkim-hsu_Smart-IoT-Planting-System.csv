@@ -1,0 +1,75 @@
+﻿key,rule,severity,type,component,line,message,tags
+AZ5dXjmD8fW-p5SW016n,shell:S6584,MAJOR,CODE_SMELL,cloud/deploy/cloud_deploy.sh,6,Add consent flag so that this command doesn't require user confirmation.,shell
+AZ5dXjmD8fW-p5SW016o,shell:S8541,MAJOR,VULNERABILITY,cloud/deploy/cloud_deploy.sh,7,"Omitting ""--only-binary :all:"" can lead to the execution of setup scripts. Make sure it is safe here.",cwe
+AZ5dXjmD8fW-p5SW016p,shell:S8541,MAJOR,VULNERABILITY,cloud/deploy/cloud_deploy.sh,24,"Omitting ""--only-binary :all:"" can lead to the execution of setup scripts. Make sure it is safe here.",cwe
+AZ5dXjmD8fW-p5SW016q,shell:S8541,MAJOR,VULNERABILITY,cloud/deploy/cloud_deploy.sh,26,"Omitting ""--only-binary :all:"" can lead to the execution of setup scripts. Make sure it is safe here.",cwe
+AZ5dXjhk8fW-p5SW016m,shell:S8541,MAJOR,VULNERABILITY,gateway/deploy/gw_deploy.sh,9,"Omitting ""--only-binary :all:"" can lead to the execution of setup scripts. Make sure it is safe here.",cwe
+AZ5c0TTuY6aTFnYhS6-e,python:S1192,CRITICAL,CODE_SMELL,gateway/src/database.py,9,Define a constant instead of duplicating this literal 'gw.db' 3 times.,design
+AZ5c0TTIY6aTFnYhS6-V,python:S1542,MAJOR,CODE_SMELL,gateway/src/test/thread_queue.py,6,"Rename function ""Producer"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TTIY6aTFnYhS6-W,python:S1542,MAJOR,CODE_SMELL,gateway/src/test/thread_queue.py,13,"Rename function ""Consumer"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TV-Y6aTFnYhS6_S,python:S1481,MINOR,CODE_SMELL,cloud/mqtt_server/pub.py,10,"Remove the unused local variable ""ret"".",unused
+AZ5c0TV-Y6aTFnYhS6_T,python:S1313,MINOR,CODE_SMELL,cloud/mqtt_server/pub.py,10,"Make sure using this hardcoded IP address ""192.168.0.4"" is safe here.",bad-practice;former-hotspot
+AZ5c0TV-Y6aTFnYhS6_R,python:S1481,MINOR,CODE_SMELL,cloud/mqtt_server/pub.py,11,"Remove the unused local variable ""message"".",unused
+AZ5c0TV3Y6aTFnYhS6_Q,python:S1313,MINOR,CODE_SMELL,cloud/mqtt_server/sub.py,10,"Make sure using this hardcoded IP address ""192.168.0.4"" is safe here.",bad-practice;former-hotspot
+AZ5c0TUwY6aTFnYhS6-y,python:S1192,CRITICAL,CODE_SMELL,device/src/upcd8544.py,7,"Define a constant instead of duplicating this literal ""Markus Birth"" 3 times.",design
+AZ5c0TUwY6aTFnYhS6-z,python:S5754,CRITICAL,CODE_SMELL,device/src/upcd8544.py,59,Specify an exception class to catch or reraise the exception,bad-practice;error-handling;suspicious
+AZ5c0TUwY6aTFnYhS6-x,python:S1192,CRITICAL,CODE_SMELL,device/src/upcd8544.py,176,"Define a constant instead of duplicating this literal ""Please switch to extended instruction set first."" 3 times.",design
+AZ5c0TUwY6aTFnYhS6-0,python:S5720,CRITICAL,CODE_SMELL,device/src/upcd8544.py,290,"Rename ""str"" to ""self"" or add the missing ""self"" parameter.",confusing;convention;suspicious
+AZ5c0TUwY6aTFnYhS6-1,python:S1172,MAJOR,CODE_SMELL,device/src/upcd8544.py,290,"Remove the unused function parameter ""x"".",unused
+AZ5c0TUwY6aTFnYhS6-2,python:S1172,MAJOR,CODE_SMELL,device/src/upcd8544.py,290,"Remove the unused function parameter ""space"".",unused
+AZ5c0TUwY6aTFnYhS6-3,python:S1172,MAJOR,CODE_SMELL,device/src/upcd8544.py,290,"Remove the unused function parameter ""y"".",unused
+AZ5c0TUwY6aTFnYhS6-4,python:S1172,MAJOR,CODE_SMELL,device/src/upcd8544.py,290,"Remove the unused function parameter ""str"".",unused
+AZ5c0TT-Y6aTFnYhS6-o,python:S1172,MAJOR,CODE_SMELL,gateway/src/alarm.py,16,"Remove the unused function parameter ""content"".",unused
+AZ5c0TT-Y6aTFnYhS6-p,python:S1172,MAJOR,CODE_SMELL,gateway/src/alarm.py,16,"Remove the unused function parameter ""num"".",unused
+AZ5c0TT2Y6aTFnYhS6-f,python:S1542,MAJOR,CODE_SMELL,gateway/src/main_queue_thread.py,6,"Rename function ""Producer"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TT2Y6aTFnYhS6-g,python:S1542,MAJOR,CODE_SMELL,gateway/src/main_queue_thread.py,13,"Rename function ""Consumer"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TT2Y6aTFnYhS6-h,python:S1481,MINOR,CODE_SMELL,gateway/src/main_queue_thread.py,17,"Remove the unused local variable ""data"".",unused
+AZ5c0TT3Y6aTFnYhS6-i,python:S125,MAJOR,CODE_SMELL,gateway/src/main_queue_thread.py,31,Remove this commented out code.,unused
+AZ5c0TT3Y6aTFnYhS6-j,python:S1542,MAJOR,CODE_SMELL,gateway/src/main_queue_thread.py,34,"Rename function ""Lora"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TT3Y6aTFnYhS6-k,python:S1542,MAJOR,CODE_SMELL,gateway/src/main_queue_thread.py,46,"Rename function ""Lora_json"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TT3Y6aTFnYhS6-l,python:S3776,CRITICAL,CODE_SMELL,gateway/src/main_queue_thread.py,46,Refactor this function to reduce its Cognitive Complexity from 24 to the 15 allowed.,brain-overload
+AZ5c0TT3Y6aTFnYhS6-m,python:S108,MAJOR,CODE_SMELL,gateway/src/main_queue_thread.py,50,Either remove or fill this block of code.,suspicious
+AZ5c0TT3Y6aTFnYhS6-n,python:S125,MAJOR,CODE_SMELL,gateway/src/main_queue_thread.py,54,Remove this commented out code.,unused
+AZ5c0TVtY6aTFnYhS6_P,secrets:S6687,BLOCKER,VULNERABILITY,cloud/platform/sips/sips/settings.py,23,"Make sure this Django key gets revoked, changed, and removed from the code.",cwe
+AZ5c0TQ_Y6aTFnYhS6-Q,python:S117,MINOR,CODE_SMELL,gateway/src/backup_db.py,22,"Rename this local variable ""desTime"" to match the regular expression ^[_a-z][a-z0-9_]*$.",convention
+AZ5c0TQ_Y6aTFnYhS6-N,python:S1542,MAJOR,CODE_SMELL,gateway/src/backup_db.py,10,"Rename function ""doFunc"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TQ_Y6aTFnYhS6-R,python:S1542,MAJOR,CODE_SMELL,gateway/src/backup_db.py,19,"Rename function ""doFirst"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TQ_Y6aTFnYhS6-P,python:S117,MINOR,CODE_SMELL,gateway/src/backup_db.py,20,"Rename this local variable ""curTime"" to match the regular expression ^[_a-z][a-z0-9_]*$.",convention
+AZ5c0TTZY6aTFnYhS6-Y,python:S1542,MAJOR,CODE_SMELL,gateway/src/test/thread_test/threading_test.py,5,"Rename function ""Lora"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TTZY6aTFnYhS6-Z,python:S1542,MAJOR,CODE_SMELL,gateway/src/test/thread_test/threading_test.py,10,"Rename function ""Lora_json"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TUHY6aTFnYhS6-q,python:S125,MAJOR,CODE_SMELL,device/src/test/dht11_test.py,21,Remove this commented out code.,unused
+AZ5c0TVOY6aTFnYhS6_I,python:S3776,CRITICAL,CODE_SMELL,device/src/DHT11.py,11,Refactor this function to reduce its Cognitive Complexity from 21 to the 15 allowed.,brain-overload
+AZ5c0TVOY6aTFnYhS6_G,python:S1854,MAJOR,CODE_SMELL,device/src/DHT11.py,14,Remove this assignment to local variable 'gpio_pin'; the value is never used.,cwe;unused
+AZ5c0TVOY6aTFnYhS6_H,python:S1763,MAJOR,BUG,device/src/DHT11.py,72,Delete this unreachable code or refactor the code to make it reachable.,cwe;unused
+AZ5c0TVOY6aTFnYhS6_F,python:S116,MINOR,CODE_SMELL,device/src/DHT11.py,7,"Rename this field ""PinName"" to match the regular expression ^[_a-z][_a-z0-9]*$.",convention
+AZ5c0TVIY6aTFnYhS6_E,python:S1542,MAJOR,CODE_SMELL,device/src/WaterLevel.py,14,"Rename function ""getWaterLevel"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TUQY6aTFnYhS6-r,python:S1542,MAJOR,CODE_SMELL,device/src/rainfall.py,18,"Rename function ""getRainAo"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TUQY6aTFnYhS6-s,python:S1542,MAJOR,CODE_SMELL,device/src/rainfall.py,23,"Rename function ""getRainDo"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TS4Y6aTFnYhS6-T,plsql:S1192,CRITICAL,CODE_SMELL,gateway/src/sqlite/db_init.sql,5,Define a constant instead of duplicating this literal 3 times.,design
+AZ5c0TS4Y6aTFnYhS6-S,plsql:S1192,CRITICAL,CODE_SMELL,gateway/src/sqlite/db_init.sql,6,Define a constant instead of duplicating this literal 4 times.,design
+AZ5c0TUmY6aTFnYhS6-w,python:S1542,MAJOR,CODE_SMELL,device/src/security.py,11,"Rename function ""detectMotion"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TUgY6aTFnYhS6-u,python:S1542,MAJOR,CODE_SMELL,device/src/moisture.py,22,"Rename function ""getMoisAo"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TUgY6aTFnYhS6-v,python:S1542,MAJOR,CODE_SMELL,device/src/moisture.py,27,"Rename function ""getMoisDo"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TTnY6aTFnYhS6-b,python:S125,MAJOR,CODE_SMELL,gateway/src/main_bk.py,27,Remove this commented out code.,unused
+AZ5c0TTnY6aTFnYhS6-c,python:S3776,CRITICAL,CODE_SMELL,gateway/src/main_bk.py,29,Refactor this function to reduce its Cognitive Complexity from 23 to the 15 allowed.,brain-overload
+AZ5c0TTnY6aTFnYhS6-d,python:S5727,CRITICAL,CODE_SMELL,gateway/src/main_bk.py,61,Remove this != comparison; it will always be True.,suspicious
+AZ5c0TU5Y6aTFnYhS6--,python:S125,MAJOR,CODE_SMELL,device/src/LightIntensity.py,68,Remove this commented out code.,unused
+AZ5c0TVfY6aTFnYhS6_M,python:S125,MAJOR,CODE_SMELL,device/src/main.py,77,Remove this commented out code.,unused
+AZ5c0TVfY6aTFnYhS6_L,python:S125,MAJOR,CODE_SMELL,device/src/main.py,68,Remove this commented out code.,unused
+AZ5c0TVfY6aTFnYhS6_K,python:S1542,MAJOR,CODE_SMELL,device/src/main.py,61,"Rename function ""getLightInten"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TVlY6aTFnYhS6_N,python:S125,MAJOR,CODE_SMELL,device/src/main_bk.py,33,Remove this commented out code.,unused
+AZ5c0TTRY6aTFnYhS6-X,python:S5727,CRITICAL,CODE_SMELL,gateway/src/test/LoRa_test_send.py,33,Remove this != comparison; it will always be True.,suspicious
+AZ5c0TTAY6aTFnYhS6-U,python:S5727,CRITICAL,CODE_SMELL,gateway/src/test/LoRa_test_recv.py,41,Remove this != comparison; it will always be True.,suspicious
+AZ5c0TTgY6aTFnYhS6-a,python:S5727,CRITICAL,CODE_SMELL,gateway/src/LoRa.py,43,Remove this != comparison; it will always be True.,suspicious
+AZ5c0TVWY6aTFnYhS6_J,python:S1542,MAJOR,CODE_SMELL,device/src/LoRa.py,24,"Rename function ""Send"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TU5Y6aTFnYhS6-6,python:S125,MAJOR,CODE_SMELL,device/src/LightIntensity.py,53,Remove this commented out code.,unused
+AZ5c0TU5Y6aTFnYhS6-5,python:S1542,MAJOR,CODE_SMELL,device/src/LightIntensity.py,56,"Rename function ""convertToNumber"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TU5Y6aTFnYhS6-7,python:S1172,MAJOR,CODE_SMELL,device/src/LightIntensity.py,63,"Remove the unused function parameter ""addr"".",unused
+AZ5c0TU5Y6aTFnYhS6-8,python:S1542,MAJOR,CODE_SMELL,device/src/LightIntensity.py,63,"Rename function ""readLight"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TU5Y6aTFnYhS6-9,python:S125,MAJOR,CODE_SMELL,device/src/LightIntensity.py,64,Remove this commented out code.,unused
+AZ5c0TUYY6aTFnYhS6-t,python:S125,MAJOR,CODE_SMELL,device/src/boot.py,6,Remove this commented out code.,unused
+AZ5c0TVBY6aTFnYhS6-_,python:S1542,MAJOR,CODE_SMELL,device/src/light.py,6,"Rename function ""Turn_On"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TVBY6aTFnYhS6_A,python:S1542,MAJOR,CODE_SMELL,device/src/light.py,10,"Rename function ""Turn_Off"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TVBY6aTFnYhS6_B,python:S1172,MAJOR,CODE_SMELL,device/src/light.py,15,"Remove the unused function parameter ""par"".",unused
+AZ5c0TVBY6aTFnYhS6_C,python:S1542,MAJOR,CODE_SMELL,device/src/light.py,15,"Rename function ""Lightness"" to match the regular expression ^[a-z_][a-z0-9_]*$.",convention;pep
+AZ5c0TVBY6aTFnYhS6_D,python:S905,MAJOR,BUG,device/src/light.py,16,Remove or refactor this statement; it has no side effects.,cwe;unused

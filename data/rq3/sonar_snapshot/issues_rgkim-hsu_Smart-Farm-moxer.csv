@@ -1,0 +1,44 @@
+﻿key,rule,severity,type,component,line,message,tags
+AZ53r7XIGzJsVDTRBAjy,python:S5890,MAJOR,CODE_SMELL,backend/app/schemas/plant.py,14,"Replace the type hint ""str"" with ""Optional[str]"" or don't assign ""None"" to ""health_status""",confusing;typing
+AZ53r7WsGzJsVDTRBAjv,typescript:S7764,MINOR,CODE_SMELL,frontend/src/apollo/client.ts,39,Prefer `globalThis` over `window`.,es2020;portability
+AZ53r7VcGzJsVDTRBAjW,typescript:S6847,MAJOR,CODE_SMELL,frontend/src/components/diseases/AddDiseaseForm.tsx,46,Non-interactive elements should not be assigned mouse or keyboard event listeners.,accessibility;react
+AZ53r7WJGzJsVDTRBAjn,typescript:S6847,MAJOR,CODE_SMELL,frontend/src/components/measurements/MeasurementForm.tsx,47,Non-interactive elements should not be assigned mouse or keyboard event listeners.,accessibility;react
+AZ53r7WAGzJsVDTRBAjm,typescript:S7759,MINOR,CODE_SMELL,frontend/src/components/plants/PlantCard.tsx,38,Prefer `Date.now()` over `Date#getTime()`.,performance;readability
+AZ53r7VvGzJsVDTRBAjY,typescript:S4123,CRITICAL,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,97,"Unexpected `await` of a non-Promise (non-""Thenable"") value.",es2017
+AZ53r7VvGzJsVDTRBAjZ,typescript:S4123,CRITICAL,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,116,"Unexpected `await` of a non-Promise (non-""Thenable"") value.",es2017
+AZ53r7VvGzJsVDTRBAja,typescript:S2486,MINOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,122,Handle this exception or don't catch it at all.,cwe;error-handling;suspicious
+AZ53r7VvGzJsVDTRBAjb,typescript:S7759,MINOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,134,Prefer `Date.now()` over `Date#getTime()`.,performance;readability
+AZ53r7VvGzJsVDTRBAjc,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,206,A form label must be associated with a control.,accessibility;react
+AZ53r7VvGzJsVDTRBAjd,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,216,A form label must be associated with a control.,accessibility;react
+AZ53r7VvGzJsVDTRBAje,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,226,A form label must be associated with a control.,accessibility;react
+AZ53r7VvGzJsVDTRBAjf,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,238,A form label must be associated with a control.,accessibility;react
+AZ53r7VvGzJsVDTRBAjg,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,248,A form label must be associated with a control.,accessibility;react
+AZ53r7VvGzJsVDTRBAjh,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,261,A form label must be associated with a control.,accessibility;react
+AZ53r7VvGzJsVDTRBAji,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,275,A form label must be associated with a control.,accessibility;react
+AZ53r7VvGzJsVDTRBAjj,typescript:S4123,CRITICAL,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,519,"Unexpected `await` of a non-Promise (non-""Thenable"") value.",es2017
+AZ53r7VvGzJsVDTRBAjk,typescript:S4123,CRITICAL,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,554,"Unexpected `await` of a non-Promise (non-""Thenable"") value.",es2017
+AZ53r7V3GzJsVDTRBAjl,typescript:S2486,MINOR,CODE_SMELL,frontend/src/components/plants/PlantDetailsModal.tsx,56,Handle this exception or don't catch it at all.,cwe;error-handling;suspicious
+AZ53r7VkGzJsVDTRBAjX,typescript:S1128,MINOR,CODE_SMELL,frontend/src/components/plants/PlantList.tsx,6,Remove this unused import of 'Filter'.,es2015;type-dependent;unused
+AZ53r7TjGzJsVDTRBAjR,typescript:S4325,MINOR,CODE_SMELL,frontend/src/components/ui/dialog.tsx,28,This assertion is unnecessary since the receiver accepts the original type of the expression.,redundant;type-dependent
+AZ53r7TjGzJsVDTRBAjS,typescript:S6819,MAJOR,CODE_SMELL,frontend/src/components/ui/dialog.tsx,50,"Use <dialog> instead of the ""dialog"" role to ensure accessibility across all devices.",accessibility;react
+AZ53r7VTGzJsVDTRBAjT,typescript:S1128,MINOR,CODE_SMELL,frontend/src/components/ui/use-toast.tsx,2,Remove this unused import of 'useEffect'.,es2015;type-dependent;unused
+AZ53r7VTGzJsVDTRBAjV,typescript:S6481,MAJOR,CODE_SMELL,frontend/src/components/ui/use-toast.tsx,38,The object passed as the value prop to the Context provider changes every render. To fix this consider wrapping it in a useMemo hook.,jsx;performance;react
+AZ53r7W0GzJsVDTRBAjw,typescript:S6481,MAJOR,CODE_SMELL,frontend/src/contexts/AuthContext.tsx,46,The object passed as the value prop to the Context provider changes every render. To fix this consider wrapping it in a useMemo hook.,jsx;performance;react
+AZ53r7WkGzJsVDTRBAju,typescript:S7773,MINOR,CODE_SMELL,frontend/src/hooks/usePlantsGraphQL.ts,44,Prefer `Number.isNaN` over `isNaN`.,convention;es2015
+AZ53r7W9GzJsVDTRBAjx,typescript:S4325,MINOR,CODE_SMELL,frontend/src/main.tsx,12,This assertion is unnecessary since the receiver accepts the original type of the expression.,redundant;type-dependent
+AZ53r7WTGzJsVDTRBAjo,typescript:S4325,MINOR,CODE_SMELL,frontend/src/pages/dashboard/Dashboard.tsx,31,This assertion is unnecessary since the receiver accepts the original type of the expression.,redundant;type-dependent
+AZ53r7WTGzJsVDTRBAjp,typescript:S4325,MINOR,CODE_SMELL,frontend/src/pages/dashboard/Dashboard.tsx,45,This assertion is unnecessary since the receiver accepts the original type of the expression.,redundant;type-dependent
+AZ53r7WTGzJsVDTRBAjq,typescript:S6479,MAJOR,CODE_SMELL,frontend/src/pages/dashboard/Dashboard.tsx,134,Do not use Array index in keys,jsx;performance;react
+AZ53r7WbGzJsVDTRBAjr,typescript:S7764,MINOR,CODE_SMELL,frontend/src/pages/myplants/MyPlants.tsx,81,Prefer `globalThis` over `window`.,es2020;portability
+AZ53r7WbGzJsVDTRBAjs,typescript:S7764,MINOR,CODE_SMELL,frontend/src/pages/myplants/MyPlants.tsx,125,Prefer `globalThis` over `window`.,es2020;portability
+AZ53r7WbGzJsVDTRBAjt,typescript:S7764,MINOR,CODE_SMELL,frontend/src/pages/myplants/MyPlants.tsx,169,Prefer `globalThis` over `window`.,es2020;portability
+AZ53r7XiGzJsVDTRBAj2,python:S112,MAJOR,CODE_SMELL,backend/app/api/graphql/schema.py,124,Replace this generic exception class with a more specific one.,cwe;error-handling
+AZ53r7XpGzJsVDTRBAj3,python:S8410,MINOR,CODE_SMELL,backend/app/api/v1/endpoints/auth.py,17,"Use ""Annotated"" type hints for FastAPI dependency injection",convention;fastapi;type-hint
+AZ53r7XpGzJsVDTRBAj4,python:S8415,MAJOR,CODE_SMELL,backend/app/api/v1/endpoints/auth.py,20,"Document this HTTPException with status code 400 in the ""responses"" parameter.",documentation;fastapi;openapi
+AZ53r7XpGzJsVDTRBAj5,python:S8415,MAJOR,CODE_SMELL,backend/app/api/v1/endpoints/auth.py,22,"Document this HTTPException with status code 400 in the ""responses"" parameter.",documentation;fastapi;openapi
+AZ53r7XpGzJsVDTRBAj6,python:S8410,MINOR,CODE_SMELL,backend/app/api/v1/endpoints/auth.py,30,"Use ""Annotated"" type hints for FastAPI dependency injection",convention;fastapi;type-hint
+AZ53r7XpGzJsVDTRBAj7,python:S8410,MINOR,CODE_SMELL,backend/app/api/v1/endpoints/auth.py,30,"Use ""Annotated"" type hints for FastAPI dependency injection",convention;fastapi;type-hint
+AZ53r7XpGzJsVDTRBAj8,python:S8415,MAJOR,CODE_SMELL,backend/app/api/v1/endpoints/auth.py,35,"Document this HTTPException with status code 401 in the ""responses"" parameter.",documentation;fastapi;openapi
+AZ53r7XRGzJsVDTRBAj0,python:S8392,BLOCKER,VULNERABILITY,backend/app/main.py,31,Avoid binding the application to all network interfaces.,deployment;fastapi;flask;least-privilege;network;uvicorn
+AZ53r7XZGzJsVDTRBAj1,pythonenterprise:S8434,CRITICAL,BUG,backend/app/models/user.py,16,Move this time-dependent expression out of the class body and into a method.,django;pitfall;timing
+AZ53r7XIGzJsVDTRBAjz,python:S8396,CRITICAL,CODE_SMELL,backend/app/schemas/plant.py,41,Add an explicit default value to this optional field.,pydantic;type-hint;validation

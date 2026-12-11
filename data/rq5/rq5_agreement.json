@@ -1,0 +1,50 @@
+{
+ "registered_at": "20260906",
+ "judges": [
+  "M1",
+  "M2",
+  "M3"
+ ],
+ "n_pairs": 96,
+ "fleiss_kappa": {
+  "P0": -0.0224,
+  "P1": -0.1122,
+  "P2": -0.1003,
+  "P3": -0.1122
+ },
+ "unanimous_rate": {
+  "P0": 0.6875,
+  "P1": 0.8438,
+  "P2": 0.8438,
+  "P3": 0.8438
+ },
+ "n_auto": 81,
+ "n_disagree": 15,
+ "triage_seed_formula": "sha256('triage|20260906')",
+ "strata_n": 4,
+ "human_scope": "full",
+ "degeneracy": {
+  "constant_majority": [
+   "P1",
+   "P2",
+   "P3"
+  ],
+  "no_positive": [
+   "P3"
+  ],
+  "judge_no_positive": {
+   "M1": [
+    "P2",
+    "P3"
+   ],
+   "M2": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "M3": [
+    "P3"
+   ]
+  }
+ }
+}

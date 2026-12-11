@@ -1,0 +1,96 @@
+From 805b081f9eda815af9eec5217fdb7e727a3c9008 Mon Sep 17 00:00:00 2001
+From: Yonggyu Kim <rgkim@hansung.ac.kr>
+Date: Mon, 5 Oct 2026 09:34:30 +0000
+Subject: =?UTF-8?q?RQ5=20AZ58lIZT6nhd5cS8TbLO:=20ModelService.predict=20?=
+ =?UTF-8?q?=ED=81=B4=EB=9E=98=EC=8A=A4=EB=B3=84=20=EA=B2=B0=EA=B3=BC=20?=
+ =?UTF-8?q?=EA=B5=AC=EC=84=B1=20=EB=B6=84=EB=A6=AC=20(A07-ADR003-=EA=B2=B0?=
+ =?UTF-8?q?=EC=A0=95-1)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+ADR 근거: A07-ADR003-결정-1 "[TensorFlow] (.h5, SavedModel) 를 메인 모델 포맷으로
+채택하고, 향후 [ONNX] 및 [PyTorch] 연동을 위한 플러그인 아키텍처를 보류한다"
+(연구자 판정: 멀티 프레임워크 플러그인 구조를 함의하며 추론 로직의 책임 분리를 유도)
+
+변경: 추론 메서드의 결과 반복문 안에서 클래스 설정·심각도 정보로 상세 예측 결과를
+만들던 부분을 _build_prediction_result 로 분리했다. 필드 구성과 기본값(심각도 0,
+#10B981, 빈 목록·문자열)은 그대로이며 동작은 동일하다.
+
+대상: python:S3776 (Cognitive Complexity 21), model_service.py:59
+로컬 확인: py_compile 통과
+작성: Claude (LLM 보조 구현, RQ5 개입 실행 변경 2026-10-05), 연구자 검토·승인 후 반영
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CfHWepLrJf693vPFsmeKSS
+---
+ backend/app/model_service.py | 46 ++++++++++++++++++++----------------
+ 1 file changed, 25 insertions(+), 21 deletions(-)
+
+diff --git a/backend/app/model_service.py b/backend/app/model_service.py
+index a17942f..cdee0d1 100644
+--- a/backend/app/model_service.py
++++ b/backend/app/model_service.py
+@@ -91,27 +91,7 @@ class ModelService:
+                 disease_class = self.config.get_class_by_id(label)
+                 print(f"[DEBUG] Disease class for label {label}: {disease_class}")
+                 if disease_class:
+-                    severity_info = self.config.get_severity_for_class(label)
+-                    
+-                    prediction_result = PredictionResult(
+-                        label=label,
+-                        confidence=confidence,
+-                        class_name=disease_class.name,
+-                        plant=disease_class.plant,
+-                        disease=disease_class.disease,
+-                        severity=disease_class.severity,
+-                        severity_level=severity_info.level if severity_info else 0,
+-                        severity_color=severity_info.color if severity_info else "#10B981",
+-                        treatment=TreatmentInfo(
+-                            chemical=disease_class.treatment.chemical,
+-                            cultural=disease_class.treatment.cultural,
+-                            preventive=disease_class.treatment.preventive
+-                        ),
+-                        symptoms=disease_class.symptoms or [],
+-                        causes=disease_class.causes or "",
+-                        urgency=disease_class.urgency or "",
+-                        economic_impact=disease_class.economic_impact or ""
+-                    )
++                    prediction_result = self._build_prediction_result(label, confidence, disease_class)
+                     detailed_predictions.append(prediction_result)
+             
+             # Handle uncertain predictions
+@@ -168,6 +148,30 @@ class ModelService:
+             print(f"Error during prediction: {e}")
+             raise
+     
++    def _build_prediction_result(self, label, confidence, disease_class) -> PredictionResult:
++        """Build the detailed prediction result for one class using the dynamic configuration."""
++        severity_info = self.config.get_severity_for_class(label)
++        
++        return PredictionResult(
++            label=label,
++            confidence=confidence,
++            class_name=disease_class.name,
++            plant=disease_class.plant,
++            disease=disease_class.disease,
++            severity=disease_class.severity,
++            severity_level=severity_info.level if severity_info else 0,
++            severity_color=severity_info.color if severity_info else "#10B981",
++            treatment=TreatmentInfo(
++                chemical=disease_class.treatment.chemical,
++                cultural=disease_class.treatment.cultural,
++                preventive=disease_class.treatment.preventive
++            ),
++            symptoms=disease_class.symptoms or [],
++            causes=disease_class.causes or "",
++            urgency=disease_class.urgency or "",
++            economic_impact=disease_class.economic_impact or ""
++        )
++    
+     def get_model_info(self) -> Dict[str, Any]:
+         """Get information about the loaded model."""
+         if not self.model_loaded:
+-- 
+2.43.0
+

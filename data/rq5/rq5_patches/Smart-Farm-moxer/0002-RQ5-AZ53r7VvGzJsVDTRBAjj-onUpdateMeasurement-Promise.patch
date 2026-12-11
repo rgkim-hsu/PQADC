@@ -1,0 +1,72 @@
+From 40a504d0d7d0d43eb432b49666b9e65cafb57c19 Mon Sep 17 00:00:00 2001
+From: Yonggyu Kim <rgkim@hansung.ac.kr>
+Date: Mon, 5 Oct 2026 09:42:30 +0000
+Subject: =?UTF-8?q?RQ5=20AZ53r7VvGzJsVDTRBAjj:=20onUpdateMeasurement=20?=
+ =?UTF-8?q?=ED=83=80=EC=9E=85=EC=9D=84=20=EC=8B=A4=EC=A0=9C=20=EB=B9=84?=
+ =?UTF-8?q?=EB=8F=99=EA=B8=B0=20=EC=B2=98=EB=A6=AC=EA=B8=B0=EC=97=90=20?=
+ =?UTF-8?q?=EB=A7=9E=EC=B6=B0=20Promise=20=EB=B0=98=ED=99=98=EC=9C=BC?=
+ =?UTF-8?q?=EB=A1=9C=20(A09-ADR004-=EA=B2=B0=EC=A0=95-1)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+ADR 근거: A09-ADR004-결정-1 "React Context API 를 전역 상태 (AuthContext) 에
+사용하며, Apollo Client 와 TypeScript 의 정적 타입 체인킹을 결합하여 데이터 흐름을
+관리함" (연구자 판정: 정적 타입 체킹과 비동기 데이터 관리를 함의하며 컴포넌트 내
+await 오용을 방지하는 방향)
+
+변경: 측정값 수정 처리기는 실제로 async 함수(MyPlants.handleUpdateMeasurement)가
+전달되는데 PlantDetails·PlantDetailsModal 의 prop 타입이 (measurement) => void 로
+선언되어 있어 519행의 await 가 비-Promise 값을 기다리는 것으로 판정되었다. 두
+컴포넌트의 prop 타입을 Promise<void> 반환으로 고치고, PlantDetails 의 기본값을
+asyncNoop 으로 바꿨다. 실행 동작은 같고 타입 선언만 실제 데이터 흐름과 일치시켰다.
+
+대상: typescript:S4123 (CRITICAL) PlantDetails.tsx:519
+로컬 확인: 타입 검사기로 await 피연산자 void → Promise<void> 확인, tsc 오류 목록 변화 없음
+작성: Claude (LLM 보조 구현, RQ5 개입 실행 변경 2026-10-05), 연구자 검토·승인 후 반영
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CfHWepLrJf693vPFsmeKSS
+---
+ frontend/src/components/plants/PlantDetails.tsx      | 4 ++--
+ frontend/src/components/plants/PlantDetailsModal.tsx | 2 +-
+ 2 files changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/frontend/src/components/plants/PlantDetails.tsx b/frontend/src/components/plants/PlantDetails.tsx
+index b4e0b95..6f917a4 100644
+--- a/frontend/src/components/plants/PlantDetails.tsx
++++ b/frontend/src/components/plants/PlantDetails.tsx
+@@ -27,7 +27,7 @@ interface PlantDetailsProps {
+   plant: Plant;
+   onUpdate?: (plantData: Partial<Plant>) => Promise<void>;
+   onAddMeasurement?: (data: any) => Promise<void>;
+-  onUpdateMeasurement?: (measurement: any) => void;
++  onUpdateMeasurement?: (measurement: any) => Promise<void>;
+   onDeleteMeasurement?: (measurementId: number) => void;
+   onAddDisease?: (data: any) => Promise<void>;
+   onUpdateDisease?: (disease: any) => void;
+@@ -41,7 +41,7 @@ const PlantDetails: React.FC<PlantDetailsProps> = ({
+   plant,
+   onUpdate = asyncNoop,
+   onAddMeasurement,
+-  onUpdateMeasurement = noop,
++  onUpdateMeasurement = asyncNoop,
+   onDeleteMeasurement = noop,
+   onAddDisease,
+   onUpdateDisease = noop,
+diff --git a/frontend/src/components/plants/PlantDetailsModal.tsx b/frontend/src/components/plants/PlantDetailsModal.tsx
+index 95d9ec7..d8f7fa1 100644
+--- a/frontend/src/components/plants/PlantDetailsModal.tsx
++++ b/frontend/src/components/plants/PlantDetailsModal.tsx
+@@ -19,7 +19,7 @@ interface PlantDetailsModalProps {
+   onUpdate?: (updatedPlant: any) => Promise<void>;
+   onDelete?: (plantId: number) => Promise<void>;
+   onAddMeasurement?: (data: any) => Promise<void>;
+-  onUpdateMeasurement?: (measurement: any) => void;
++  onUpdateMeasurement?: (measurement: any) => Promise<void>;
+   onDeleteMeasurement?: (measurementId: number) => void;
+   onAddDisease?: (data: any) => Promise<void>;
+   onUpdateDisease?: (disease: any) => void;
+-- 
+2.43.0
+

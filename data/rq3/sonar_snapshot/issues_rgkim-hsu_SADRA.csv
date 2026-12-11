@@ -1,0 +1,51 @@
+﻿key,rule,severity,type,component,line,message,tags
+AZ68KPlUXoZfzzBna8HB,python:S5869,MAJOR,CODE_SMELL,src/batch_pdf_to_doc.py,96,Remove duplicates in this character class.,regex
+AZ68KPlUXoZfzzBna8HC,python:S8513,MAJOR,CODE_SMELL,src/batch_pdf_to_doc.py,214,"Replace chained ""endswith"" calls with a single call using a tuple argument.",performance;pythonic
+AZ68KPlUXoZfzzBna8HD,python:S6985,CRITICAL,VULNERABILITY,src/batch_pdf_to_doc.py,249,Replace this call with a safe alternative.,cwe;former-hotspot;machine-learning;pytorch
+AZ68KPlUXoZfzzBna8HE,python:S8517,MAJOR,CODE_SMELL,src/batch_pdf_to_doc.py,282,"Use ""min()"" instead of sorting to find this value.",performance;pythonic
+AZ68KPlUXoZfzzBna8HF,python:S3776,CRITICAL,CODE_SMELL,src/batch_pdf_to_doc.py,289,Refactor this function to reduce its Cognitive Complexity from 30 to the 15 allowed.,brain-overload
+AZ68KPlUXoZfzzBna8HG,python:S3776,CRITICAL,CODE_SMELL,src/batch_pdf_to_doc.py,410,Refactor this function to reduce its Cognitive Complexity from 20 to the 15 allowed.,brain-overload
+AZ68KPiNXoZfzzBna8G-,python:S5713,MINOR,CODE_SMELL,src/convnext_confidence_batch_results.py,37,Remove this redundant Exception class; it derives from another which is already caught.,bad-practice;error-handling;unused
+AZ68KPiNXoZfzzBna8G_,python:S6985,CRITICAL,VULNERABILITY,src/convnext_confidence_batch_results.py,52,Replace this call with a safe alternative.,cwe;former-hotspot;machine-learning;pytorch
+AZ68KPiNXoZfzzBna8HA,python:S3776,CRITICAL,CODE_SMELL,src/convnext_confidence_batch_results.py,108,Refactor this function to reduce its Cognitive Complexity from 27 to the 15 allowed.,brain-overload
+AZ6042XEEwbPSLU0W_WS,python:S3776,CRITICAL,CODE_SMELL,data/generate_manifest_v2.py,13,Refactor this function to reduce its Cognitive Complexity from 16 to the 15 allowed.,brain-overload
+AZ6042U6EwbPSLU0W_VS,python:S8572,MAJOR,CODE_SMELL,src/calculate_similarity.py,384,"Use ""logging.exception()"" instead.",exception;logging
+AZ6042U6EwbPSLU0W_VU,python:S8572,MAJOR,CODE_SMELL,src/calculate_similarity.py,544,"Use ""logging.exception()"" instead.",exception;logging
+AZ6042U6EwbPSLU0W_VV,python:S3776,CRITICAL,CODE_SMELL,src/calculate_similarity.py,571,Refactor this function to reduce its Cognitive Complexity from 16 to the 15 allowed.,brain-overload
+AZ6042U6EwbPSLU0W_VW,python:S3776,CRITICAL,CODE_SMELL,src/calculate_similarity.py,624,Refactor this function to reduce its Cognitive Complexity from 16 to the 15 allowed.,brain-overload
+AZ6042U6EwbPSLU0W_VX,python:S1244,MAJOR,BUG,src/calculate_similarity.py,644,Do not perform equality checks with floating point values.,data-science;numpy;pytorch;suspicious
+AZ6042U6EwbPSLU0W_VY,python:S3457,MAJOR,CODE_SMELL,src/calculate_similarity.py,645,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ6042U6EwbPSLU0W_VZ,python:S8572,MAJOR,CODE_SMELL,src/calculate_similarity.py,665,"Use ""logging.exception()"" instead.",exception;logging
+AZ6042U6EwbPSLU0W_Va,python:S1244,MAJOR,BUG,src/calculate_similarity.py,691,Do not perform equality checks with floating point values.,data-science;numpy;pytorch;suspicious
+AZ6042U6EwbPSLU0W_Vb,python:S8572,MAJOR,CODE_SMELL,src/calculate_similarity.py,701,"Use ""logging.exception()"" instead.",exception;logging
+AZ6042U6EwbPSLU0W_Vc,python:S8572,MAJOR,CODE_SMELL,src/calculate_similarity.py,742,"Use ""logging.exception()"" instead.",exception;logging
+AZ6042U6EwbPSLU0W_Vd,python:S8572,MAJOR,CODE_SMELL,src/calculate_similarity.py,764,"Use ""logging.exception()"" instead.",exception;logging
+AZ6042U6EwbPSLU0W_VP,python:S1192,CRITICAL,CODE_SMELL,src/calculate_similarity.py,786,"Define a constant instead of duplicating this literal ""예외 발생"" 3 times.",design
+AZ6042U6EwbPSLU0W_Ve,python:S8572,MAJOR,CODE_SMELL,src/calculate_similarity.py,835,"Use ""logging.exception()"" instead.",exception;logging
+AZ6042U6EwbPSLU0W_Vf,python:S3776,CRITICAL,CODE_SMELL,src/calculate_similarity.py,839,Refactor this function to reduce its Cognitive Complexity from 20 to the 15 allowed.,brain-overload
+AZ6042U6EwbPSLU0W_VO,python:S1192,CRITICAL,CODE_SMELL,src/calculate_similarity.py,892,"Define a constant instead of duplicating this literal r'^(#{1,6})\s+(.+)$' 3 times.",design
+AZ6042U6EwbPSLU0W_Vj,python:S3776,CRITICAL,CODE_SMELL,src/calculate_similarity.py,990,Refactor this function to reduce its Cognitive Complexity from 59 to the 15 allowed.,brain-overload
+AZ6042U6EwbPSLU0W_VQ,python:S1192,CRITICAL,CODE_SMELL,src/calculate_similarity.py,1017,Define a constant instead of duplicating this literal '</table>' 5 times.,design
+AZ6042U6EwbPSLU0W_VR,python:S1192,CRITICAL,CODE_SMELL,src/calculate_similarity.py,1061,Define a constant instead of duplicating this literal r'^\s*\d+[\.)]\s+' 3 times.,design
+AZ6042U6EwbPSLU0W_Vl,python:S3776,CRITICAL,CODE_SMELL,src/calculate_similarity.py,1116,Refactor this function to reduce its Cognitive Complexity from 44 to the 15 allowed.,brain-overload
+AZ6042U6EwbPSLU0W_Vn,python:S3776,CRITICAL,CODE_SMELL,src/calculate_similarity.py,1445,Refactor this function to reduce its Cognitive Complexity from 58 to the 15 allowed.,brain-overload
+AZ6042U6EwbPSLU0W_Vo,python:S3776,CRITICAL,CODE_SMELL,src/calculate_similarity.py,1588,Refactor this function to reduce its Cognitive Complexity from 30 to the 15 allowed.,brain-overload
+AZ6042U6EwbPSLU0W_Vp,python:S3457,MAJOR,CODE_SMELL,src/calculate_similarity.py,1715,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ6042U6EwbPSLU0W_Vq,python:S3776,CRITICAL,CODE_SMELL,src/calculate_similarity.py,1726,Refactor this function to reduce its Cognitive Complexity from 24 to the 15 allowed.,brain-overload
+AZ6042U6EwbPSLU0W_Vr,python:S125,MAJOR,CODE_SMELL,src/calculate_similarity.py,1747,Remove this commented out code.,unused
+AZ6042W1EwbPSLU0W_WE,python:S3776,CRITICAL,CODE_SMELL,src/convnext_diagram_classifier.py,45,Refactor this function to reduce its Cognitive Complexity from 18 to the 15 allowed.,brain-overload
+AZ6042W1EwbPSLU0W_WF,python:S125,MAJOR,CODE_SMELL,src/convnext_diagram_classifier.py,58,Remove this commented out code.,unused
+AZ6042W1EwbPSLU0W_WG,python:S125,MAJOR,CODE_SMELL,src/convnext_diagram_classifier.py,66,Remove this commented out code.,unused
+AZ6042W1EwbPSLU0W_WH,python:S6711,MAJOR,CODE_SMELL,src/convnext_diagram_classifier.py,70,"Use a ""numpy.random.Generator"" here instead of this legacy function.",data-science;numpy
+AZ6042W1EwbPSLU0W_WI,python:S3358,MAJOR,CODE_SMELL,src/convnext_diagram_classifier.py,105,Extract this nested conditional expression into an independent statement.,confusing
+AZ6042W1EwbPSLU0W_WJ,python:S1481,MINOR,CODE_SMELL,src/convnext_diagram_classifier.py,270,"Replace the unused local variable ""val_preds"" with ""_"".",unused
+AZ6042W1EwbPSLU0W_WK,python:S1481,MINOR,CODE_SMELL,src/convnext_diagram_classifier.py,270,"Replace the unused local variable ""val_targets"" with ""_"".",unused
+AZ6042W1EwbPSLU0W_WL,python:S1481,MINOR,CODE_SMELL,src/convnext_diagram_classifier.py,316,"Replace the unused local variable ""fig"" with ""_"".",unused
+AZ6042W1EwbPSLU0W_WC,python:S1192,CRITICAL,CODE_SMELL,src/convnext_diagram_classifier.py,359,Define a constant instead of duplicating this literal '일반이미지' 3 times.,design
+AZ6042W1EwbPSLU0W_WD,python:S1192,CRITICAL,CODE_SMELL,src/convnext_diagram_classifier.py,359,Define a constant instead of duplicating this literal '다이어그램' 3 times.,design
+AZ6042W1EwbPSLU0W_WM,python:S1481,MINOR,CODE_SMELL,src/convnext_diagram_classifier.py,451,"Replace the unused local variable ""train_losses"" with ""_"".",unused
+AZ6042W1EwbPSLU0W_WN,python:S1481,MINOR,CODE_SMELL,src/convnext_diagram_classifier.py,451,"Replace the unused local variable ""val_accs"" with ""_"".",unused
+AZ6042W1EwbPSLU0W_WO,python:S1481,MINOR,CODE_SMELL,src/convnext_diagram_classifier.py,451,"Replace the unused local variable ""train_accs"" with ""_"".",unused
+AZ6042W1EwbPSLU0W_WP,python:S1481,MINOR,CODE_SMELL,src/convnext_diagram_classifier.py,451,"Replace the unused local variable ""val_losses"" with ""_"".",unused
+AZ6042W9EwbPSLU0W_WQ,python:S3457,MAJOR,CODE_SMELL,src/generate_output_words.py,93,Add replacement fields or use a normal string instead of an f-string.,confusing
+AZ6042W9EwbPSLU0W_WR,python:S3457,MAJOR,CODE_SMELL,src/generate_output_words.py,94,Add replacement fields or use a normal string instead of an f-string.,confusing

@@ -1,0 +1,12 @@
+이미지: 스마트팜국제표준화기반구축_14_1.png
+최종 분류 폴더: 1_시스템개념도
+ConvNeXt: 다이어그램 (신뢰도 0.9999)
+Vision LLM 분류: 시스템개념도 (신뢰도 1.000)
+
+============================================================
+분류 근거 (Reasoning)
+============================================================
+
+이미지는 농업 공급망 전체를 아우르는 비즈니스 프로세스 흐름(Pre-production $\rightarrow$ Production $\rightarrow$ Post-production)을 보여주고 있습니다. '농업 생산자', '서비스 제공자', '수요 예측(Demand forecasting)', '시장 컨설팅(Market consulting)', '식품 추적성(Food traceability)' 등 시스템이 수행해야 할 핵심 기능, 사용자 역할, 그리고 업무 흐름(What)에 초점을 맞추고 있습니다. 특정 서버, 데이터베이스, 프로토콜, 하드웨어와 같은 기술적 구현 방법(How)에 대한 언급이 전혀 없으므로, 시스템의 범위와 기능을 정의하는 개념도에 해당합니다.
+
+주요 키워드: Pre-production/Production/Post-production stage, Agricultural producer / Service provider / Network provider, Planning, Seeding, Breeding, Harvesting, Shipping, Shopping (프로세스), Demand forecasting, Market consulting, Food traceability (핵심 기능/요구사항)

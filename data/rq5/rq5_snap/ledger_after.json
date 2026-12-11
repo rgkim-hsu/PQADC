@@ -1,0 +1,30 @@
+{
+ "exported_at": "2026-10-06T05:12:17",
+ "organization": "rgkim-hsu",
+ "branch": "main",
+ "tag": "after",
+ "branch_meta": {
+  "HomeBlaze": {
+   "analysisDate": "2026-10-05T12:06:21+0000",
+   "commit": "30c438538fe27ccb80cb1cfebf1055ed50373b96"
+  },
+  "Plant-Disease-Detection": {
+   "analysisDate": "2026-10-05T12:04:42+0000",
+   "commit": "bbff390e8d48ef59aab4d0417122a13c13ace4b3"
+  },
+  "Smart-Farm-moxer": {
+   "analysisDate": "2026-10-05T12:04:31+0000",
+   "commit": "c1e27ef1e3dee7fa7c3f2291a2bc7bef4d475d50"
+  }
+ },
+ "files": {
+  "components_after.csv": "3b44b4d124e88cd6bc00de49c3e2c1eee9550e85740621b2c2ff4ebeca820a06",
+  "files_after_rgkim-hsu_HomeBlaze.csv": "25162b54c4708c85128d75e2a4a798997210c00adea1df8cf9daae8f7ee8983f",
+  "files_after_rgkim-hsu_Plant-Disease-Detection.csv": "e92ad43783bb2a2f6e698b00c7f941a8f5fde3be28266557381ab71dbcfe4bcf",
+  "files_after_rgkim-hsu_Smart-Farm-moxer.csv": "c0dca7a30039324dfd8685bc4734df29e76ddaab6fe51bb7fc4c96665e72e5aa",
+  "issues_after_rgkim-hsu_HomeBlaze.csv": "ebd4eadba2c54839f0d4c744645c1e2fe597fbb3809babf2fa57c19c74c139b0",
+  "issues_after_rgkim-hsu_Plant-Disease-Detection.csv": "130ab7c52d11a2e54e0af19691c1e5a8520a72adf53a4052c17722414be645bf",
+  "issues_after_rgkim-hsu_Smart-Farm-moxer.csv": "33f1189a6bdd012ced3722b65611bcc87775f22b88b4720c58d1c13161e2bca4",
+  "qualitygate_after.csv": "a2f622df659e6ec4bf7ec00a4f3532734a72732c270764816b142f3ea444621f"
+ }
+}

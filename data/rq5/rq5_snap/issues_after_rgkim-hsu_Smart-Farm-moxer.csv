@@ -1,0 +1,36 @@
+﻿key,rule,severity,type,component,line,status,message,hash
+AaELN5u3urHv8ef2vUf3,python:S6546,MAJOR,CODE_SMELL,backend/alembic/versions/c8bad824e9aa_add_care_instructions_and_watering_.py,16,OPEN,Use a union type expression for this type hint.,6ae83c315b4b9a31a70b447b89e8452f
+AaELN5u3urHv8ef2vUf4,python:S6546,MAJOR,CODE_SMELL,backend/alembic/versions/c8bad824e9aa_add_care_instructions_and_watering_.py,17,OPEN,Use a union type expression for this type hint.,c5d6351ac40eb9da7e0f493dd70c2176
+AaELN5u3urHv8ef2vUf5,python:S6546,MAJOR,CODE_SMELL,backend/alembic/versions/c8bad824e9aa_add_care_instructions_and_watering_.py,18,OPEN,Use a union type expression for this type hint.,64eeed33f585cb85b609cbd26a1d0f4b
+AZ53r7XIGzJsVDTRBAjy,python:S5890,MAJOR,CODE_SMELL,backend/app/schemas/plant.py,14,OPEN,"Replace the type hint ""str"" with ""Optional[str]"" or don't assign ""None"" to ""health_status""",51ccee2e304a291ba0ad31c245a070ea
+AZ53r7VcGzJsVDTRBAjW,typescript:S6847,MAJOR,CODE_SMELL,frontend/src/components/diseases/AddDiseaseForm.tsx,46,OPEN,Non-interactive elements should not be assigned mouse or keyboard event listeners.,99903c8bc802aa4de3a35e4f1d0f8db4
+AZ53r7WJGzJsVDTRBAjn,typescript:S6847,MAJOR,CODE_SMELL,frontend/src/components/measurements/MeasurementForm.tsx,47,OPEN,Non-interactive elements should not be assigned mouse or keyboard event listeners.,99903c8bc802aa4de3a35e4f1d0f8db4
+AZ53r7WAGzJsVDTRBAjm,typescript:S7759,MINOR,CODE_SMELL,frontend/src/components/plants/PlantCard.tsx,38,OPEN,Prefer `Date.now()` over `Date#getTime()`.,65e9522169b530f38ee40d186aeeaf20
+AZ53r7VvGzJsVDTRBAja,typescript:S2486,MINOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,123,OPEN,"Handle this exception, don't catch it at all, or explain in a comment why it is ignored.",161b8313784081f5965c2da97df48970
+AZ53r7VvGzJsVDTRBAjb,typescript:S7759,MINOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,135,OPEN,Prefer `Date.now()` over `Date#getTime()`.,65e9522169b530f38ee40d186aeeaf20
+AZ53r7VvGzJsVDTRBAjc,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,207,OPEN,A form label must be associated with a control.,2ddac1c5e8b03623364c4a8f4d125d6d
+AZ53r7VvGzJsVDTRBAjd,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,217,OPEN,A form label must be associated with a control.,2ddac1c5e8b03623364c4a8f4d125d6d
+AZ53r7VvGzJsVDTRBAje,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,227,OPEN,A form label must be associated with a control.,2ddac1c5e8b03623364c4a8f4d125d6d
+AZ53r7VvGzJsVDTRBAjf,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,239,OPEN,A form label must be associated with a control.,2ddac1c5e8b03623364c4a8f4d125d6d
+AZ53r7VvGzJsVDTRBAjg,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,249,OPEN,A form label must be associated with a control.,2ddac1c5e8b03623364c4a8f4d125d6d
+AZ53r7VvGzJsVDTRBAjh,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,262,OPEN,A form label must be associated with a control.,2ddac1c5e8b03623364c4a8f4d125d6d
+AZ53r7VvGzJsVDTRBAji,typescript:S6853,MAJOR,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,276,OPEN,A form label must be associated with a control.,2ddac1c5e8b03623364c4a8f4d125d6d
+AZ53r7VvGzJsVDTRBAjk,typescript:S4123,CRITICAL,CODE_SMELL,frontend/src/components/plants/PlantDetails.tsx,555,OPEN,"Unexpected `await` of a non-Promise (non-""Thenable"") value.",3ae3a1adece6c707729213d72b92dc43
+AZ53r7V3GzJsVDTRBAjl,typescript:S2486,MINOR,CODE_SMELL,frontend/src/components/plants/PlantDetailsModal.tsx,56,OPEN,"Handle this exception, don't catch it at all, or explain in a comment why it is ignored.",161b8313784081f5965c2da97df48970
+AZ53r7VkGzJsVDTRBAjX,typescript:S1128,MINOR,CODE_SMELL,frontend/src/components/plants/PlantList.tsx,6,OPEN,Remove this unused import of 'Filter'.,5addaf9aebc199fc35ee4dadd0eacf70
+AZ53r7TjGzJsVDTRBAjS,typescript:S6819,MAJOR,CODE_SMELL,frontend/src/components/ui/dialog.tsx,50,OPEN,"Use <dialog> instead of the ""dialog"" role to ensure accessibility across all devices.",d90c26198ff23a5c54f81269ceed5c01
+AZ53r7VTGzJsVDTRBAjT,typescript:S1128,MINOR,CODE_SMELL,frontend/src/components/ui/use-toast.tsx,2,OPEN,Remove this unused import of 'useEffect'.,b439ce2abcda866ac9f373f239b5671c
+AZ53r7VTGzJsVDTRBAjV,typescript:S6481,MAJOR,CODE_SMELL,frontend/src/components/ui/use-toast.tsx,38,OPEN,The object passed as the value prop to the Context provider changes every render. To fix this consider wrapping it in a useMemo hook.,291e56d29d3c8eb54cb14b0f20ccaee0
+AZ53r7W0GzJsVDTRBAjw,typescript:S6481,MAJOR,CODE_SMELL,frontend/src/contexts/AuthContext.tsx,46,OPEN,The object passed as the value prop to the Context provider changes every render. To fix this consider wrapping it in a useMemo hook.,5adfba57e4ac01bf87c2050af590d6a0
+AZ53r7WkGzJsVDTRBAju,typescript:S7773,MINOR,CODE_SMELL,frontend/src/hooks/usePlantsGraphQL.ts,44,OPEN,Prefer `Number.isNaN` over `isNaN`.,5cb3564e62ef2501ddebe132d27779c2
+AZ53r7WTGzJsVDTRBAjq,typescript:S6479,MAJOR,CODE_SMELL,frontend/src/pages/dashboard/Dashboard.tsx,134,OPEN,Do not use Array index in keys,c1b2587f2e63f38bcf6f0f694b8a4504
+AaELN5sturHv8ef2vUf0,python:S6546,MAJOR,CODE_SMELL,backend/alembic/versions/28002713e436_init.py,16,OPEN,Use a union type expression for this type hint.,4355f7e5ecdcbddc6be3fa2d01d228d9
+AaELN5sturHv8ef2vUf1,python:S6546,MAJOR,CODE_SMELL,backend/alembic/versions/28002713e436_init.py,17,OPEN,Use a union type expression for this type hint.,c5d6351ac40eb9da7e0f493dd70c2176
+AaELN5sturHv8ef2vUf2,python:S6546,MAJOR,CODE_SMELL,backend/alembic/versions/28002713e436_init.py,18,OPEN,Use a union type expression for this type hint.,64eeed33f585cb85b609cbd26a1d0f4b
+AZ53r7XiGzJsVDTRBAj2,python:S112,MAJOR,CODE_SMELL,backend/app/api/graphql/schema.py,124,OPEN,Replace this generic exception class with a more specific one.,5d20dc909ddf64f2d0711ea7ed8e2e80
+AZ53r7XpGzJsVDTRBAj4,python:S8415,MAJOR,CODE_SMELL,backend/app/api/v1/endpoints/auth.py,20,OPEN,"Document this HTTPException with status code 400 in the ""responses"" parameter.",24db22cb20b3d45252d9360effed54b9
+AZ53r7XpGzJsVDTRBAj5,python:S8415,MAJOR,CODE_SMELL,backend/app/api/v1/endpoints/auth.py,22,OPEN,"Document this HTTPException with status code 400 in the ""responses"" parameter.",9f6965c8424b294cac215c8f9bd4be47
+AZ53r7XpGzJsVDTRBAj8,python:S8415,MAJOR,CODE_SMELL,backend/app/api/v1/endpoints/auth.py,35,OPEN,"Document this HTTPException with status code 401 in the ""responses"" parameter.",243fb4becabe950fc81af12413b83aa9
+AZ53r7XRGzJsVDTRBAj0,python:S8392,BLOCKER,VULNERABILITY,backend/app/main.py,31,OPEN,Avoid binding the application to all network interfaces.,fd1e94f707c5b0ae17bfa474e87da7b3
+AZ53r7XZGzJsVDTRBAj1,pythonenterprise:S8434,CRITICAL,BUG,backend/app/models/user.py,16,OPEN,Move this time-dependent expression out of the class body and into a method.,199a2803cca8404a7d2c39bf82c17409
+AZ53r7XIGzJsVDTRBAjz,python:S8396,CRITICAL,CODE_SMELL,backend/app/schemas/plant.py,41,OPEN,Add an explicit default value to this optional field.,f89f21a2b8c37721094dfc89bd602f6e

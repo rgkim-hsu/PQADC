@@ -1,0 +1,76 @@
+From 33f0454641856161d1f7d83ed556d2c6142e02fd Mon Sep 17 00:00:00 2001
+From: Yonggyu Kim <rgkim@hansung.ac.kr>
+Date: Mon, 5 Oct 2026 09:27:55 +0000
+Subject: =?UTF-8?q?RQ5=20AZ6BnozorWOMbpgyTbCL:=20PropertyCondition.Evaluat?=
+ =?UTF-8?q?e=20=EB=B9=84=EA=B5=90=20=EC=97=B0=EC=82=B0=EC=9E=90=20?=
+ =?UTF-8?q?=ED=95=B4=EC=84=9D=20=EB=B6=84=EB=A6=AC=20(A06-ADR004-=EA=B2=B0?=
+ =?UTF-8?q?=EC=A0=95-1)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+ADR 근거: A06-ADR004-결정-1 "각 기기 구현체와 UI 위젯을 별도의 프로젝트나 모듈
+단위로 구조화하여 플러그인 또는 레포지토리 확장 방식을 채택한다"
+
+변경: 조건 평가 메서드 안에서 중첩 삼항 연산자 6단으로 비교 연산자를 식으로
+바꾸던 부분을 BuildComparisonExpression 메서드로 분리하고, 같은 대응표를 switch
+식으로 옮겼다. 연산자가 null 이거나 목록에 없으면 "false" 를 돌려주는 기존 동작을
+유지한다. 동작은 동일하다.
+
+대상: csharpsquid:S3776 (Cognitive Complexity 30), PropertyCondition.cs:57
+작성: Claude (LLM 보조 구현, RQ5 개입 실행 변경 2026-10-05), 연구자 검토·승인 후 반영
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CfHWepLrJf693vPFsmeKSS
+---
+ src/HomeBlaze.Dynamic/PropertyCondition.cs | 29 ++++++++++++++--------
+ 1 file changed, 18 insertions(+), 11 deletions(-)
+
+diff --git a/src/HomeBlaze.Dynamic/PropertyCondition.cs b/src/HomeBlaze.Dynamic/PropertyCondition.cs
+index 8e46e9b..108ae7e 100644
+--- a/src/HomeBlaze.Dynamic/PropertyCondition.cs
++++ b/src/HomeBlaze.Dynamic/PropertyCondition.cs
+@@ -64,21 +64,28 @@ namespace HomeBlaze.Dynamic
+             var expression = Expression;
+             if (string.IsNullOrEmpty(expression))
+             {
+-                expression =
+-                    Operator == "==" ? "value == " + Value :
+-                    Operator == "!=" ? "value != " + Value :
+-
+-                    Operator == "<" ? "value < " + Value :
+-                    Operator == "<=" ? "value <= " + Value :
+-
+-                    Operator == ">" ? "value > " + Value :
+-                    Operator == ">=" ? "value >= " + Value :
+-
+-                    "false";
++                expression = BuildComparisonExpression(Operator, Value);
+             }
+ 
+             var result = interpreter.Eval<bool>(expression);
+             return result is bool boolean && boolean;
+         }
++
++        private static string BuildComparisonExpression(string? @operator, string? value)
++        {
++            return @operator switch
++            {
++                "==" => "value == " + value,
++                "!=" => "value != " + value,
++
++                "<" => "value < " + value,
++                "<=" => "value <= " + value,
++
++                ">" => "value > " + value,
++                ">=" => "value >= " + value,
++
++                _ => "false"
++            };
++        }
+     }
+ }
+\ No newline at end of file
+-- 
+2.43.0
+

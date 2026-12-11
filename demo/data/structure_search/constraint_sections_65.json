@@ -1,0 +1,1577 @@
+{
+ "ontology": "SAREF4AGRI V1.1.2 (ETSI TS 103 410-6)",
+ "ttl_sha256": "688bb8d7517bb40518a1bf547b1a180edcbcd4a8672155fe6ec85aea5236f502",
+ "generated": "2026-11-22",
+ "method": "structure_search.py: 어휘 사전 개체 인식 → 클래스별 SPARQL 4종(owl:Restriction, subClassOf, domain, range) → 제약 섹션. 입력은 생성 때 쓰인 보조 텍스트(reasoning, key_indicators).",
+ "docs": {
+  "1020190092258B1_9_1": {
+   "text_chars": 446,
+   "entities": [
+    [
+     "saref:Sensor",
+     [
+      "센서",
+      "센싱"
+     ]
+    ],
+    [
+     "saref:Device",
+     [
+      "컨트롤러"
+     ]
+    ],
+    [
+     "s4agri:Crop",
+     [
+      "식물",
+      "재배"
+     ]
+    ],
+    [
+     "s4agri:Farm",
+     [
+      "농업"
+     ]
+    ],
+    [
+     "saref:Measurement",
+     [
+      "모니터링"
+     ]
+    ],
+    [
+     "saref:Command",
+     [
+      "제어"
+     ]
+    ]
+   ],
+   "n_facts_total": 14,
+   "lines": [
+    "센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.",
+    "장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.",
+    "명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.",
+    "측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.",
+    "명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.",
+    "작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다.",
+    "측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.\n- 장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- 측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.\n- 명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.\n- 측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.\n- 명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.\n- 작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다.\n- 측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+  },
+  "1020190094344B1_15_1": {
+   "text_chars": 332,
+   "entities": [
+    [
+     "saref:Device",
+     [
+      "장비"
+     ]
+    ]
+   ],
+   "n_facts_total": 1,
+   "lines": [
+    "장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다."
+  },
+  "1020190169096B1_10_4": {
+   "text_chars": 490,
+   "entities": [
+    [
+     "s4agri:Crop",
+     [
+      "생육"
+     ]
+    ]
+   ],
+   "n_facts_total": 3,
+   "lines": [
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+  },
+  "1020190169096B1_9_1": {
+   "text_chars": 323,
+   "entities": [
+    [
+     "saref:Device",
+     [
+      "단말"
+     ]
+    ],
+    [
+     "s4agri:Crop",
+     [
+      "생육"
+     ]
+    ]
+   ],
+   "n_facts_total": 4,
+   "lines": [
+    "장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+  },
+  "1020200055941B1_18_1": {
+   "text_chars": 404,
+   "entities": [
+    [
+     "saref:Sensor",
+     [
+      "센서"
+     ]
+    ],
+    [
+     "s4agri:Crop",
+     [
+      "작물"
+     ]
+    ],
+    [
+     "s4agri:Yield",
+     [
+      "출하"
+     ]
+    ]
+   ],
+   "n_facts_total": 4,
+   "lines": [
+    "센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+  },
+  "1020200076428B1_22_1": {
+   "text_chars": 282,
+   "entities": [
+    [
+     "s4agri:Crop",
+     [
+      "작물",
+      "재배"
+     ]
+    ],
+    [
+     "s4agri:Farm",
+     [
+      "스마트팜"
+     ]
+    ],
+    [
+     "s4agri:Farmer",
+     [
+      "재배자"
+     ]
+    ]
+   ],
+   "n_facts_total": 9,
+   "lines": [
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "Agent는 member 관계로 Agent와 연결되어야 한다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.",
+    "농업인(s4agri:Farmer)의 s4agri:hasName 관계는 string만을 대상으로 한다.",
+    "작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다.",
+    "농업인(s4agri:Farmer)은 s4agri:managesFarm 관계로 농장(s4agri:Farm)과 연결되어야 한다.",
+    "농업인(s4agri:Farmer)은 Person의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- Agent는 member 관계로 Agent와 연결되어야 한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.\n- 농업인(s4agri:Farmer)의 s4agri:hasName 관계는 string만을 대상으로 한다.\n- 작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다.\n- 농업인(s4agri:Farmer)은 s4agri:managesFarm 관계로 농장(s4agri:Farm)과 연결되어야 한다.\n- 농업인(s4agri:Farmer)은 Person의 하위 개념이다."
+  },
+  "1020200076428B1_22_2": {
+   "text_chars": 272,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "1020200152094B1_12_3": {
+   "text_chars": 314,
+   "entities": [
+    [
+     "s4agri:Crop",
+     [
+      "재배"
+     ]
+    ],
+    [
+     "s4agri:Farm",
+     [
+      "스마트팜"
+     ]
+    ],
+    [
+     "saref:Measurement",
+     [
+      "모니터링"
+     ]
+    ]
+   ],
+   "n_facts_total": 10,
+   "lines": [
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.",
+    "측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.",
+    "작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다.",
+    "측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- 측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.\n- 측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.\n- 작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다.\n- 측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+  },
+  "1020200185992B1_20_2": {
+   "text_chars": 355,
+   "entities": [
+    [
+     "saref:Measurement",
+     [
+      "모니터링"
+     ]
+    ]
+   ],
+   "n_facts_total": 5,
+   "lines": [
+    "측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.",
+    "측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.",
+    "측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.\n- 측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.\n- 측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+  },
+  "1020210096845B1_13_1": {
+   "text_chars": 517,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "1020210096845B1_13_2": {
+   "text_chars": 178,
+   "entities": [
+    [
+     "s4agri:WateringSystem",
+     [
+      "양액"
+     ]
+    ]
+   ],
+   "n_facts_total": 1,
+   "lines": [
+    "관수 시스템(s4agri:WateringSystem)은 시스템(ssn:System)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 관수 시스템(s4agri:WateringSystem)은 시스템(ssn:System)의 하위 개념이다."
+  },
+  "1020210117060B1_1_1": {
+   "text_chars": 387,
+   "entities": [
+    [
+     "saref:Sensor",
+     [
+      "센서"
+     ]
+    ],
+    [
+     "saref:Device",
+     [
+      "제어기"
+     ]
+    ],
+    [
+     "s4agri:Farm",
+     [
+      "스마트팜"
+     ]
+    ],
+    [
+     "saref:Command",
+     [
+      "제어"
+     ]
+    ]
+   ],
+   "n_facts_total": 6,
+   "lines": [
+    "센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.",
+    "장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.",
+    "명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.\n- 장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- 명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.\n- 명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다."
+  },
+  "1020210157846B1_8_1": {
+   "text_chars": 380,
+   "entities": [
+    [
+     "saref:Humidity",
+     [
+      "습도"
+     ]
+    ],
+    [
+     "saref:Command",
+     [
+      "제어"
+     ]
+    ]
+   ],
+   "n_facts_total": 7,
+   "lines": [
+    "속성(saref:Property)의 saref:isControlledByDevice 관계는 장치(saref:Device)만을 대상으로 한다.",
+    "명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.",
+    "속성(saref:Property)의 saref:isMeasuredByDevice 관계는 장치(saref:Device)만을 대상으로 한다.",
+    "명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.",
+    "속성(saref:Property)의 saref:isPropertyOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.",
+    "속성(saref:Property)의 saref:relatesToMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "습도(saref:Humidity)는 속성(saref:Property)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 속성(saref:Property)의 saref:isControlledByDevice 관계는 장치(saref:Device)만을 대상으로 한다.\n- 명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.\n- 속성(saref:Property)의 saref:isMeasuredByDevice 관계는 장치(saref:Device)만을 대상으로 한다.\n- 명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.\n- 속성(saref:Property)의 saref:isPropertyOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.\n- 속성(saref:Property)의 saref:relatesToMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 습도(saref:Humidity)는 속성(saref:Property)의 하위 개념이다."
+  },
+  "1020220027544B1_1_1": {
+   "text_chars": 424,
+   "entities": [
+    [
+     "saref:Sensor",
+     [
+      "센서"
+     ]
+    ],
+    [
+     "saref:Device",
+     [
+      "장치",
+      "기기"
+     ]
+    ],
+    [
+     "saref:Measurement",
+     [
+      "측정",
+      "모니터링"
+     ]
+    ]
+   ],
+   "n_facts_total": 7,
+   "lines": [
+    "센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.",
+    "장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.",
+    "측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.",
+    "측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.",
+    "측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.\n- 장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.\n- 측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.\n- 측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.\n- 측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+  },
+  "1020220040069B1_17_1": {
+   "text_chars": 281,
+   "entities": [
+    [
+     "s4agri:Soil",
+     [
+      "토양"
+     ]
+    ],
+    [
+     "s4agri:Crop",
+     [
+      "재배"
+     ]
+    ],
+    [
+     "s4agri:WeatherStation",
+     [
+      "기상"
+     ]
+    ]
+   ],
+   "n_facts_total": 8,
+   "lines": [
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "기상 관측 장치(s4agri:WeatherStation)는 센서(saref:Sensor)의 하위 개념이다.",
+    "토양(s4agri:Soil)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다.",
+    "작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다.",
+    "기상 관측 장치(s4agri:WeatherStation)는 시스템(ssn:System)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 기상 관측 장치(s4agri:WeatherStation)는 센서(saref:Sensor)의 하위 개념이다.\n- 토양(s4agri:Soil)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다.\n- 작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다.\n- 기상 관측 장치(s4agri:WeatherStation)는 시스템(ssn:System)의 하위 개념이다."
+  },
+  "1020220144926B1_15_1": {
+   "text_chars": 393,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "1020220150538B1_21_1": {
+   "text_chars": 412,
+   "entities": [
+    [
+     "saref:Sensor",
+     [
+      "센서"
+     ]
+    ],
+    [
+     "s4agri:Intake",
+     [
+      "사료"
+     ]
+    ],
+    [
+     "saref:Measurement",
+     [
+      "측정"
+     ]
+    ],
+    [
+     "saref:Command",
+     [
+      "제어"
+     ]
+    ]
+   ],
+   "n_facts_total": 8,
+   "lines": [
+    "센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.",
+    "측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.",
+    "명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.",
+    "측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.",
+    "명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.",
+    "측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.\n- 측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.\n- 명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.\n- 측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.\n- 명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.\n- 측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+  },
+  "1020220152590B1_12_1": {
+   "text_chars": 365,
+   "entities": [
+    [
+     "s4agri:Crop",
+     [
+      "생육"
+     ]
+    ]
+   ],
+   "n_facts_total": 3,
+   "lines": [
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+  },
+  "1020227017171B1_26_1": {
+   "text_chars": 297,
+   "entities": [
+    [
+     "saref:Device",
+     [
+      "게이트웨이"
+     ]
+    ]
+   ],
+   "n_facts_total": 1,
+   "lines": [
+    "장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다."
+  },
+  "1020230032361B1_13_1": {
+   "text_chars": 405,
+   "entities": [
+    [
+     "saref:Sensor",
+     [
+      "센서"
+     ]
+    ],
+    [
+     "s4agri:WeatherStation",
+     [
+      "기상"
+     ]
+    ],
+    [
+     "s4agri:Yield",
+     [
+      "수확",
+      "출하"
+     ]
+    ],
+    [
+     "s4agri:Intake",
+     [
+      "급이"
+     ]
+    ]
+   ],
+   "n_facts_total": 3,
+   "lines": [
+    "센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.",
+    "기상 관측 장치(s4agri:WeatherStation)는 센서(saref:Sensor)의 하위 개념이다.",
+    "기상 관측 장치(s4agri:WeatherStation)는 시스템(ssn:System)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.\n- 기상 관측 장치(s4agri:WeatherStation)는 센서(saref:Sensor)의 하위 개념이다.\n- 기상 관측 장치(s4agri:WeatherStation)는 시스템(ssn:System)의 하위 개념이다."
+  },
+  "1020230032361B1_14_2": {
+   "text_chars": 317,
+   "entities": [
+    [
+     "saref:Sensor",
+     [
+      "센서"
+     ]
+    ],
+    [
+     "saref:Device",
+     [
+      "게이트웨이"
+     ]
+    ],
+    [
+     "s4agri:Farm",
+     [
+      "농장"
+     ]
+    ],
+    [
+     "saref:Measurement",
+     [
+      "데이터 수집"
+     ]
+    ],
+    [
+     "saref:Command",
+     [
+      "제어"
+     ]
+    ]
+   ],
+   "n_facts_total": 11,
+   "lines": [
+    "센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.",
+    "장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.",
+    "명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.",
+    "측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.",
+    "명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.",
+    "측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.\n- 장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- 측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.\n- 명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.\n- 측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.\n- 명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.\n- 측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+  },
+  "1020230040785B1_15_1": {
+   "text_chars": 338,
+   "entities": [
+    [
+     "s4agri:Farm",
+     [
+      "스마트팜"
+     ]
+    ]
+   ],
+   "n_facts_total": 2,
+   "lines": [
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다."
+  },
+  "1020230100692B1_16_1": {
+   "text_chars": 283,
+   "entities": [
+    [
+     "saref:Measurement",
+     [
+      "모니터링"
+     ]
+    ],
+    [
+     "saref:Command",
+     [
+      "제어"
+     ]
+    ],
+    [
+     "sosa:Platform",
+     [
+      "플랫폼"
+     ]
+    ]
+   ],
+   "n_facts_total": 7,
+   "lines": [
+    "측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.",
+    "명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.",
+    "측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.",
+    "명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.",
+    "측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.\n- 명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.\n- 측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.\n- 명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.\n- 측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+  },
+  "1020230160432B1_1_1": {
+   "text_chars": 392,
+   "entities": [
+    [
+     "saref:Device",
+     [
+      "단말"
+     ]
+    ],
+    [
+     "s4agri:Intake",
+     [
+      "급이"
+     ]
+    ]
+   ],
+   "n_facts_total": 1,
+   "lines": [
+    "장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다."
+  },
+  "1020230172170B1_11_2": {
+   "text_chars": 355,
+   "entities": [
+    [
+     "saref:Actuator",
+     [
+      "액추에이터"
+     ]
+    ],
+    [
+     "saref:Device",
+     [
+      "단말",
+      "제어기"
+     ]
+    ],
+    [
+     "s4agri:Crop",
+     [
+      "재배"
+     ]
+    ],
+    [
+     "s4agri:Farm",
+     [
+      "농장",
+      "스마트팜"
+     ]
+    ],
+    [
+     "saref:Command",
+     [
+      "원격 제어",
+      "제어"
+     ]
+    ]
+   ],
+   "n_facts_total": 9,
+   "lines": [
+    "액추에이터(saref:Actuator)는 장치(saref:Device)의 하위 개념이다.",
+    "장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.",
+    "명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.",
+    "작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 액추에이터(saref:Actuator)는 장치(saref:Device)의 하위 개념이다.\n- 장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- 명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.\n- 명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.\n- 작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+  },
+  "1020237001591B1_28_1": {
+   "text_chars": 383,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "1020240064612A_1_1": {
+   "text_chars": 428,
+   "entities": [
+    [
+     "saref:Sensor",
+     [
+      "센서"
+     ]
+    ],
+    [
+     "saref:Measurement",
+     [
+      "데이터 수집"
+     ]
+    ],
+    [
+     "saref:Command",
+     [
+      "제어"
+     ]
+    ]
+   ],
+   "n_facts_total": 8,
+   "lines": [
+    "센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.",
+    "측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.",
+    "명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.",
+    "측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.",
+    "명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.",
+    "측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.\n- 측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.\n- 명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.\n- 측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.\n- 명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.\n- 측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+  },
+  "1020240066246A_11_1": {
+   "text_chars": 485,
+   "entities": [
+    [
+     "saref:Device",
+     [
+      "장치"
+     ]
+    ],
+    [
+     "saref:Measurement",
+     [
+      "모니터링"
+     ]
+    ],
+    [
+     "saref:Command",
+     [
+      "제어"
+     ]
+    ]
+   ],
+   "n_facts_total": 8,
+   "lines": [
+    "장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.",
+    "측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.",
+    "명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.",
+    "측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.",
+    "명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.",
+    "측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.\n- 측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.\n- 명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.\n- 측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.\n- 명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.\n- 측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+  },
+  "1020240107829B1_11_2": {
+   "text_chars": 460,
+   "entities": [
+    [
+     "saref:Measurement",
+     [
+      "모니터링"
+     ]
+    ],
+    [
+     "saref:Command",
+     [
+      "제어"
+     ]
+    ]
+   ],
+   "n_facts_total": 7,
+   "lines": [
+    "측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.",
+    "명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.",
+    "측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.",
+    "명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.",
+    "측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.\n- 명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.\n- 측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.\n- 명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.\n- 측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+  },
+  "1020240144590B1_20_1": {
+   "text_chars": 272,
+   "entities": [
+    [
+     "s4agri:Farm",
+     [
+      "농업"
+     ]
+    ],
+    [
+     "s4agri:Yield",
+     [
+      "출하"
+     ]
+    ]
+   ],
+   "n_facts_total": 2,
+   "lines": [
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다."
+  },
+  "1020240169543B1_1_1": {
+   "text_chars": 315,
+   "entities": [
+    [
+     "s4agri:Crop",
+     [
+      "작물",
+      "재배"
+     ]
+    ],
+    [
+     "s4agri:Farm",
+     [
+      "농장"
+     ]
+    ]
+   ],
+   "n_facts_total": 5,
+   "lines": [
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.",
+    "작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.\n- 작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+  },
+  "AI기반의스마트굴뚝자동측정기기TMS개발_157_1": {
+   "text_chars": 520,
+   "entities": [
+    [
+     "saref:Device",
+     [
+      "장비"
+     ]
+    ],
+    [
+     "sosa:Platform",
+     [
+      "플랫폼"
+     ]
+    ]
+   ],
+   "n_facts_total": 1,
+   "lines": [
+    "장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다."
+  },
+  "AI기반의스마트굴뚝자동측정기기TMS개발_50_2": {
+   "text_chars": 395,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "IOT센서제어시스템개발_5_2": {
+   "text_chars": 364,
+   "entities": [
+    [
+     "saref:Device",
+     [
+      "제어기"
+     ]
+    ],
+    [
+     "s4agri:WateringSystem",
+     [
+      "관수",
+      "스프링클러"
+     ]
+    ],
+    [
+     "s4agri:WateringValve",
+     [
+      "밸브"
+     ]
+    ],
+    [
+     "s4agri:Farm",
+     [
+      "스마트팜"
+     ]
+    ],
+    [
+     "saref:Command",
+     [
+      "제어"
+     ]
+    ]
+   ],
+   "n_facts_total": 7,
+   "lines": [
+    "장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.",
+    "관수 시스템(s4agri:WateringSystem)은 시스템(ssn:System)의 하위 개념이다.",
+    "관수 밸브(s4agri:WateringValve)는 액추에이터(saref:Actuator)의 하위 개념이다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.",
+    "명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.\n- 관수 시스템(s4agri:WateringSystem)은 시스템(ssn:System)의 하위 개념이다.\n- 관수 밸브(s4agri:WateringValve)는 액추에이터(saref:Actuator)의 하위 개념이다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- 명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.\n- 명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다."
+  },
+  "IoF2020IoT개방형표준및아키텍쳐를통한글로벌농식품비즈니스통합에코시스템개발_244_1": {
+   "text_chars": 474,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "SW융합 서비스 사업화 지원 사업계획서_6_2": {
+   "text_chars": 320,
+   "entities": [
+    [
+     "saref:State",
+     [
+      "상태"
+     ]
+    ]
+   ],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "TCC-0085(NFC기반지하매설물정보제공스마트표지기)-최종본_13_2": {
+   "text_chars": 196,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "국내실정에적합한스마트팜개발전략6차산업의발전을위한ICT기술적특성을중심으로_3_1": {
+   "text_chars": 370,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "기후변화대응을위한코닉형태양광발전연계스마트팜옥상재배시스템개발_31_1": {
+   "text_chars": 490,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "노지농업의재배생산성향상을위한작물생육도생육환경모니터링및작업관리시스템개발_20_2": {
+   "text_chars": 339,
+   "entities": [
+    [
+     "s4agri:Crop",
+     [
+      "작물"
+     ]
+    ]
+   ],
+   "n_facts_total": 3,
+   "lines": [
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+  },
+  "노지스마트팜실시간생육정보모니터링및관개제어를위한무선센서네트워크시스템구축및활용연구_23_2": {
+   "text_chars": 466,
+   "entities": [
+    [
+     "saref:Sensor",
+     [
+      "센서"
+     ]
+    ],
+    [
+     "s4agri:WateringSystem",
+     [
+      "관개"
+     ]
+    ],
+    [
+     "s4agri:Crop",
+     [
+      "작물",
+      "crop"
+     ]
+    ],
+    [
+     "s4agri:Farm",
+     [
+      "농업"
+     ]
+    ]
+   ],
+   "n_facts_total": 7,
+   "lines": [
+    "센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.",
+    "관수 시스템(s4agri:WateringSystem)은 시스템(ssn:System)의 하위 개념이다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.",
+    "작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.\n- 관수 시스템(s4agri:WateringSystem)은 시스템(ssn:System)의 하위 개념이다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.\n- 작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+  },
+  "노지작물벼밀양파자동화기술현장실증및데이터관리플랫폼구축_34_2": {
+   "text_chars": 373,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "동충하초생육환경빅데이터구축과오염발생최소화를위한AI기반판별및예측솔루션기술개발을통한동충하초대량재배플랫폼구축_2_1": {
+   "text_chars": 423,
+   "entities": [
+    [
+     "s4agri:Crop",
+     [
+      "재배"
+     ]
+    ],
+    [
+     "s4agri:Farm",
+     [
+      "스마트팜"
+     ]
+    ],
+    [
+     "s4agri:Yield",
+     [
+      "수확"
+     ]
+    ],
+    [
+     "s4agri:Intake",
+     [
+      "급이"
+     ]
+    ],
+    [
+     "sosa:Platform",
+     [
+      "플랫폼"
+     ]
+    ]
+   ],
+   "n_facts_total": 5,
+   "lines": [
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.",
+    "작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.\n- 작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+  },
+  "디지털트윈기반스마트팜공간기류최적화플랫폼기술개발_15_1": {
+   "text_chars": 527,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "밀생산성향상디지털농업모델개발및실증_254_1": {
+   "text_chars": 422,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "배액복잡계의개별이온모니터링을기반으로한양액제어시스템및양액자동공급장치개발_11_4": {
+   "text_chars": 385,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "벼재배관련빅데이터활용생산및영농정보지원스마트팜기반구축_24_1": {
+   "text_chars": 384,
+   "entities": [
+    [
+     "s4agri:Crop",
+     [
+      "작물",
+      "생육"
+     ]
+    ],
+    [
+     "s4agri:WeatherStation",
+     [
+      "기상"
+     ]
+    ],
+    [
+     "saref:State",
+     [
+      "상태"
+     ]
+    ]
+   ],
+   "n_facts_total": 5,
+   "lines": [
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "기상 관측 장치(s4agri:WeatherStation)는 센서(saref:Sensor)의 하위 개념이다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "기상 관측 장치(s4agri:WeatherStation)는 시스템(ssn:System)의 하위 개념이다.",
+    "작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 기상 관측 장치(s4agri:WeatherStation)는 센서(saref:Sensor)의 하위 개념이다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 기상 관측 장치(s4agri:WeatherStation)는 시스템(ssn:System)의 하위 개념이다.\n- 작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+  },
+  "스마트 축산기술 및 연구 동향_64_1": {
+   "text_chars": 346,
+   "entities": [
+    [
+     "s4agri:Farm",
+     [
+      "farm"
+     ]
+    ]
+   ],
+   "n_facts_total": 2,
+   "lines": [
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다."
+  },
+  "스마트양잠영농자동화기반기술개발_21_1": {
+   "text_chars": 472,
+   "entities": [
+    [
+     "saref:Sensor",
+     [
+      "센서"
+     ]
+    ],
+    [
+     "saref:Device",
+     [
+      "장비"
+     ]
+    ],
+    [
+     "saref:Command",
+     [
+      "제어"
+     ]
+    ]
+   ],
+   "n_facts_total": 4,
+   "lines": [
+    "센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.",
+    "장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.",
+    "명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.",
+    "명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.\n- 장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.\n- 명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.\n- 명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다."
+  },
+  "스마트팜ICT기기표준의확대고도화연구_23_1": {
+   "text_chars": 463,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "스마트팜구현을위한모듈형IoT컨트롤러및운영플랫폼_5_1": {
+   "text_chars": 470,
+   "entities": [
+    [
+     "saref:Sensor",
+     [
+      "센서"
+     ]
+    ],
+    [
+     "saref:Temperature",
+     [
+      "온도"
+     ]
+    ],
+    [
+     "saref:Humidity",
+     [
+      "습도"
+     ]
+    ],
+    [
+     "s4agri:Soil",
+     [
+      "토양"
+     ]
+    ],
+    [
+     "s4agri:WeatherStation",
+     [
+      "기상"
+     ]
+    ],
+    [
+     "saref:Measurement",
+     [
+      "모니터링",
+      "데이터 수집"
+     ]
+    ],
+    [
+     "saref:Command",
+     [
+      "제어"
+     ]
+    ]
+   ],
+   "n_facts_total": 23,
+   "lines": [
+    "센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.",
+    "속성(saref:Property)의 saref:isControlledByDevice 관계는 장치(saref:Device)만을 대상으로 한다.",
+    "속성(saref:Property)의 saref:isMeasuredByDevice 관계는 장치(saref:Device)만을 대상으로 한다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "기상 관측 장치(s4agri:WeatherStation)는 센서(saref:Sensor)의 하위 개념이다.",
+    "측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.",
+    "명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.",
+    "속성(saref:Property)의 saref:isPropertyOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.",
+    "속성(saref:Property)의 saref:relatesToMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "기상 관측 장치(s4agri:WeatherStation)는 시스템(ssn:System)의 하위 개념이다.",
+    "측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.",
+    "명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.",
+    "온도(saref:Temperature)는 속성(saref:Property)의 하위 개념이다.",
+    "습도(saref:Humidity)는 속성(saref:Property)의 하위 개념이다.",
+    "토양(s4agri:Soil)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다.",
+    "측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.\n- 속성(saref:Property)의 saref:isControlledByDevice 관계는 장치(saref:Device)만을 대상으로 한다.\n- 속성(saref:Property)의 saref:isMeasuredByDevice 관계는 장치(saref:Device)만을 대상으로 한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 기상 관측 장치(s4agri:WeatherStation)는 센서(saref:Sensor)의 하위 개념이다.\n- 측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.\n- 명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.\n- 속성(saref:Property)의 saref:isPropertyOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.\n- 속성(saref:Property)의 saref:relatesToMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 기상 관측 장치(s4agri:WeatherStation)는 시스템(ssn:System)의 하위 개념이다.\n- 측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.\n- 명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.\n- 온도(saref:Temperature)는 속성(saref:Property)의 하위 개념이다.\n- 습도(saref:Humidity)는 속성(saref:Property)의 하위 개념이다.\n- 토양(s4agri:Soil)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다.\n- 측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+  },
+  "스마트팜국제표준화기반구축_14_1": {
+   "text_chars": 651,
+   "entities": [
+    [
+     "s4agri:Farm",
+     [
+      "농업"
+     ]
+    ],
+    [
+     "s4agri:Intake",
+     [
+      "급이"
+     ]
+    ]
+   ],
+   "n_facts_total": 2,
+   "lines": [
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다."
+  },
+  "스마트팜기술을응용한인공지능복합환경제어및영상분석채렴시스템개발_8_1": {
+   "text_chars": 315,
+   "entities": [
+    [
+     "saref:Sensor",
+     [
+      "센서"
+     ]
+    ],
+    [
+     "saref:Device",
+     [
+      "제어기"
+     ]
+    ],
+    [
+     "s4agri:WateringValve",
+     [
+      "밸브"
+     ]
+    ],
+    [
+     "s4agri:WeatherStation",
+     [
+      "기상"
+     ]
+    ],
+    [
+     "saref:Measurement",
+     [
+      "데이터 수집"
+     ]
+    ],
+    [
+     "saref:Command",
+     [
+      "제어"
+     ]
+    ]
+   ],
+   "n_facts_total": 12,
+   "lines": [
+    "센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.",
+    "장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.",
+    "관수 밸브(s4agri:WateringValve)는 액추에이터(saref:Actuator)의 하위 개념이다.",
+    "기상 관측 장치(s4agri:WeatherStation)는 센서(saref:Sensor)의 하위 개념이다.",
+    "측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.",
+    "명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.",
+    "기상 관측 장치(s4agri:WeatherStation)는 시스템(ssn:System)의 하위 개념이다.",
+    "측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.",
+    "명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.",
+    "측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.\n- 장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.\n- 관수 밸브(s4agri:WateringValve)는 액추에이터(saref:Actuator)의 하위 개념이다.\n- 기상 관측 장치(s4agri:WeatherStation)는 센서(saref:Sensor)의 하위 개념이다.\n- 측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.\n- 명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.\n- 기상 관측 장치(s4agri:WeatherStation)는 시스템(ssn:System)의 하위 개념이다.\n- 측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.\n- 명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.\n- 측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+  },
+  "스마트팜농업규격기자재통합제어시스템_33_1": {
+   "text_chars": 575,
+   "entities": [
+    [
+     "s4agri:Farm",
+     [
+      "농업",
+      "farm"
+     ]
+    ]
+   ],
+   "n_facts_total": 2,
+   "lines": [
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다."
+  },
+  "스마트팜상용화통합솔루션기술개발_134_1": {
+   "text_chars": 459,
+   "entities": [
+    [
+     "saref:Device",
+     [
+      "장비"
+     ]
+    ],
+    [
+     "s4agri:Intake",
+     [
+      "급이"
+     ]
+    ]
+   ],
+   "n_facts_total": 1,
+   "lines": [
+    "장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다."
+  },
+  "스마트팜확산을위한클라우드기반스마트베드시스템및FarmAsAService기술개발_86_3": {
+   "text_chars": 583,
+   "entities": [
+    [
+     "saref:Sensor",
+     [
+      "sensor"
+     ]
+    ],
+    [
+     "saref:State",
+     [
+      "상태"
+     ]
+    ]
+   ],
+   "n_facts_total": 1,
+   "lines": [
+    "센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다."
+  },
+  "영상정보기반스마트축사플랫폼개발_77_1": {
+   "text_chars": 248,
+   "entities": [
+    [
+     "s4agri:Farm",
+     [
+      "농가"
+     ]
+    ]
+   ],
+   "n_facts_total": 2,
+   "lines": [
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다."
+  },
+  "오리축사바닥깔짚관리용자율주행로봇개발_13_1": {
+   "text_chars": 404,
+   "entities": [
+    [
+     "saref:Sensor",
+     [
+      "sensor"
+     ]
+    ],
+    [
+     "s4agri:Crop",
+     [
+      "crop"
+     ]
+    ],
+    [
+     "s4agri:Farm",
+     [
+      "농업"
+     ]
+    ],
+    [
+     "sosa:Platform",
+     [
+      "platform"
+     ]
+    ]
+   ],
+   "n_facts_total": 6,
+   "lines": [
+    "센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.",
+    "작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 센서(saref:Sensor)는 장치(saref:Device)의 하위 개념이다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 건물(온실, 축사)(s4agri:Building)과 연결되어야 한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 농장(s4agri:Farm)은 s4agri:contains 관계로 구획(s4agri:Parcel)과 연결되어야 한다.\n- 작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다."
+  },
+  "인공지능강화학습기반의토마토온실최적환경자동제어알고리즘개발_7_3": {
+   "text_chars": 541,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "중량제어방식의스마트팜용양액재배관리장치개발_13_2": {
+   "text_chars": 327,
+   "entities": [
+    [
+     "s4agri:Crop",
+     [
+      "재배"
+     ]
+    ],
+    [
+     "saref:Measurement",
+     [
+      "데이터 수집"
+     ]
+    ],
+    [
+     "sosa:Platform",
+     [
+      "플랫폼"
+     ]
+    ]
+   ],
+   "n_facts_total": 8,
+   "lines": [
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.",
+    "관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.",
+    "측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.",
+    "작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다.",
+    "측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 측정값(saref:Measurement)은 saref:isMeasuredIn 관계로 측정 단위(saref:UnitOfMeasure)를 정해진 개수만큼 가진다.\n- 관심 대상(saref:FeatureOfInterest)의 saref:hasProperty 관계는 속성(saref:Property)만을 대상으로 한다.\n- 측정값(saref:Measurement)의 saref:isMeasurementOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.\n- 작물(s4agri:Crop)은 관심 대상(saref:FeatureOfInterest)의 하위 개념이다.\n- 측정값(saref:Measurement)은 saref:relatesToProperty 관계로 속성(saref:Property)을 정해진 개수만큼 가진다."
+  },
+  "중소형스마트팜복합환경제어를위한보급형클라우드관제시스템개발_13_1": {
+   "text_chars": 498,
+   "entities": [
+    [
+     "saref:Device",
+     [
+      "디바이스"
+     ]
+    ],
+    [
+     "saref:Command",
+     [
+      "제어"
+     ]
+    ]
+   ],
+   "n_facts_total": 3,
+   "lines": [
+    "장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.",
+    "명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.",
+    "명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 장치(saref:Device)는 시스템(ssn:System)의 하위 개념이다.\n- 명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.\n- 명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다."
+  },
+  "지능형스마트팜서비스제공을위한엣지IoT클라우드기반스마트팜데이터서비스플랫폼표준개발_31_2": {
+   "text_chars": 139,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "축산질병예방및통제관리를위한ICT기반의지능형스마트안전축사기술개발_319_1": {
+   "text_chars": 420,
+   "entities": [
+    [
+     "saref:Temperature",
+     [
+      "온도",
+      "temperature"
+     ]
+    ],
+    [
+     "saref:Humidity",
+     [
+      "습도",
+      "humidity"
+     ]
+    ],
+    [
+     "saref:Command",
+     [
+      "제어"
+     ]
+    ],
+    [
+     "saref:State",
+     [
+      "상태"
+     ]
+    ]
+   ],
+   "n_facts_total": 12,
+   "lines": [
+    "속성(saref:Property)의 saref:isControlledByDevice 관계는 장치(saref:Device)만을 대상으로 한다.",
+    "속성(saref:Property)의 saref:isMeasuredByDevice 관계는 장치(saref:Device)만을 대상으로 한다.",
+    "명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.",
+    "속성(saref:Property)의 saref:isPropertyOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.",
+    "속성(saref:Property)의 saref:relatesToMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.",
+    "명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.",
+    "온도(saref:Temperature)는 속성(saref:Property)의 하위 개념이다.",
+    "습도(saref:Humidity)는 속성(saref:Property)의 하위 개념이다."
+   ],
+   "section": "[도메인 제약: SAREF4AGRI V1.1.2 구조 검색 결과]\n아래는 표준 온톨로지에서 조회한 개념과 관계이다. 설계 결정은 이 관계와 어긋나지 않게 기술한다.\n- 속성(saref:Property)의 saref:isControlledByDevice 관계는 장치(saref:Device)만을 대상으로 한다.\n- 속성(saref:Property)의 saref:isMeasuredByDevice 관계는 장치(saref:Device)만을 대상으로 한다.\n- 명령(saref:Command)의 saref:actsUpon 관계는 상태(saref:State)만을 대상으로 한다.\n- 속성(saref:Property)의 saref:isPropertyOf 관계는 관심 대상(saref:FeatureOfInterest)만을 대상으로 한다.\n- 속성(saref:Property)의 saref:relatesToMeasurement 관계는 측정값(saref:Measurement)만을 대상으로 한다.\n- 명령(saref:Command)은 saref:isCommandOf 관계로 기능(saref:Function)을 정해진 개수만큼 가진다.\n- 온도(saref:Temperature)는 속성(saref:Property)의 하위 개념이다.\n- 습도(saref:Humidity)는 속성(saref:Property)의 하위 개념이다."
+  },
+  "클라우드컴퓨팅서비스기반스마트팜기술개발_28_1": {
+   "text_chars": 286,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  },
+  "화재안전IoT센서네트워크실구축및플랫폼UI서비스개발_83_2": {
+   "text_chars": 377,
+   "entities": [],
+   "n_facts_total": 0,
+   "lines": [],
+   "section": ""
+  }
+ }
+}

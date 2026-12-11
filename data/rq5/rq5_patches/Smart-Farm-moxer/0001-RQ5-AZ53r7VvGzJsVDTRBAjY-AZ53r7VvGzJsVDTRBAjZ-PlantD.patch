@@ -1,0 +1,53 @@
+From 2d915e6dc5ef4e2837c8f869fa6bf1676e8c991d Mon Sep 17 00:00:00 2001
+From: Yonggyu Kim <rgkim@hansung.ac.kr>
+Date: Mon, 5 Oct 2026 09:39:12 +0000
+Subject: =?UTF-8?q?RQ5=20AZ53r7VvGzJsVDTRBAjY=20AZ53r7VvGzJsVDTRBAjZ:=20Pl?=
+ =?UTF-8?q?antDetails=20onUpdate=20=EA=B8=B0=EB=B3=B8=EA=B0=92=EC=9D=84=20?=
+ =?UTF-8?q?Promise=20=EB=B0=98=ED=99=98=20=ED=95=A8=EC=88=98=EB=A1=9C=20(A?=
+ =?UTF-8?q?09-ADR004-=EA=B2=B0=EC=A0=95-1)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+ADR 근거: A09-ADR004-결정-1 "React Context API 를 전역 상태 (AuthContext) 에
+사용하며, Apollo Client 와 TypeScript 의 정적 타입 체인킹을 결합하여 데이터 흐름을
+관리함" (연구자 판정: 정적 타입 체킹과 비동기 데이터 관리를 함의하며 컴포넌트 내
+await 오용을 방지하는 방향)
+
+변경: onUpdate 의 선언 타입은 (plantData) => Promise<void> 인데 기본값이 동기
+함수 noop 이라 실제 타입이 void | Promise<void> 가 되어, 이를 await 하는 두 곳
+(97행 handleSave, 116행 handleWaterPlant)이 함께 S4123 에 걸렸다. 같은 원인이므로
+기본값만 async 빈 함수(asyncNoop)로 바꿔 두 이슈를 한 커밋으로 처리한다.
+onUpdate 를 넘기지 않은 경우에도 await 결과는 undefined 로 같다.
+
+대상: typescript:S4123 (CRITICAL) PlantDetails.tsx:97, :116 — 동일 원인 2건
+로컬 확인: TypeScript 타입 검사기로 두 await 피연산자 타입이 void | Promise<void>
+→ Promise<void> 로 바뀐 것 확인, tsc 오류 목록 변화 없음(기존 오류만 존재)
+작성: Claude (LLM 보조 구현, RQ5 개입 실행 변경 2026-10-05), 연구자 검토·승인 후 반영
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CfHWepLrJf693vPFsmeKSS
+---
+ frontend/src/components/plants/PlantDetails.tsx | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+diff --git a/frontend/src/components/plants/PlantDetails.tsx b/frontend/src/components/plants/PlantDetails.tsx
+index 96a274a..b4e0b95 100644
+--- a/frontend/src/components/plants/PlantDetails.tsx
++++ b/frontend/src/components/plants/PlantDetails.tsx
+@@ -35,10 +35,11 @@ interface PlantDetailsProps {
+ }
+ 
+ const noop = () => {};
++const asyncNoop = async () => {};
+ 
+ const PlantDetails: React.FC<PlantDetailsProps> = ({
+   plant,
+-  onUpdate = noop,
++  onUpdate = asyncNoop,
+   onAddMeasurement,
+   onUpdateMeasurement = noop,
+   onDeleteMeasurement = noop,
+-- 
+2.43.0
+

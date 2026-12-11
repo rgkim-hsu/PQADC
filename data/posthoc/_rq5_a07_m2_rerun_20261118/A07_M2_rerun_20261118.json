@@ -1,0 +1,66 @@
+{
+ "kind": "사후 재실행(2026-11-18). 2026-09 사전 등록 실행의 기록이 아니며 논문의 회수 건수와 kappa에 포함하지 않는다.",
+ "item_id": "A07",
+ "judge": "M2",
+ "model": "qwen3.5:9b",
+ "seed_registered": 1125190151,
+ "environment": {
+  "ollama_version": "0.40.13",
+  "model_digest": "c97eb11d70b1acdc88af01eef566c1fe4f7fbe93eb1afc06871132f293ff425a",
+  "model_modified": "2026-10-10T06:24:15.8809041+09:00",
+  "quantization": "Q4_K_M"
+ },
+ "attempts": [
+  {
+   "att": 1,
+   "temperature": 0.0,
+   "seed": 1125190151,
+   "num_predict": 8192,
+   "num_ctx": 16384,
+   "done_reason": "stop",
+   "prompt_tokens": 2983,
+   "gen_tokens": 492,
+   "raw_bytes": 1450,
+   "n_parsed": 4,
+   "elapsed_sec": 15.8
+  }
+ ],
+ "ok": true,
+ "attempt_used": 1,
+ "temperature_used": 0.0,
+ "deviation": null,
+ "judgments": [
+  {
+   "issue_no": 1,
+   "P0": "아니오",
+   "P1": "아니오",
+   "P2": "해당없음",
+   "P3": "해당없음",
+   "근거": "ADR-001 은 백엔드 프레임워크 (FastAPI) 와 런타임 스택 선택에 대한 고수준 아키텍처 결정이며, 특정 파일 (`tensorflow_adapter.py`) 내 함수의 인지적 복잡도 28 을 낮추는 구체적인 코드 리팩토링 지침을 담고 있지 않다."
+  },
+  {
+   "issue_no": 2,
+   "P0": "아니오",
+   "P1": "아니오",
+   "P2": "해당없음",
+   "P3": "해당없음",
+   "근거": "ADR-002 는 프론트엔드 슃� 선택에 관한 내용이며, `model_service.py` 의 함수 복잡도 문제를 해결하는 코드 수준의 처방을 제시하지 않는다."
+  },
+  {
+   "issue_no": 3,
+   "P0": "아니오",
+   "P1": "아니오",
+   "P2": "해당없음",
+   "P3": "해당없음",
+   "근거": "ADR-005 는 배포 인프라 및 확장성 전략에 관한 고수준 결정이며, `performance.py` 내 함수의 인지적 복잡도 23 을 낮추는 구체적인 리팩토링 조치를 포함하지 않는다."
+  },
+  {
+   "issue_no": 4,
+   "P0": "아니오",
+   "P1": "아니오",
+   "P2": "해당없음",
+   "P3": "해당없음",
+   "근거": "제공된 ADR 산출물 (ADR-001 ~ ADR-005) 에는 `scripts/quick_eval.py` 파일에 대한 언급이 전혀 없으며, 해당 파일의 함수 복잡도 문제를 해결하는 처방을 담고 있지 않다."
+  }
+ ]
+}

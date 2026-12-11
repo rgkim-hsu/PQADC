@@ -1,0 +1,221 @@
+{
+ "registered_at": "20260906",
+ "worst_rule": "hard_violation desc, C asc, Q asc, rep asc",
+ "typical_rule": "seeded random choice over reps excluding worst",
+ "note": "q(D) 최소 규칙은 레퍼런스 부재로 실행 불가하여 대체됨 (7.4.2절)",
+ "selection": [
+  {
+   "project": "HomeBlaze",
+   "reps_observed": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "typical": {
+    "rep": 4,
+    "rule": "최악 제외 후 고정 시드 무작위",
+    "pool": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "seed_formula": "sha256('typical|HomeBlaze|20260906')"
+   },
+   "worst": {
+    "rep": 3,
+    "rule": "hard 위반 > C 최소 > Q 최소 > rep 최소",
+    "hard_violation": false,
+    "C": 0.5,
+    "Q": 0.9482,
+    "tie_count": 1
+   },
+   "signals": [
+    {
+     "rep": 1,
+     "Q": 1.0,
+     "S": 0.5,
+     "C": 0.6667,
+     "P": 0.75,
+     "hard_violation": false
+    },
+    {
+     "rep": 2,
+     "Q": 1.0,
+     "S": 0.5,
+     "C": 0.75,
+     "P": 0.75,
+     "hard_violation": false
+    },
+    {
+     "rep": 3,
+     "Q": 0.9482,
+     "S": 0.5,
+     "C": 0.5,
+     "P": 0.7241,
+     "hard_violation": false
+    },
+    {
+     "rep": 4,
+     "Q": 1.0,
+     "S": 0.5,
+     "C": 0.8,
+     "P": 0.75,
+     "hard_violation": false
+    },
+    {
+     "rep": 5,
+     "Q": 1.0,
+     "S": 0.5,
+     "C": 0.6667,
+     "P": 0.75,
+     "hard_violation": false
+    }
+   ]
+  },
+  {
+   "project": "Plant-Disease-Detection",
+   "reps_observed": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "typical": {
+    "rep": 3,
+    "rule": "최악 제외 후 고정 시드 무작위",
+    "pool": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "seed_formula": "sha256('typical|Plant-Disease-Detection|20260906')"
+   },
+   "worst": {
+    "rep": 4,
+    "rule": "hard 위반 > C 최소 > Q 최소 > rep 최소",
+    "hard_violation": false,
+    "C": 0.0,
+    "Q": 1.0,
+    "tie_count": 1
+   },
+   "signals": [
+    {
+     "rep": 1,
+     "Q": 1.0,
+     "S": 0.5,
+     "C": 0.6667,
+     "P": 0.75,
+     "hard_violation": false
+    },
+    {
+     "rep": 2,
+     "Q": 0.9888,
+     "S": 0.5,
+     "C": 0.5,
+     "P": 0.7444,
+     "hard_violation": false
+    },
+    {
+     "rep": 3,
+     "Q": 1.0,
+     "S": 0.5,
+     "C": 1.0,
+     "P": 0.75,
+     "hard_violation": false
+    },
+    {
+     "rep": 4,
+     "Q": 1.0,
+     "S": 0.5,
+     "C": 0.0,
+     "P": 0.75,
+     "hard_violation": false
+    },
+    {
+     "rep": 5,
+     "Q": 0.8946,
+     "S": 0.5,
+     "C": 0.3333,
+     "P": 0.6973,
+     "hard_violation": false
+    }
+   ]
+  },
+  {
+   "project": "Smart-Farm-moxer",
+   "reps_observed": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "typical": {
+    "rep": 5,
+    "rule": "최악 제외 후 고정 시드 무작위",
+    "pool": [
+     1,
+     3,
+     4,
+     5
+    ],
+    "seed_formula": "sha256('typical|Smart-Farm-moxer|20260906')"
+   },
+   "worst": {
+    "rep": 2,
+    "rule": "hard 위반 > C 최소 > Q 최소 > rep 최소",
+    "hard_violation": false,
+    "C": 0.8,
+    "Q": 0.8969,
+    "tie_count": 1
+   },
+   "signals": [
+    {
+     "rep": 1,
+     "Q": 0.8834,
+     "S": 0.5,
+     "C": 1.0,
+     "P": 0.6917,
+     "hard_violation": false
+    },
+    {
+     "rep": 2,
+     "Q": 0.8969,
+     "S": 0.5,
+     "C": 0.8,
+     "P": 0.6984,
+     "hard_violation": false
+    },
+    {
+     "rep": 3,
+     "Q": 0.9358,
+     "S": 0.5,
+     "C": 0.8333,
+     "P": 0.7179,
+     "hard_violation": false
+    },
+    {
+     "rep": 4,
+     "Q": 1.0,
+     "S": 0.5,
+     "C": 1.0,
+     "P": 0.75,
+     "hard_violation": false
+    },
+    {
+     "rep": 5,
+     "Q": 0.8916,
+     "S": 0.5,
+     "C": 1.0,
+     "P": 0.6958,
+     "hard_violation": false
+    }
+   ]
+  }
+ ]
+}

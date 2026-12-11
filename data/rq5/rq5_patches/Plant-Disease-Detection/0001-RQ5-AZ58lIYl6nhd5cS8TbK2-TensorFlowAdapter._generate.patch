@@ -1,0 +1,93 @@
+From 64c46a1bdbaa2c8a5283b267674ac16d832a5084 Mon Sep 17 00:00:00 2001
+From: Yonggyu Kim <rgkim@hansung.ac.kr>
+Date: Mon, 5 Oct 2026 09:33:54 +0000
+Subject: =?UTF-8?q?RQ5=20AZ58lIYl6nhd5cS8TbK2:=20TensorFlowAdapter.=5Fgene?=
+ =?UTF-8?q?rate=5Fsmart=5Fprediction=20=ED=81=B4=EB=9E=98=EC=8A=A4?=
+ =?UTF-8?q?=EB=B3=84=20=EA=B0=80=EC=A4=91=20=EA=B7=9C=EC=B9=99=20=EB=B6=84?=
+ =?UTF-8?q?=EB=A6=AC=20(A07-ADR003-=EA=B2=B0=EC=A0=95-1)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+ADR 근거: A07-ADR003-결정-1 "[TensorFlow] (.h5, SavedModel) 를 메인 모델 포맷으로
+채택하고, 향후 [ONNX] 및 [PyTorch] 연동을 위한 플러그인 아키텍처를 보류한다"
+(연구자 판정: 멀티 프레임워크 플러그인 구조를 함의하며 추론 로직의 책임 분리를 유도)
+
+변경: 대체 예측 생성 메서드의 라벨 반복문 안에 있던 클래스별 확률 가중 규칙
+(healthy 강화, 병해 강화, spot/blight/rust/scab 패턴)을 정적 메서드
+_apply_label_bias 로 분리했다. 조건식과 곱셈 순서는 그대로이며 동작은 동일하다.
+
+대상: python:S3776 (Cognitive Complexity 28), tensorflow_adapter.py:175
+로컬 확인: py_compile 통과, complexipy 기준 28 → 7 (분리 메서드 15, 허용 범위)
+작성: Claude (LLM 보조 구현, RQ5 개입 실행 변경 2026-10-05), 연구자 검토·승인 후 반영
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01CfHWepLrJf693vPFsmeKSS
+---
+ backend/app/adapters/tensorflow_adapter.py | 43 +++++++++++++---------
+ 1 file changed, 25 insertions(+), 18 deletions(-)
+
+diff --git a/backend/app/adapters/tensorflow_adapter.py b/backend/app/adapters/tensorflow_adapter.py
+index 18ee92d..f183d94 100644
+--- a/backend/app/adapters/tensorflow_adapter.py
++++ b/backend/app/adapters/tensorflow_adapter.py
+@@ -197,24 +197,8 @@ class TensorFlowAdapter(BaseModelAdapter):
+             # Bias predictions based on image characteristics
+             if self.labels:
+                 for i, label in enumerate(self.labels):
+-                    # Boost healthy classes if image looks green and uniform
+-                    if 'healthy' in label.lower() and green_channel > 0.4 and edge_density < 0.5:
+-                        probabilities[i] *= 3.0
+-                    
+-                    # Boost disease classes if image has more red/brown or high edge density
+-                    elif 'healthy' not in label.lower():
+-                        if red_channel > green_channel or edge_density > 0.7:
+-                            probabilities[i] *= 2.0
+-                        
+-                        # Specific disease patterns
+-                        if 'spot' in label.lower() and edge_density > 0.6:
+-                            probabilities[i] *= 1.5
+-                        elif 'blight' in label.lower() and red_channel > 0.3:
+-                            probabilities[i] *= 1.5
+-                        elif 'rust' in label.lower() and (red_channel + blue_channel) > green_channel:
+-                            probabilities[i] *= 1.5
+-                        elif 'scab' in label.lower() and edge_density > 0.8:
+-                            probabilities[i] *= 1.5
++                    self._apply_label_bias(probabilities, i, label, green_channel, red_channel,
++                                           blue_channel, edge_density)
+             
+             # Add some randomness but keep it realistic
+             probabilities += np.random.exponential(0.01, size=num_classes)
+@@ -245,6 +229,29 @@ class TensorFlowAdapter(BaseModelAdapter):
+             mock_prediction = mock_prediction / np.sum(mock_prediction)
+             return mock_prediction.astype(np.float32)
+     
++    @staticmethod
++    def _apply_label_bias(probabilities: np.ndarray, i: int, label: str, green_channel: float,
++                          red_channel: float, blue_channel: float, edge_density: float) -> None:
++        """Bias the probability of one class based on image characteristics."""
++        # Boost healthy classes if image looks green and uniform
++        if 'healthy' in label.lower() and green_channel > 0.4 and edge_density < 0.5:
++            probabilities[i] *= 3.0
++        
++        # Boost disease classes if image has more red/brown or high edge density
++        elif 'healthy' not in label.lower():
++            if red_channel > green_channel or edge_density > 0.7:
++                probabilities[i] *= 2.0
++            
++            # Specific disease patterns
++            if 'spot' in label.lower() and edge_density > 0.6:
++                probabilities[i] *= 1.5
++            elif 'blight' in label.lower() and red_channel > 0.3:
++                probabilities[i] *= 1.5
++            elif 'rust' in label.lower() and (red_channel + blue_channel) > green_channel:
++                probabilities[i] *= 1.5
++            elif 'scab' in label.lower() and edge_density > 0.8:
++                probabilities[i] *= 1.5
++
+     def get_model_info(self) -> dict:
+         """Get model information."""
+         if self.model is None:
+-- 
+2.43.0
+

@@ -1,0 +1,474 @@
+{
+ "SAREF4AGRI V1.1.2": {
+  "triples": 762,
+  "files": 1,
+  "terms": {
+   "A": {
+    "센서": [
+     "Sensor"
+    ],
+    "sensor": [
+     "Sensor"
+    ],
+    "감지기": [
+     "Sensor"
+    ],
+    "액추에이터": [
+     "Actuator"
+    ],
+    "actuator": [
+     "Actuator"
+    ],
+    "구동기": [
+     "Actuator"
+    ],
+    "밸브": [],
+    "팬": [],
+    "펌프": [],
+    "개폐기": [],
+    "게이트웨이": [],
+    "제어기": [],
+    "컨트롤러": [],
+    "시스템": [
+     "System"
+    ],
+    "온도": [
+     "Temperature"
+    ],
+    "습도": [
+     "Humidity"
+    ],
+    "조도": [],
+    "CO2": [],
+    "이산화탄소": [],
+    "pH": [],
+    "EC": [],
+    "토양 수분": [
+     "SoilMoisture"
+    ],
+    "염도": [],
+    "환기": [],
+    "관수": [],
+    "급수": [],
+    "차광": [],
+    "난방": [],
+    "냉방": [],
+    "모듈": [],
+    "센서 노드": [],
+    "통신부": [],
+    "구성 요소": [],
+    "서브시스템": []
+   },
+   "B": {
+    "센서": [
+     "Sensor",
+     "EatingActivitySensor",
+     "MilkingSensor",
+     "MovementActivitySensor",
+     "WeightSensor"
+    ],
+    "sensor": [
+     "Sensor",
+     "EatingActivitySensor",
+     "MilkingSensor",
+     "MovementActivitySensor",
+     "WeightSensor"
+    ],
+    "감지기": [
+     "Sensor",
+     "EatingActivitySensor",
+     "MilkingSensor",
+     "MovementActivitySensor",
+     "WeightSensor"
+    ],
+    "액추에이터": [
+     "Actuator"
+    ],
+    "actuator": [
+     "Actuator"
+    ],
+    "구동기": [
+     "Actuator"
+    ],
+    "밸브": [
+     "WateringValve"
+    ],
+    "팬": [],
+    "펌프": [],
+    "개폐기": [],
+    "게이트웨이": [],
+    "제어기": [],
+    "컨트롤러": [],
+    "시스템": [
+     "System",
+     "WateringSystem"
+    ],
+    "온도": [
+     "Temperature",
+     "AirTemperature",
+     "SoilTemperature"
+    ],
+    "습도": [
+     "Humidity",
+     "AmbientHumidity"
+    ],
+    "조도": [],
+    "CO2": [],
+    "이산화탄소": [],
+    "pH": [],
+    "EC": [],
+    "토양 수분": [
+     "SoilMoisture"
+    ],
+    "염도": [],
+    "환기": [],
+    "관수": [
+     "IrrigationWater",
+     "WateringGun",
+     "WateringSystem",
+     "WateringValve"
+    ],
+    "급수": [
+     "IrrigationWater",
+     "WateringGun",
+     "WateringSystem",
+     "WateringValve"
+    ],
+    "차광": [],
+    "난방": [],
+    "냉방": [],
+    "모듈": [],
+    "센서 노드": [],
+    "통신부": [],
+    "구성 요소": [],
+    "서브시스템": []
+   }
+  },
+  "relations": {
+   "A": {
+    "R01": [
+     "measuresProperty"
+    ],
+    "R02": [
+     "controlsProperty"
+    ],
+    "R03": []
+   },
+   "B": {
+    "R01": [
+     "makesMeasurement",
+     "measuresProperty"
+    ],
+    "R02": [
+     "controlsProperty"
+    ],
+    "R03": [
+     "sfContains",
+     "hosts",
+     "hasSubSystem",
+     "contains",
+     "hasMember"
+    ]
+   }
+  }
+ },
+ "ISO30141 시안": {
+  "triples": 48,
+  "files": 1,
+  "terms": {
+   "A": {
+    "센서": [],
+    "sensor": [],
+    "감지기": [],
+    "액추에이터": [],
+    "actuator": [],
+    "구동기": [],
+    "밸브": [],
+    "팬": [],
+    "펌프": [],
+    "개폐기": [],
+    "게이트웨이": [],
+    "제어기": [],
+    "컨트롤러": [],
+    "시스템": [],
+    "온도": [],
+    "습도": [],
+    "조도": [],
+    "CO2": [],
+    "이산화탄소": [],
+    "pH": [],
+    "EC": [],
+    "토양 수분": [],
+    "염도": [],
+    "환기": [],
+    "관수": [],
+    "급수": [],
+    "차광": [],
+    "난방": [],
+    "냉방": [],
+    "모듈": [
+     "Module"
+    ],
+    "센서 노드": [],
+    "통신부": [],
+    "구성 요소": [],
+    "서브시스템": [
+     "Subsystem"
+    ]
+   },
+   "B": {
+    "센서": [],
+    "sensor": [],
+    "감지기": [],
+    "액추에이터": [],
+    "actuator": [],
+    "구동기": [],
+    "밸브": [],
+    "팬": [],
+    "펌프": [],
+    "개폐기": [],
+    "게이트웨이": [
+     "IoTGateway"
+    ],
+    "제어기": [],
+    "컨트롤러": [],
+    "시스템": [
+     "IoTSystem",
+     "LocalControlSystem",
+     "Subsystem"
+    ],
+    "온도": [],
+    "습도": [],
+    "조도": [],
+    "CO2": [],
+    "이산화탄소": [],
+    "pH": [],
+    "EC": [],
+    "토양 수분": [],
+    "염도": [],
+    "환기": [],
+    "관수": [],
+    "급수": [],
+    "차광": [],
+    "난방": [],
+    "냉방": [],
+    "모듈": [
+     "Module"
+    ],
+    "센서 노드": [],
+    "통신부": [],
+    "구성 요소": [
+     "IoTComponent"
+    ],
+    "서브시스템": [
+     "Subsystem"
+    ]
+   }
+  },
+  "relations": {
+   "A": {
+    "R01": [],
+    "R02": [],
+    "R03": []
+   },
+   "B": {
+    "R01": [],
+    "R02": [],
+    "R03": [
+     "hasComponent",
+     "hasSubsystem"
+    ]
+   }
+  }
+ },
+ "SAREF4AGRI V1.1.2 + ISO30141 시안": {
+  "triples": 810,
+  "files": 2,
+  "terms": {
+   "A": {
+    "센서": [
+     "Sensor"
+    ],
+    "sensor": [
+     "Sensor"
+    ],
+    "감지기": [
+     "Sensor"
+    ],
+    "액추에이터": [
+     "Actuator"
+    ],
+    "actuator": [
+     "Actuator"
+    ],
+    "구동기": [
+     "Actuator"
+    ],
+    "밸브": [],
+    "팬": [],
+    "펌프": [],
+    "개폐기": [],
+    "게이트웨이": [],
+    "제어기": [],
+    "컨트롤러": [],
+    "시스템": [
+     "System"
+    ],
+    "온도": [
+     "Temperature"
+    ],
+    "습도": [
+     "Humidity"
+    ],
+    "조도": [],
+    "CO2": [],
+    "이산화탄소": [],
+    "pH": [],
+    "EC": [],
+    "토양 수분": [
+     "SoilMoisture"
+    ],
+    "염도": [],
+    "환기": [],
+    "관수": [],
+    "급수": [],
+    "차광": [],
+    "난방": [],
+    "냉방": [],
+    "모듈": [
+     "Module"
+    ],
+    "센서 노드": [],
+    "통신부": [],
+    "구성 요소": [],
+    "서브시스템": [
+     "Subsystem"
+    ]
+   },
+   "B": {
+    "센서": [
+     "Sensor",
+     "EatingActivitySensor",
+     "MilkingSensor",
+     "MovementActivitySensor",
+     "WeightSensor"
+    ],
+    "sensor": [
+     "Sensor",
+     "EatingActivitySensor",
+     "MilkingSensor",
+     "MovementActivitySensor",
+     "WeightSensor"
+    ],
+    "감지기": [
+     "Sensor",
+     "EatingActivitySensor",
+     "MilkingSensor",
+     "MovementActivitySensor",
+     "WeightSensor"
+    ],
+    "액추에이터": [
+     "Actuator"
+    ],
+    "actuator": [
+     "Actuator"
+    ],
+    "구동기": [
+     "Actuator"
+    ],
+    "밸브": [
+     "WateringValve"
+    ],
+    "팬": [],
+    "펌프": [],
+    "개폐기": [],
+    "게이트웨이": [
+     "IoTGateway"
+    ],
+    "제어기": [],
+    "컨트롤러": [],
+    "시스템": [
+     "System",
+     "WateringSystem",
+     "IoTSystem",
+     "LocalControlSystem",
+     "Subsystem"
+    ],
+    "온도": [
+     "Temperature",
+     "AirTemperature",
+     "SoilTemperature"
+    ],
+    "습도": [
+     "Humidity",
+     "AmbientHumidity"
+    ],
+    "조도": [],
+    "CO2": [],
+    "이산화탄소": [],
+    "pH": [],
+    "EC": [],
+    "토양 수분": [
+     "SoilMoisture"
+    ],
+    "염도": [],
+    "환기": [],
+    "관수": [
+     "IrrigationWater",
+     "WateringGun",
+     "WateringSystem",
+     "WateringValve"
+    ],
+    "급수": [
+     "IrrigationWater",
+     "WateringGun",
+     "WateringSystem",
+     "WateringValve"
+    ],
+    "차광": [],
+    "난방": [],
+    "냉방": [],
+    "모듈": [
+     "Module"
+    ],
+    "센서 노드": [],
+    "통신부": [],
+    "구성 요소": [
+     "IoTComponent"
+    ],
+    "서브시스템": [
+     "Subsystem"
+    ]
+   }
+  },
+  "relations": {
+   "A": {
+    "R01": [
+     "measuresProperty"
+    ],
+    "R02": [
+     "controlsProperty"
+    ],
+    "R03": []
+   },
+   "B": {
+    "R01": [
+     "makesMeasurement",
+     "measuresProperty"
+    ],
+    "R02": [
+     "controlsProperty"
+    ],
+    "R03": [
+     "sfContains",
+     "hosts",
+     "hasSubSystem",
+     "contains",
+     "hasMember",
+     "hasComponent",
+     "hasSubsystem"
+    ]
+   }
+  }
+ }
+}

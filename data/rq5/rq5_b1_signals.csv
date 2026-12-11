@@ -1,0 +1,16 @@
+﻿doc_id,model,rep,Q,S,C,hard_violation,richness,five_element_ratio,words,risk_items,risk_field_ratio
+HomeBlaze,qwen,1,1.0,0.5,0.6667,False,1.0,1.0,991,0,0.0
+HomeBlaze,qwen,2,1.0,0.5,0.75,False,1.0,1.0,858,0,0.0
+HomeBlaze,qwen,3,0.9482,0.5,0.5,False,0.8963486454652533,1.0,761,0,0.0
+HomeBlaze,qwen,4,1.0,0.5,0.8,False,1.0,1.0,1099,0,0.0
+HomeBlaze,qwen,5,1.0,0.5,0.6667,False,1.0,1.0,849,0,0.0
+Plant-Disease-Detection,qwen,1,1.0,0.5,0.6667,False,1.0,1.0,876,0,0.0
+Plant-Disease-Detection,qwen,2,0.9888,0.5,0.5,False,0.9776207302709069,1.0,830,0,0.0
+Plant-Disease-Detection,qwen,3,1.0,0.5,1.0,False,1.0,1.0,887,0,0.0
+Plant-Disease-Detection,qwen,4,1.0,0.5,0.0,False,1.0,1.0,893,0,0.0
+Plant-Disease-Detection,qwen,5,0.8946,0.5,0.3333,False,0.7891637220259128,1.0,670,0,0.0
+Smart-Farm-moxer,qwen,1,0.8834,0.5,1.0,False,0.7667844522968198,1.0,651,0,0.0
+Smart-Farm-moxer,qwen,2,0.8969,0.5,0.8,False,0.7938751472320377,1.0,674,0,0.0
+Smart-Farm-moxer,qwen,3,0.9358,0.5,0.8333,False,0.8716136631330977,1.0,740,0,0.0
+Smart-Farm-moxer,qwen,4,1.0,0.5,1.0,False,1.0,1.0,862,0,0.0
+Smart-Farm-moxer,qwen,5,0.8916,0.5,1.0,False,0.7832744405182568,1.0,665,0,0.0

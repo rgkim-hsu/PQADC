@@ -1,0 +1,20 @@
+{
+ "exported_at": "2026-07-07T15:29:36",
+ "organization": "rgkim-hsu",
+ "files": {
+  "issues_rgkim-hsu_Farmbot-Web-App.csv": "c20c2074979357e68ecfc4e790bc6f67c90f0253aaf1b434cebdf784f644e754",
+  "issues_rgkim-hsu_HomeBlaze.csv": "d5e6eee791114f6b983ee28d923d9cc016e741113cb756b55937137ab6dfa07b",
+  "issues_rgkim-hsu_Hydro0x01.csv": "888ed208518ed401ea76b1525ff28b0f97d02ae39f27a00a67f1ec6a58b358d4",
+  "issues_rgkim-hsu_IOT-Smart_Farming.csv": "97c1ed7a4506bba518d0740888e1ad6dd565f7fa3f5e7568cc44172d7043814a",
+  "issues_rgkim-hsu_Plant-Disease-Detection.csv": "c2a17e65222ef9a55ad8cabc43eca371d822cb4a8c1a62587894c7ea8c8728fb",
+  "issues_rgkim-hsu_Plant-Disease-Monitoring.csv": "11a08424d12fb4af6ca75839758b790359ac77708eedd0c15b35b4942ff420de",
+  "issues_rgkim-hsu_SADRA.csv": "329a9c0797d85ab49b0cf9fc0214cdbc50470713e24530eae879e6319a2a8aee",
+  "issues_rgkim-hsu_Smart-Farm-moxer.csv": "3b9cd74382b94567ef012c2f176716230bea9c17d693dca4c40931ed4a72a930",
+  "issues_rgkim-hsu_Smart-Greenhouse-Monitoring-System.csv": "8dfd281e0c5e2820584d26450aeaf5d446102f18b6625321322018a55d6e7e4a",
+  "issues_rgkim-hsu_Smart-IoT-Planting-System.csv": "616ff5f1dbc6d8c1e369cb72d84d7a44d0e025baa07798a049ccd628faa6d289",
+  "issues_rgkim-hsu_Smart_Farming.csv": "f903ea0a4d675b2175482110be85bcdb539615fa5fce6a6f1a8a564915243809",
+  "issues_rgkim-hsu_smartsilo.csv": "89113462d76daa49c201527d81bab62b5d78e52e78f1287cb70e9621f66cf8ae",
+  "projects.csv": "af8ba4f1b3a892aedce5844fa8ba81558023730a7dbdcc5dfec1815f174fa72d",
+  "severity_summary.csv": "882cbe51d9f7861ff8faa5a3f1911c7fd71694aef2fc100be86046e3e0fc6df8"
+ }
+}
